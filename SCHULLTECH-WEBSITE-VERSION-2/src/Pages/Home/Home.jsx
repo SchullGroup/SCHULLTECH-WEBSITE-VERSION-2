@@ -1,5 +1,4 @@
 import React from 'react';
-import Footer from '../../components/Footer';
 import Hero from './Hero';
 import NeedHelp from './NeedHelp';
 import OurProducts from './OurProducts';
@@ -14,7 +13,6 @@ function Home() {
       <OurProducts />
       <WhoAreWe />
       <NeedHelp />
-      <Footer />
     </>
   );
 }
