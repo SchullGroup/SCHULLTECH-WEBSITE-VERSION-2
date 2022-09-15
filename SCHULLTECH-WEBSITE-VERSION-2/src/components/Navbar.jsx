@@ -98,9 +98,36 @@ function Navbar() {
                   About
                 </NavLink>
               </li>
-              <li className="p-4">Training</li>
-              <li className="p-4">Career</li>
-              <li className="p-4">Services</li>
+              <li className="p-4">
+                <NavLink
+                  className={({ isActive }) =>
+                    isActive ? 'text-[#242323]' : ''
+                  }
+                  to={`/training`}
+                >
+                  Training
+                </NavLink>
+              </li>
+              <li className="p-4">
+                <NavLink
+                  className={({ isActive }) =>
+                    isActive ? 'text-[#242323]' : ''
+                  }
+                  to={`/career`}
+                >
+                  Career
+                </NavLink>
+              </li>
+              <li className="p-4">
+                <NavLink
+                  className={({ isActive }) =>
+                    isActive ? 'text-[#242323]' : ''
+                  }
+                  to={`/services`}
+                >
+                  Services
+                </NavLink>
+              </li>
               <button className="bg-[#03228F] text-white w-[100px] h-[38px] rounded-lg ml-2 uppercase">
                 <NavLink to={`/contact`}>Contact</NavLink>
               </button>
