@@ -7,6 +7,12 @@ import About from './Pages/About/About';
 import Contact from './Pages/Contact/Contact';
 import Services from './Pages/Services/Services';
 import Footer from './components/Footer';
+import SoftwareDev from './Pages/SoftwareDevelopment/SoftwareDev';
+import AgileTrans from './Pages/AgileTransformation/AgileTrans';
+import BigData from './Pages/BigData/BigData';
+import CloudMigration from './Pages/CloudMigration/CloudMigration';
+import DevOps from './Pages/DevOps/DevOps';
+import Security from './Pages/SecurityCompliance/Security';
 
 function App() {
   return (
@@ -25,6 +31,24 @@ function App() {
         </Routes>
         <Routes>
           <Route path="/services" element={<Services />}></Route>
+        </Routes>
+        <Routes>
+          <Route path="/software-development" element={<SoftwareDev />}></Route>
+        </Routes>
+        <Routes>
+          <Route path="/agile-transformation" element={<AgileTrans />}></Route>
+        </Routes>
+        <Routes>
+          <Route path="/data-analytics" element={<BigData />}></Route>
+        </Routes>
+        <Routes>
+          <Route path="/cloud-migration" element={<CloudMigration />}></Route>
+        </Routes>
+        <Routes>
+          <Route path="/devOps-automation" element={<DevOps />}></Route>
+        </Routes>
+        <Routes>
+          <Route path="/security-compliance" element={<Security />}></Route>
         </Routes>
 
         <Footer />

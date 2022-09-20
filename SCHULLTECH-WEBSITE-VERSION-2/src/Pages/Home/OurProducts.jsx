@@ -1,11 +1,39 @@
-import React from 'react';
-import Hand from '../../assets/image5.svg';
-import HandCarousel from '../../components/HandCarousel';
+import React, { useRef, useEffect } from 'react';
+import { Link } from 'react-router-dom';
+import iPadHand from '../../assets/image5.png';
+import Biko from '../../assets/IpadScreen.png';
+import Schull from '../../assets/IpadScreen-2.png';
+import Bank from '../../assets/IpadScreen-3.png';
+import Cloud from '../../assets/IpadScreen-4.png';
+import gsap from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
+gsap.registerPlugin(ScrollTrigger);
 
 function OurProducts() {
+  const iPadRef = useRef(null);
+  useEffect(() => {
+    const el = iPadRef.current;
+    let sections = gsap.utils.toArray('.panel');
+
+    gsap.to(sections, {
+      xPercent: -100 * (sections.length - 1),
+      ease: 'none',
+      duration: 5,
+      scrollTrigger: {
+        trigger: '.screen',
+        end: 'top 700px',
+        pin: true,
+        // pinSpacing: false,
+        markers: true,
+        scrub: 1,
+        snap: 1 / (sections.length - 1),
+        // end: () => '+=' + el.offsetWidth,
+      },
+    });
+  }, []);
   return (
     <>
-      <section className="w-full py-16 px-4">
+      <section className="w-full py-16 lg:py-28 px-4">
         <div className="max-w-[1280px] mx-auto">
           <h2 className="text-[#373737] font-bold lg:text-3xl text-2xl">
             Our Product
@@ -17,29 +45,149 @@ function OurProducts() {
             implement tailored solutions that meet their needs to optimize
             quality of care.
           </p>
-
-          <div className="md: hidden relative">
-            <div className="relative">
-              <div style={{ zIndex: -1 }}>
-                <img src={Hand} alt="logo" />
-              </div>
-              <div
-                style={{
-                  position: 'absolute',
-                  zIndex: 1,
-                  left: 100,
-                  // right: 100,
-                  top: 410,
-                }}
-              >
-                <div style={{ width: '500px' }}>
-                  <HandCarousel />
-                </div>
-              </div>
-            </div>
-          </div>
         </div>
       </section>
+
+      <div
+        className="lg:flex flex-nowrap h-[100vh] w-[400%] screen"
+        ref={iPadRef}
+      >
+        {/* BIKO */}
+        <section className="mx-auto grid md:grid-cols-2 panel">
+          <div className="px-4 md:px-20 flex flex-col justify-center">
+            <Link to={'/'}>
+              <h1 className="text-[#E80976] lg:text-4xl  text-2xl font-bold">
+                Biko Beta
+              </h1>
+              <p className="text-[#373737] lg:text-lg font-semibold pt-2 ">
+                Cloud Community
+              </p>
+              <p className="text-[#373737]  pt-3 ">
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed
+                diam nonummy nibh euismod tincidunt ut laoreet dolore magna
+                aliquam erat volutpat. Ut wisi enim ad minim veniam, quis
+                nostrud exerci tation ullamcorper suscipit lobortis nisl ut
+                aliquip ex ea commodo consequat.
+              </p>
+            </Link>
+          </div>
+          <div
+            className="hidden md:block"
+            style={{
+              backgroundImage: `url(${iPadHand})`,
+              height: '785px',
+              backgroundRepeat: 'no-repeat',
+              // backgroundSize: 'cover',
+              width: '100%',
+            }}
+          >
+            <img className="relative top-36 left-8" src={Biko} alt="biko" />
+          </div>
+        </section>
+
+        {/* SCHULL.IO */}
+        <section className="mx-auto grid md:grid-cols-2 panel">
+          <div className="px-4 md:px-20 flex flex-col justify-center">
+            <Link to={'/'}>
+              <h1 className="text-[#FFCC00] lg:text-4xl text-2xl font-bold pt-8 md:pt-0">
+                Schull.io
+              </h1>
+              <p className="text-[#373737] lg:text-lg font-semibold pt-2 ">
+                Cloud Community
+              </p>
+              <p className="text-[#373737] pt-3 ">
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed
+                diam nonummy nibh euismod tincidunt ut laoreet dolore magna
+                aliquam erat volutpat. Ut wisi enim ad minim veniam, quis
+                nostrud exerci tation ullamcorper suscipit lobortis nisl ut
+                aliquip ex ea commodo consequat.
+              </p>
+            </Link>
+          </div>
+          <div
+            className="hidden md:block"
+            style={{
+              backgroundImage: `url(${iPadHand})`,
+              height: '785px',
+              backgroundRepeat: 'no-repeat',
+              // backgroundSize: 'cover',
+              width: '100%',
+            }}
+          >
+            <img
+              className="relative top-36 left-8"
+              src={Schull}
+              alt="schull.io"
+            />
+          </div>
+        </section>
+
+        {/* BANKS.LA */}
+        <section className="mx-auto grid md:grid-cols-2 panel">
+          <div className="px-4 md:px-20 flex flex-col justify-center">
+            <Link to={'/'}>
+              <h1 className="text-[#F04D22] lg:text-4xl text-2xl font-bold pt-8 md:pt-0">
+                Banks.LA
+              </h1>
+              <p className="text-[#373737] lg:text-lg font-semibold pt-2 ">
+                Cloud Community
+              </p>
+              <p className="text-[#373737]  pt-3 ">
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed
+                diam nonummy nibh euismod tincidunt ut laoreet dolore magna
+                aliquam erat volutpat. Ut wisi enim ad minim veniam, quis
+                nostrud exerci tation ullamcorper suscipit lobortis nisl ut
+                aliquip ex ea commodo consequat.
+              </p>
+            </Link>
+          </div>
+          <div
+            className="hidden md:block"
+            style={{
+              backgroundImage: `url(${iPadHand})`,
+              height: '785px',
+              backgroundRepeat: 'no-repeat',
+              // backgroundSize: 'cover',
+              width: '100%',
+            }}
+          >
+            <img className="relative top-36 left-8" src={Bank} alt="banks.la" />
+          </div>
+        </section>
+
+        {/* CLOUD PADDIE */}
+        <section className="mx-auto grid md:grid-cols-2 panel">
+          <div className="px-4 md:px-20 flex flex-col justify-center">
+            <Link to={'/'}>
+              <h1 className="text-[#6698FF] lg:text-4xl text-2xl font-bold pt-8 md:pt-0">
+                Cloud Paddie
+              </h1>
+              <p className="text-[#373737] lg:text-lg font-semibold pt-2 ">
+                Cloud Community
+              </p>
+              <p className="text-[#373737] pt-3 ">
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed
+                diam nonummy nibh euismod tincidunt ut laoreet dolore magna
+                aliquam erat volutpat. Ut wisi enim ad minim veniam, quis
+                nostrud exerci tation ullamcorper suscipit lobortis nisl ut
+                aliquip ex ea commodo consequat.
+              </p>
+            </Link>
+          </div>
+          <div
+            className="hidden md:block"
+            style={{
+              backgroundImage: `url(${iPadHand})`,
+              height: '785px',
+              backgroundRepeat: 'no-repeat',
+              // backgroundSize: 'cover',
+              width: '100%',
+            }}
+          >
+            <img className="relative top-36 left-8" src={Cloud} alt="cloud" />
+          </div>
+        </section>
+      </div>
     </>
   );
 }

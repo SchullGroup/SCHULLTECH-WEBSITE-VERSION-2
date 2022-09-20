@@ -26,7 +26,7 @@ function DevOps() {
                 well as common office applications.
               </p>
               <Link
-                to={'/about'}
+                to={'/devOps-automation'}
                 className="text-sm font-medium  text-[#2D47A2] md:pt-4 pt-3 font-semibold"
               >
                 Learn More
@@ -37,7 +37,7 @@ function DevOps() {
                 />
               </Link>
             </div>
-            <div className="lg:ml-20 sm:ml-16 pt-8 md:pt-0">
+            <div className="lg:ml-20 pt-8 md:pt-0">
               <img src={Rectangle64} alt="schulltech" />
             </div>
           </div>

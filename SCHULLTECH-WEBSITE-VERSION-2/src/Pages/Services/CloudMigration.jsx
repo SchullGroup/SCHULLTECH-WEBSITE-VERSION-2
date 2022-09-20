@@ -12,7 +12,7 @@ function CloudMigration() {
             <div>
               <img src={Rectangle63} alt="schulltech" />
             </div>
-            <div className="flex flex-col justify-center pt-8 md:pt-0">
+            <div className="flex flex-col justify-center  md:ml-16 sm:ml-2 pt-8  md:pt-0">
               <h1 className="text-[#03228F] lg:text-2xl text-xl font-bold">
                 Cloud Migration
               </h1>
@@ -29,7 +29,7 @@ function CloudMigration() {
                 infrastructure.
               </p>
               <Link
-                to={'/about'}
+                to={'/cloud-migration'}
                 className="text-sm font-medium  text-[#2D47A2] md:pt-4 pt-3 font-semibold"
               >
                 Learn More

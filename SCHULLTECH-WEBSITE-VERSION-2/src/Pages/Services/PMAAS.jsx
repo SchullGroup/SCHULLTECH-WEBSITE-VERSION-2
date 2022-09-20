@@ -35,7 +35,7 @@ function PMAAS() {
                 />
               </Link>
             </div>
-            <div className="lg:ml-20 sm:ml-16 pt-8 md:pt-0">
+            <div className="lg:ml-20  pt-8 md:pt-0">
               <img src={Rectangle66} alt="schulltech" />
             </div>
           </div>

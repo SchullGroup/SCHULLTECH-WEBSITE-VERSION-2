@@ -1,0 +1,62 @@
+import React from 'react';
+import rectangle71 from '../../assets/rectangle71.png';
+import BookConsultation from '../../components/BookConsultation';
+
+function AgileTrans() {
+  return (
+    <>
+      <section className="py-8">
+        <div
+          style={{
+            backgroundImage: `url(${rectangle71})`,
+            height: '382px',
+            backgroundSize: 'cover',
+            backgroundRepeat: 'no-repeat',
+            width: '100%',
+          }}
+          className="w-full py-16"
+        ></div>
+        <div className="w-full max-w-[1280px] mx-auto py-16 px-4">
+          <h2 className="text-center text-[#03228F] font-bold lg:text-3xl text-2xl md:pt-8">
+            Agile Transformation
+          </h2>
+          <p className="text-[#373737] pt-4">
+            We offer agile transformation that enables organizations to be more
+            reactive, do more with less, and better serve the interests of their
+            customers. To do it well, an agile transformation requires
+            significant support, resources, and time, not to mention the
+            commitment to stick it out when things get bumpy and that is where
+            we come in. While any organization experiencing this transformation
+            is likely to adopt agile, Scrum, Lean, and other methodologies,
+            agile transformation is much more than simply altering the way
+            software is developed.
+            <br />
+            <br />
+            Instead, this is a total organizational makeover that goes well
+            beyond product creation. The goal is to revitalize the company by
+            fostering a culture of creativity and innovation, empowering people,
+            and eliminating redundant layers of administration. The agile
+            transformation process, like any large effort, begins with the
+            construction of a leadership team, the formulation of objectives,
+            and the creation of a roadmap. Periodic reviews of progress against
+            the plan, as well as any necessary revisions, are critical to
+            keeping the project on schedule while remaining reasonable. To make
+            the most of an organization's agile transition, employees will
+            require ongoing mentoring and professional development. Because most
+            employees are unfamiliar with these principles and best practices,
+            investing in training and mentorship is critical to achieving
+            company-wide acceptance. This includes training managers on how to
+            evaluate and reward people in this new paradigm, as well as
+            empowering individuals to work autonomously and solve problems on
+            their own.
+          </p>
+        </div>
+        <div>
+          <BookConsultation />
+        </div>
+      </section>
+    </>
+  );
+}
+
+export default AgileTrans;

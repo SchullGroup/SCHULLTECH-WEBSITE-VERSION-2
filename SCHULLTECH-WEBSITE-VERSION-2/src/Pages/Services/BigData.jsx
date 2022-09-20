@@ -25,7 +25,7 @@ function BigData() {
                 adaption.
               </p>
               <Link
-                to={'/about'}
+                to={'/data-analytics'}
                 className="text-sm font-medium  text-[#2D47A2] md:pt-4 pt-3 font-semibold"
               >
                 Learn More
@@ -36,7 +36,7 @@ function BigData() {
                 />
               </Link>
             </div>
-            <div className="lg:ml-20 sm:ml-16 pt-8 md:pt-0">
+            <div className="lg:ml-20 pt-8 md:pt-0">
               <img src={Rectangle62} alt="schulltech" />
             </div>
           </div>
