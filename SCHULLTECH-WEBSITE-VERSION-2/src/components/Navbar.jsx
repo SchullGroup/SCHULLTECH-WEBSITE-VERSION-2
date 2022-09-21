@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import Logo from '../assets/SchulltechLogo.png';
 import { AiOutlineClose, AiOutlineBars } from 'react-icons/ai';
+import ServicesDropdown from './ServicesDropdown';
+import CasestudyDropdown from './CasestudyDropdown';
 
 function Navbar() {
   const [nav, setNav] = useState(true);
@@ -16,7 +18,7 @@ function Navbar() {
           <a href="">
             <img src={Logo} alt="" />
           </a>
-          <ul className="hidden md:flex items-center">
+          <ul className="hidden md:flex items-center gap-4">
             <li className="p-4">
               <NavLink
                 className={({ isActive }) => (isActive ? 'text-[#242323]' : '')}
@@ -25,6 +27,9 @@ function Navbar() {
                 Home
               </NavLink>
             </li>
+
+            <ServicesDropdown />
+
             <li className="p-4">
               <NavLink
                 className={({ isActive }) => (isActive ? 'text-[#242323]' : '')}
@@ -33,6 +38,9 @@ function Navbar() {
                 About
               </NavLink>
             </li>
+
+            <CasestudyDropdown />
+
             <li className="p-4">
               <NavLink
                 className={({ isActive }) => (isActive ? 'text-[#242323]' : '')}
@@ -41,28 +49,13 @@ function Navbar() {
                 Training
               </NavLink>
             </li>
-            <li className="p-4">
-              <NavLink
-                className={({ isActive }) => (isActive ? 'text-[#242323]' : '')}
-                to={`/career`}
-              >
-                Career
-              </NavLink>
-            </li>
-            <li className="p-4">
-              <NavLink
-                className={({ isActive }) => (isActive ? 'text-[#242323]' : '')}
-                to={`/services`}
-              >
-                Services
-              </NavLink>
-            </li>
 
             <button className="bg-[#03228F] text-white w-[140px] h-[48px] ml-8 rounded-lg">
               <NavLink to={`/contact`}>Contact</NavLink>
             </button>
           </ul>
 
+          {/* MOBILE NAV */}
           <button onClick={toggleNav} className="block md:hidden">
             {!nav ? <AiOutlineClose size={28} /> : <AiOutlineBars size={28} />}
           </button>
@@ -88,6 +81,10 @@ function Navbar() {
                   Home
                 </NavLink>
               </li>
+
+              <li className="p-4">
+                <ServicesDropdown />
+              </li>
               <li className="p-4">
                 <NavLink
                   className={({ isActive }) =>
@@ -98,6 +95,9 @@ function Navbar() {
                   About
                 </NavLink>
               </li>
+
+              <CasestudyDropdown />
+
               <li className="p-4">
                 <NavLink
                   className={({ isActive }) =>
@@ -108,26 +108,7 @@ function Navbar() {
                   Training
                 </NavLink>
               </li>
-              <li className="p-4">
-                <NavLink
-                  className={({ isActive }) =>
-                    isActive ? 'text-[#242323]' : ''
-                  }
-                  to={`/career`}
-                >
-                  Career
-                </NavLink>
-              </li>
-              <li className="p-4">
-                <NavLink
-                  className={({ isActive }) =>
-                    isActive ? 'text-[#242323]' : ''
-                  }
-                  to={`/services`}
-                >
-                  Services
-                </NavLink>
-              </li>
+
               <button className="bg-[#03228F] text-white w-[100px] h-[38px] rounded-lg ml-2 uppercase">
                 <NavLink to={`/contact`}>Contact</NavLink>
               </button>
