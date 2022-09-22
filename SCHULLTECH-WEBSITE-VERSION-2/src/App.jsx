@@ -14,6 +14,10 @@ import BigData from './Pages/BigData/BigData';
 import CloudMigration from './Pages/CloudMigration/CloudMigration';
 import DevOps from './Pages/DevOps/DevOps';
 import Security from './Pages/SecurityCompliance/Security';
+import SchullIO from './Pages/CaseStudy/SchullIO';
+import CloudPaddie from './Pages/CaseStudy/CloudPaddie';
+import BikoBeta from './Pages/CaseStudy/BikoBeta';
+import BanksLa from './Pages/CaseStudy/BanksLa';
 
 function App() {
   return (
@@ -50,6 +54,18 @@ function App() {
         </Routes>
         <Routes>
           <Route path="/security-compliance" element={<Security />}></Route>
+        </Routes>
+        <Routes>
+          <Route path="/schull-io" element={<SchullIO />}></Route>
+        </Routes>
+        <Routes>
+          <Route path="/cloud-paddie" element={<CloudPaddie />}></Route>
+        </Routes>
+        <Routes>
+          <Route path="/biko-beta" element={<BikoBeta />}></Route>
+        </Routes>
+        <Routes>
+          <Route path="/banksla" element={<BanksLa />}></Route>
         </Routes>
 
         <Footer />
