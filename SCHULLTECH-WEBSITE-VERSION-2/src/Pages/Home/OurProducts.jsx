@@ -21,11 +21,11 @@ function OurProducts() {
       duration: 5,
       scrollTrigger: {
         trigger: '.screen',
-        end: 'top 700px',
+        // end: 'top 700px',
         pin: true,
         // pinSpacing: false,
         // markers: true,
-        scrub: 20,
+        scrub: 1,
         snap: 1 / (sections.length - 1),
         // end: () => '+=' + el.offsetWidth,
       },
@@ -49,7 +49,7 @@ function OurProducts() {
       </section>
 
       <div
-        className="lg:flex flex-nowrap h-[100vh] w-[400%] screen"
+        className="lg:flex flex-nowrap h-[80vh] w-[400%] screen"
         ref={iPadRef}
       >
         {/* BIKO */}
