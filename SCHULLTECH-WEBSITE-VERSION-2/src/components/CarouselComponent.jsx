@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import Carousel from 'react-elastic-carousel';
 import CMbg from '../assets/CMbg.png';
 import SCbg from '../assets/SCbg.png';
@@ -44,7 +45,7 @@ function CarouselComponent() {
     },
     {
       id: 3,
-      link: '/data-intelligence-engineering',
+      link: '/data-analytics',
       bgImage: DIEbg,
       bgIcon: DIIcon,
       title: 'Data Intelligence & Engineering ',
@@ -53,7 +54,7 @@ function CarouselComponent() {
     },
     {
       id: 4,
-      link: 'software-dev-integration-engineering',
+      link: 'software-development',
       bgImage: SDIEbg,
       bgIcon: SDIcon,
       title: 'Software  Development & Integration Engineering  ',
@@ -95,8 +96,9 @@ const Card = (item) => {
             {title}
           </h4>
           <p className="text-[#747171] pt-[40px]">{paragraph}</p>
-          <a
-            href={link}
+
+          <Link
+            to={link}
             className="inline-flex items-center pt-6  text-sm font-medium text-center text-[#2D47A2] "
           >
             Learn more
@@ -113,7 +115,8 @@ const Card = (item) => {
                 clipRule="evenodd"
               ></path>
             </svg>
-          </a>
+          </Link>
+
           <img
             src={bgIcon}
             alt=""

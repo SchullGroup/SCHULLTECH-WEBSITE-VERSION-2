@@ -18,58 +18,128 @@ import SchullIO from './Pages/CaseStudy/SchullIO';
 import CloudPaddie from './Pages/CaseStudy/CloudPaddie';
 import BikoBeta from './Pages/CaseStudy/BikoBeta';
 import BanksLa from './Pages/CaseStudy/BanksLa';
+import Layout from './Layout/Layout';
+import ScrollToTop from './ScrollToTop';
+// import PMAAS from './Pages/Services/PMAAS';
+
+function RouteWithLayout({ Layout, Component, ...rest }) {
+  return (
+    <Layout {...rest}>
+      <Component {...rest} />
+    </Layout>
+  );
+}
 
 function App() {
   return (
     <>
       <BrowserRouter>
+        <ScrollToTop />
+        <Routes>
+          <Route
+            path="/"
+            element={<RouteWithLayout Layout={Layout} Component={Home} />}
+          />
+          <Route
+            path="/about"
+            element={<RouteWithLayout Layout={Layout} Component={About} />}
+          />
+          <Route
+            path="/contact"
+            element={<RouteWithLayout Layout={Layout} Component={Contact} />}
+          />
+          <Route
+            path="/services"
+            element={<RouteWithLayout Layout={Layout} Component={Services} />}
+          />
+          <Route
+            path="/software-development"
+            element={
+              <RouteWithLayout Layout={Layout} Component={SoftwareDev} />
+            }
+          />
+          <Route
+            path="/agile-transformation"
+            element={<RouteWithLayout Layout={Layout} Component={AgileTrans} />}
+          />
+          <Route
+            path="/data-analytics"
+            element={<RouteWithLayout Layout={Layout} Component={BigData} />}
+          />
+          <Route
+            path="/cloud-migration"
+            element={
+              <RouteWithLayout Layout={Layout} Component={CloudMigration} />
+            }
+          />
+          <Route
+            path="/devOps-automation"
+            element={<RouteWithLayout Layout={Layout} Component={DevOps} />}
+          />
+          <Route
+            path="/security-compliance"
+            element={<RouteWithLayout Layout={Layout} Component={Security} />}
+          />
+          {/* <Route
+            path="/pmaas"
+            element={<RouteWithLayout Layout={Layout} Component={PMAAS} />}
+          /> */}
+          <Route
+            path="/biko-beta"
+            element={<RouteWithLayout Layout={Layout} Component={BikoBeta} />}
+          />
+          <Route
+            path="/schull-io"
+            element={<RouteWithLayout Layout={Layout} Component={SchullIO} />}
+          />
+          <Route
+            path="/cloud-paddie"
+            element={
+              <RouteWithLayout Layout={Layout} Component={CloudPaddie} />
+            }
+          />
+          <Route
+            path="/banksla"
+            element={<RouteWithLayout Layout={Layout} Component={BanksLa} />}
+          />
+        </Routes>
+      </BrowserRouter>
+
+      {/* <BrowserRouter>
         <Navbar />
 
         <Routes>
-          <Route path="/" element={<Home />}></Route>
-        </Routes>
-        <Routes>
+          <Route exact path="/" element={<Home />}></Route>
+
           <Route path="/about" element={<About />}></Route>
-        </Routes>
-        <Routes>
+
           <Route path="/contact" element={<Contact />}></Route>
-        </Routes>
-        <Routes>
+
           <Route path="/services" element={<Services />}></Route>
-        </Routes>
-        <Routes>
+
           <Route path="/software-development" element={<SoftwareDev />}></Route>
-        </Routes>
-        <Routes>
+
           <Route path="/agile-transformation" element={<AgileTrans />}></Route>
-        </Routes>
-        <Routes>
+
           <Route path="/data-analytics" element={<BigData />}></Route>
-        </Routes>
-        <Routes>
+
           <Route path="/cloud-migration" element={<CloudMigration />}></Route>
-        </Routes>
-        <Routes>
+
           <Route path="/devOps-automation" element={<DevOps />}></Route>
-        </Routes>
-        <Routes>
+
           <Route path="/security-compliance" element={<Security />}></Route>
-        </Routes>
-        <Routes>
+
           <Route path="/schull-io" element={<SchullIO />}></Route>
-        </Routes>
-        <Routes>
+
           <Route path="/cloud-paddie" element={<CloudPaddie />}></Route>
-        </Routes>
-        <Routes>
+
           <Route path="/biko-beta" element={<BikoBeta />}></Route>
-        </Routes>
-        <Routes>
+
           <Route path="/banksla" element={<BanksLa />}></Route>
         </Routes>
 
         <Footer />
-      </BrowserRouter>
+      </BrowserRouter> */}
     </>
   );
 }

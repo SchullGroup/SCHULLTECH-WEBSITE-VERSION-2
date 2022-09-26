@@ -1,4 +1,5 @@
 import React from 'react';
+import { NavLink } from 'react-router-dom';
 import Logo from '../assets/SchulltechLogo.png';
 
 function Footer() {
@@ -22,9 +23,19 @@ function Footer() {
           <div className="lg:pt-16 lg:pl-20">
             <h6 className="text-lg font-bold">IT Service</h6>
             <ul className="pt-4">
-              <li className="py-2 text-sm">Cloud Computing </li>
-              <li className="py-2 text-sm">Software Development </li>
-              <li className="py-2 text-sm">Agile Transformation</li>
+              <li className="py-2 text-sm">
+                <NavLink to={'/cloud-migration'}>Cloud Computing</NavLink>
+              </li>
+              <li className="py-2 text-sm">
+                <NavLink to={'/software-development'}>
+                  Software Development
+                </NavLink>
+              </li>
+              <li className="py-2 text-sm">
+                <NavLink to={'/agile-transformation'}>
+                  Agile Transformation
+                </NavLink>
+              </li>
               <li className="py-2 text-sm">Data Intelligence & Engineering</li>
               <li className="py-2 text-sm">Blockchain Technologies</li>
               <li className="py-2 text-sm">Cybersecurity</li>
@@ -33,8 +44,12 @@ function Footer() {
           <div className="lg:pt-16 lg:pl-20">
             <h6 className="text-lg font-bold">Company</h6>
             <ul className="pt-4">
-              <li className="py-2 text-sm">About Us </li>
-              <li className="py-2 text-sm">Services </li>
+              <li className="py-2 text-sm">
+                <NavLink to={'/about'}>About</NavLink>
+              </li>
+              <li className="py-2 text-sm">
+                <NavLink to={'/services'}>Services</NavLink>
+              </li>
               <li className="py-2 text-sm">Career </li>
             </ul>
           </div>
