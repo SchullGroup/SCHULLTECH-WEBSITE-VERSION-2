@@ -1,4 +1,4 @@
-import React, { useRef, useEffect } from 'react';
+import React, { useRef, useLayoutEffect, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import iPadHand from '../../assets/image5.png';
 import Biko from '../../assets/IpadScreen.png';
@@ -10,30 +10,33 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 gsap.registerPlugin(ScrollTrigger);
 
 function OurProducts() {
-  const iPadRef = useRef(null);
-  useEffect(() => {
-    const el = iPadRef.current;
-    let sections = gsap.utils.toArray('.panel');
+  const panels = useRef([]);
+  const panelsContainer = useRef();
 
-    gsap.to(sections, {
-      xPercent: -100 * (sections.length - 1),
+  const createPanelsRefs = (panel, index) => {
+    panels.current[index] = panel;
+  };
+
+  useLayoutEffect(() => {
+    const totalPanels = panels.current.length;
+
+    gsap.to(panels.current, {
+      xPercent: -100 * (totalPanels - 1),
       ease: 'none',
-      duration: 5,
       scrollTrigger: {
-        trigger: '.screen',
-        end: 'top 700px',
+        trigger: panelsContainer.current,
         pin: true,
-        // pinSpacing: false,
-        // markers: true,
-        scrub: 20,
-        snap: 1 / (sections.length - 1),
-        // end: () => '+=' + el.offsetWidth,
+        scrub: 1,
+        snap: 1 / (totalPanels - 1),
+        // base vertical scrolling on how wide the container is so it feels more natural.
+        end: () => '+=' + panelsContainer.current.offsetWidth,
       },
     });
   }, []);
+
   return (
     <>
-      <section className="w-full py-16 lg:py-28 px-4">
+      <section className="w-full py-16 lg:py-28 px-0">
         <div className="max-w-[1280px] mx-auto">
           <h2 className="text-[#373737] font-bold lg:text-3xl text-2xl">
             Our Product
@@ -47,11 +50,15 @@ function OurProducts() {
           </p>
         </div>
       </section>
-      {/* <div
+      <div
         className="lg:flex flex-nowrap h-[100vh] w-[400%] screen"
-        ref={iPadRef}
+        ref={panelsContainer}
       >
-        <section className="mx-auto grid md:grid-cols-2 panel">
+        {/* BIKO */}
+        <section
+          className="mx-auto grid md:grid-cols-2 panel"
+          ref={(e) => createPanelsRefs(e, 0)}
+        >
           <div className="px-4 md:px-20 flex flex-col justify-center">
             <Link to={'/biko-beta'}>
               <h1 className="text-[#E80976] lg:text-4xl  text-2xl font-bold">
@@ -83,7 +90,11 @@ function OurProducts() {
           </div>
         </section>
 
-        <section className="mx-auto grid md:grid-cols-2 panel">
+        {/* SCHULL.IO */}
+        <section
+          className="mx-auto grid md:grid-cols-2 panel"
+          ref={(e) => createPanelsRefs(e, 1)}
+        >
           <div className="px-4 md:px-20 flex flex-col justify-center">
             <Link to={'/schull-io'}>
               <h1 className="text-[#FFCC00] lg:text-4xl text-2xl font-bold pt-8 md:pt-0">
@@ -119,7 +130,11 @@ function OurProducts() {
           </div>
         </section>
 
-        <section className="mx-auto grid md:grid-cols-2 panel">
+        {/* BANKS.LA */}
+        <section
+          className="mx-auto grid md:grid-cols-2 panel"
+          ref={(e) => createPanelsRefs(e, 2)}
+        >
           <div className="px-4 md:px-20 flex flex-col justify-center">
             <Link to={'/banksla'}>
               <h1 className="text-[#F04D22] lg:text-4xl text-2xl font-bold pt-8 md:pt-0">
@@ -151,7 +166,11 @@ function OurProducts() {
           </div>
         </section>
 
-        <section className="mx-auto grid md:grid-cols-2 panel">
+        {/* CLOUD PADDIE */}
+        <section
+          className="mx-auto grid md:grid-cols-2 panel"
+          ref={(e) => createPanelsRefs(e, 3)}
+        >
           <div className="px-4 md:px-20 flex flex-col justify-center">
             <Link to={'/cloud-paddie'}>
               <h1 className="text-[#6698FF] lg:text-4xl text-2xl font-bold pt-8 md:pt-0">
@@ -182,7 +201,7 @@ function OurProducts() {
             <img className="relative top-36 left-8" src={Cloud} alt="cloud" />
           </div>
         </section>
-      </div> */}
+      </div>
     </>
   );
 }
