@@ -51,7 +51,6 @@ function OurProducts() {
         className="lg:flex flex-nowrap h-[100vh] w-[400%] screen"
         ref={iPadRef}
       >
-        {/* BIKO */}
         <section className="mx-auto grid md:grid-cols-2 panel">
           <div className="px-4 md:px-20 flex flex-col justify-center">
             <Link to={'/biko-beta'}>
@@ -84,7 +83,6 @@ function OurProducts() {
           </div>
         </section>
 
-        {/* SCHULL.IO */}
         <section className="mx-auto grid md:grid-cols-2 panel">
           <div className="px-4 md:px-20 flex flex-col justify-center">
             <Link to={'/schull-io'}>
@@ -121,7 +119,6 @@ function OurProducts() {
           </div>
         </section>
 
-        {/* BANKS.LA */}
         <section className="mx-auto grid md:grid-cols-2 panel">
           <div className="px-4 md:px-20 flex flex-col justify-center">
             <Link to={'/banksla'}>
@@ -154,7 +151,6 @@ function OurProducts() {
           </div>
         </section>
 
-        {/* CLOUD PADDIE */}
         <section className="mx-auto grid md:grid-cols-2 panel">
           <div className="px-4 md:px-20 flex flex-col justify-center">
             <Link to={'/cloud-paddie'}>

@@ -20,6 +20,7 @@ import BikoBeta from './Pages/CaseStudy/BikoBeta';
 import BanksLa from './Pages/CaseStudy/BanksLa';
 import Layout from './Layout/Layout';
 import ScrollToTop from './ScrollToTop';
+import Career from './Pages/Career/Career';
 // import PMAAS from './Pages/Services/PMAAS';
 
 function RouteWithLayout({ Layout, Component, ...rest }) {
@@ -102,44 +103,12 @@ function App() {
             path="/banksla"
             element={<RouteWithLayout Layout={Layout} Component={BanksLa} />}
           />
+          <Route
+            path="/career"
+            element={<RouteWithLayout Layout={Layout} Component={Career} />}
+          />
         </Routes>
       </BrowserRouter>
-
-      {/* <BrowserRouter>
-        <Navbar />
-
-        <Routes>
-          <Route exact path="/" element={<Home />}></Route>
-
-          <Route path="/about" element={<About />}></Route>
-
-          <Route path="/contact" element={<Contact />}></Route>
-
-          <Route path="/services" element={<Services />}></Route>
-
-          <Route path="/software-development" element={<SoftwareDev />}></Route>
-
-          <Route path="/agile-transformation" element={<AgileTrans />}></Route>
-
-          <Route path="/data-analytics" element={<BigData />}></Route>
-
-          <Route path="/cloud-migration" element={<CloudMigration />}></Route>
-
-          <Route path="/devOps-automation" element={<DevOps />}></Route>
-
-          <Route path="/security-compliance" element={<Security />}></Route>
-
-          <Route path="/schull-io" element={<SchullIO />}></Route>
-
-          <Route path="/cloud-paddie" element={<CloudPaddie />}></Route>
-
-          <Route path="/biko-beta" element={<BikoBeta />}></Route>
-
-          <Route path="/banksla" element={<BanksLa />}></Route>
-        </Routes>
-
-        <Footer />
-      </BrowserRouter> */}
     </>
   );
 }
