@@ -47,7 +47,7 @@ function OurProducts() {
           </p>
         </div>
       </section>
-      <div
+      {/* <div
         className="lg:flex flex-nowrap h-[100vh] w-[400%] screen"
         ref={iPadRef}
       >
@@ -182,7 +182,7 @@ function OurProducts() {
             <img className="relative top-36 left-8" src={Cloud} alt="cloud" />
           </div>
         </section>
-      </div>
+      </div> */}
     </>
   );
 }
