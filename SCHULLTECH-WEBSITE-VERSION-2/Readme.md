@@ -1,4 +1,4 @@
-This is an explanation some steps we took resolve gsap animation bug in the [OurProduct.jsx](src/Pages/Home/OurProduct.jsx)
+This is an explanation some steps we took resolve gsap animation bug in the [OurProduct.jsx](src/Pages/Home/OurProducts.jsx)
 # The Problem
 
 The React Strict mode is React 18 follow these step of `mount` >> `unmount` >> `mount` to ensure that all function are cleaned up. Unfortunately this affect the way 
