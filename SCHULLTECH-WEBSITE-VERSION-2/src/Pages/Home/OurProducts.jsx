@@ -1,4 +1,4 @@
-import React, { useRef, useEffect } from 'react';
+import React, { useRef, useLayoutEffect, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import iPadHand from '../../assets/image5.png';
 import Biko from '../../assets/IpadScreen.png';
@@ -10,30 +10,34 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 gsap.registerPlugin(ScrollTrigger);
 
 function OurProducts() {
-  const iPadRef = useRef(null);
-  useEffect(() => {
-    const el = iPadRef.current;
-    let sections = gsap.utils.toArray('.panel');
 
-    gsap.to(sections, {
-      xPercent: -100 * (sections.length - 1),
-      ease: 'none',
-      duration: 5,
+  const panels = useRef([]);
+  const panelsContainer = useRef();
+
+  const createPanelsRefs = (panel, index) => {
+    panels.current[index] = panel;
+  };
+
+  useLayoutEffect(() => {
+    const totalPanels = panels.current.length;
+
+    gsap.to(panels.current, {
+      xPercent: -100 * (totalPanels - 1),
+      ease: "none",
       scrollTrigger: {
-        trigger: '.screen',
-        // end: 'top 700px',
+        trigger: panelsContainer.current,
         pin: true,
-        // pinSpacing: false,
-        // markers: true,
         scrub: 1,
-        snap: 1 / (sections.length - 1),
-        // end: () => '+=' + el.offsetWidth,
-      },
+        snap: 1 / (totalPanels - 1),
+        // base vertical scrolling on how wide the container is so it feels more natural.
+        end: () => "+=" + panelsContainer.current.offsetWidth
+      }
     });
   }, []);
+
   return (
     <>
-      <section className="w-full py-16 lg:py-28 px-4">
+      <section className="w-full py-16 lg:py-28 px-0">
         <div className="max-w-[1280px] mx-auto">
           <h2 className="text-[#373737] font-bold lg:text-3xl text-2xl">
             Our Product
@@ -49,11 +53,11 @@ function OurProducts() {
       </section>
 
       <div
-        className="lg:flex flex-nowrap h-[80vh] w-[400%] screen"
-        ref={iPadRef}
+        className="lg:flex flex-nowrap h-[100vh] w-[400%] screen"
+        ref={panelsContainer}
       >
         {/* BIKO */}
-        <section className="mx-auto grid md:grid-cols-2 panel">
+        <section className="mx-auto grid md:grid-cols-2 panel" ref={(e) => createPanelsRefs(e, 0)}>
           <div className="px-4 md:px-20 flex flex-col justify-center">
             <Link to={'/'}>
               <h1 className="text-[#E80976] lg:text-4xl  text-2xl font-bold">
@@ -86,7 +90,7 @@ function OurProducts() {
         </section>
 
         {/* SCHULL.IO */}
-        <section className="mx-auto grid md:grid-cols-2 panel">
+        <section className="mx-auto grid md:grid-cols-2 panel" ref={(e) => createPanelsRefs(e, 1)}>
           <div className="px-4 md:px-20 flex flex-col justify-center">
             <Link to={'/'}>
               <h1 className="text-[#FFCC00] lg:text-4xl text-2xl font-bold pt-8 md:pt-0">
@@ -123,7 +127,7 @@ function OurProducts() {
         </section>
 
         {/* BANKS.LA */}
-        <section className="mx-auto grid md:grid-cols-2 panel">
+        <section className="mx-auto grid md:grid-cols-2 panel" ref={(e) => createPanelsRefs(e, 2)}>
           <div className="px-4 md:px-20 flex flex-col justify-center">
             <Link to={'/'}>
               <h1 className="text-[#F04D22] lg:text-4xl text-2xl font-bold pt-8 md:pt-0">
@@ -156,7 +160,7 @@ function OurProducts() {
         </section>
 
         {/* CLOUD PADDIE */}
-        <section className="mx-auto grid md:grid-cols-2 panel">
+        <section className="mx-auto grid md:grid-cols-2 panel" ref={(e) => createPanelsRefs(e, 3)}>
           <div className="px-4 md:px-20 flex flex-col justify-center">
             <Link to={'/'}>
               <h1 className="text-[#6698FF] lg:text-4xl text-2xl font-bold pt-8 md:pt-0">
