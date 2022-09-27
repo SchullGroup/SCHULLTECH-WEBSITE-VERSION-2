@@ -8,7 +8,6 @@ import WhoAreWe from './WhoAreWe';
 function Home() {
   return (
     <>
-      
       <Hero />
       <OurServices />
       <OurProducts />

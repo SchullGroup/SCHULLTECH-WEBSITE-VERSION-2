@@ -51,7 +51,6 @@ function OurProducts() {
           </p>
         </div>
       </section>
-
       <div
         className="lg:flex flex-nowrap h-[100vh] w-[400%] screen"
         ref={panelsContainer}
@@ -59,7 +58,7 @@ function OurProducts() {
         {/* BIKO */}
         <section className="mx-auto grid md:grid-cols-2 panel" ref={(e) => createPanelsRefs(e, 0)}>
           <div className="px-4 md:px-20 flex flex-col justify-center">
-            <Link to={'/'}>
+            <Link to={'/biko-beta'}>
               <h1 className="text-[#E80976] lg:text-4xl  text-2xl font-bold">
                 Biko Beta
               </h1>
@@ -92,7 +91,7 @@ function OurProducts() {
         {/* SCHULL.IO */}
         <section className="mx-auto grid md:grid-cols-2 panel" ref={(e) => createPanelsRefs(e, 1)}>
           <div className="px-4 md:px-20 flex flex-col justify-center">
-            <Link to={'/'}>
+            <Link to={'/schull-io'}>
               <h1 className="text-[#FFCC00] lg:text-4xl text-2xl font-bold pt-8 md:pt-0">
                 Schull.io
               </h1>
@@ -129,7 +128,7 @@ function OurProducts() {
         {/* BANKS.LA */}
         <section className="mx-auto grid md:grid-cols-2 panel" ref={(e) => createPanelsRefs(e, 2)}>
           <div className="px-4 md:px-20 flex flex-col justify-center">
-            <Link to={'/'}>
+            <Link to={'/banksla'}>
               <h1 className="text-[#F04D22] lg:text-4xl text-2xl font-bold pt-8 md:pt-0">
                 Banks.LA
               </h1>
@@ -162,7 +161,7 @@ function OurProducts() {
         {/* CLOUD PADDIE */}
         <section className="mx-auto grid md:grid-cols-2 panel" ref={(e) => createPanelsRefs(e, 3)}>
           <div className="px-4 md:px-20 flex flex-col justify-center">
-            <Link to={'/'}>
+            <Link to={'/cloud-paddie'}>
               <h1 className="text-[#6698FF] lg:text-4xl text-2xl font-bold pt-8 md:pt-0">
                 Cloud Paddie
               </h1>

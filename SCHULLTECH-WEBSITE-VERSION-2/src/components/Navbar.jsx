@@ -15,9 +15,10 @@ function Navbar() {
     <>
       <section className="text-[#747171] w-full bg-[#f9f9f9]">
         <div className="flex justify-between items-center h-24 mx-auto px-4 max-w-[1280px]">
-          <a href="">
+          <NavLink to={'/'}>
             <img src={Logo} alt="" />
-          </a>
+          </NavLink>
+
           <ul className="hidden md:flex items-center gap-4">
             <li className="p-4">
               <NavLink
@@ -85,6 +86,7 @@ function Navbar() {
               <li className="p-4">
                 <ServicesDropdown />
               </li>
+
               <li className="p-4">
                 <NavLink
                   className={({ isActive }) =>
@@ -96,7 +98,9 @@ function Navbar() {
                 </NavLink>
               </li>
 
-              <CasestudyDropdown />
+              <li className="p-4">
+                <CasestudyDropdown />
+              </li>
 
               <li className="p-4">
                 <NavLink

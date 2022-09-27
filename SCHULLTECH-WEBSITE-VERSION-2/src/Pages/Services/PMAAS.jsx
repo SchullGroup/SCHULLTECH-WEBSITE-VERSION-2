@@ -23,17 +23,14 @@ function PMAAS() {
                 management is already a part of the services landscape, it was
                 not overlooked.
               </p>
-              <Link
-                to={'/about'}
-                className="text-sm font-medium  text-[#2D47A2] md:pt-4 pt-3 font-semibold"
-              >
+              {/* <div className="text-sm font-medium  text-[#2D47A2] md:pt-4 pt-3 font-semibold">
                 Learn More
                 <img
                   className="inline-flex items-center pl-1"
                   src={arrow}
                   alt="schulltech arrow"
                 />
-              </Link>
+              </div> */}
             </div>
             <div className="lg:ml-20  pt-8 md:pt-0">
               <img src={Rectangle66} alt="schulltech" />

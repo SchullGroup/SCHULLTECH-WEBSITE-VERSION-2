@@ -5,179 +5,64 @@ import Arrow from '../assets/Vector.svg';
 function ServicesDropdown() {
   return (
     <>
-      <div className="flex justify-center">
-        <div>
-          <div className="dropdown relative">
-            <button
-              className="inline-flex items-center"
-              type="button"
-              id="dropdownMenuButton1"
-              data-bs-toggle="dropdown"
-              aria-expanded="false"
-            >
-              Services
-              <img className="ml-1" src={Arrow} alt="" />
-            </button>
-            <ul
-              className="
-          dropdown-menu
-          min-w-max
-          absolute
+      <div>
+        <button className="uppercase md:normal-case peer inline-flex items-center">
+          Services
+          <img className="ml-1" src={Arrow} alt="schulltech" />
+        </button>
+
+        <div
+          className="absolute
           hidden
+          peer-hover:flex 
+          hover:flex flex-col
           bg-white
-          text-base
-          z-50
-          float-left
           py-2
-          list-none
           text-left
           rounded-lg
-          shadow-lg
-          mt-1
-          hidden
-          m-0
-          bg-clip-padding
-          border-none
-        "
-              aria-labelledby="dropdownMenuButton1"
-            >
-              <li
-                className="dropdown-item
-              text-sm
-              p-4
-              border-b border-[#D1CFCF]
-              font-normal
-              block
-              w-full
-              whitespace-nowrap
-              bg-transparent
-              text-gray-700
-              hover:bg-gray-100"
-              >
-                <Link to={'/cloud-migration'}>Cloud Migration</Link>
-              </li>
-              <li>
-                <a
-                  className="
-              dropdown-item
-              text-sm
-              p-4
-              border-b border-[#D1CFCF]
-              font-normal
-              block
-              w-full
-              whitespace-nowrap
-              bg-transparent
-              text-gray-700
-              hover:bg-gray-100
-            "
-                  href="#"
-                >
-                  Big Data & Analytics
-                </a>
-              </li>
-              <li>
-                <a
-                  className="
-              dropdown-item
-              text-sm
-              p-4
-              border-b border-[#D1CFCF]
-              font-normal
-              block
-              w-full
-              whitespace-nowrap
-              bg-transparent
-              text-gray-700
-              hover:bg-gray-100
-            "
-                  href="#"
-                >
-                  Security & Compliance
-                </a>
-              </li>
-              <li>
-                <a
-                  className="
-              dropdown-item
-              text-sm
-              p-4
-              border-b border-[#D1CFCF]
-              font-normal
-              block
-              w-full
-              whitespace-nowrap
-              bg-transparent
-              text-gray-700
-              hover:bg-gray-100
-            "
-                  href="#"
-                >
-                  Software Development & Integration
-                </a>
-              </li>
-              <li>
-                <a
-                  className="
-              dropdown-item
-              text-sm
-              p-4
-              border-b border-[#D1CFCF]
-              font-normal
-              block
-              w-full
-              whitespace-nowrap
-              bg-transparent
-              text-gray-700
-              hover:bg-gray-100
-            "
-                  href="#"
-                >
-                  PMAAS
-                </a>
-              </li>
-              <li>
-                <a
-                  className="
-              dropdown-item
-              text-sm
-              p-4
-              border-b border-[#D1CFCF]
-              font-normal
-              block
-              w-full
-              whitespace-nowrap
-              bg-transparent
-              text-gray-700
-              hover:bg-gray-100
-            "
-                  href="#"
-                >
-                  Agile Transformation
-                </a>
-              </li>
-              <li>
-                <a
-                  className="
-              dropdown-item
-              text-sm
-              p-4
-              font-normal
-              block
-              w-full
-              whitespace-nowrap
-              bg-transparent
-              text-gray-700
-              hover:bg-gray-100
+          shadow-lg"
+        >
+          <Link
+            className="text-sm p-4 border-b border-[#D1CFCF] hover:bg-gray-200"
+            to={'/cloud-migration'}
+          >
+            Cloud Migration
+          </Link>
 
-            "
-                  href="#"
-                >
-                  DevOps & Automation
-                </a>
-              </li>
-            </ul>
-          </div>
+          <Link
+            className="text-sm p-4 border-b border-[#D1CFCF] hover:bg-gray-200"
+            to={'/data-analytics'}
+          >
+            Big Data & Analytics
+          </Link>
+
+          <Link
+            className="text-sm p-4 border-b border-[#D1CFCF] hover:bg-gray-200"
+            to={'/security-compliance'}
+          >
+            Security & Compliance
+          </Link>
+
+          <Link
+            className="text-sm p-4 border-b border-[#D1CFCF] hover:bg-gray-200"
+            to={'/software-development'}
+          >
+            Software Development & Integration
+          </Link>
+
+          <Link
+            className="text-sm p-4 border-b border-[#D1CFCF] hover:bg-gray-200"
+            to={'/agile-transformation'}
+          >
+            Agile Transformation
+          </Link>
+
+          <Link
+            className="text-sm p-4 border-b hover:bg-gray-200"
+            to={'/devOps-automation'}
+          >
+            DevOps & Automation
+          </Link>
         </div>
       </div>
     </>

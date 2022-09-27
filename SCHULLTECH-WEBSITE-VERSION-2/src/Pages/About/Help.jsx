@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import Group17 from '../../assets/Group17.png';
 import Group26 from '../../assets/Group26.png';
 import Group22 from '../../assets/Group22.png';
@@ -71,11 +72,11 @@ function Help() {
                   improve your organization for maximum efficiency? Collaborate
                   with us now.
                 </p>
-                <a href="/contact">
+                <Link to={'/contact'}>
                   <button className="text-white bg-[#03228F] w-[140px] rounded-md text-sm  my-8  md:mx-0 py-3 ">
                     Contact Us
                   </button>
-                </a>
+                </Link>
               </div>
             </div>
           </div>
