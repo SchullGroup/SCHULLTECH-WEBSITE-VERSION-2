@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { NavLink } from 'react-router-dom';
 import Arrow from '../assets/Vector.svg';
 import Logo from '../assets/SchulltechLogo.png';
@@ -29,6 +29,23 @@ function Navbar() {
     { name: 'Agile Transformation', link: '/agile-transformation' },
     { name: 'DevOps & Automation', link: '/devOps-automation' },
   ];
+
+  let menuRef = useRef();
+
+  useEffect(() => {
+    let outsideClick = (e) => {
+      if (!menuRef.current.contains(e.target)) {
+        setOpen(false);
+      }
+    };
+
+    document.addEventListener('mousedown', outsideClick);
+
+    return () => {
+      document.removeEventListener('mousedown', outsideClick);
+    };
+  });
+
   return (
     <>
       <section className="text-[#747171] w-full bg-[#f9f9f9]">
@@ -136,6 +153,7 @@ function Navbar() {
           </button>
 
           <div
+            ref={menuRef}
             className={
               open
                 ? 'fixed left-0 top-0 w-[75%] h-full border-r border-r-gray-200 bg-[#f9f9f9] ease-out duration-500'
@@ -232,6 +250,7 @@ function Navbar() {
 
               <li className="p-4">
                 <NavLink
+                  onClick={toggleNav}
                   className={({ isActive }) =>
                     isActive ? 'text-[#242323]' : ''
                   }
@@ -242,7 +261,9 @@ function Navbar() {
               </li>
 
               <button className="bg-[#03228F] text-white w-[100px] h-[38px] rounded-lg ml-2 uppercase">
-                <NavLink to={`/contact`}>Contact</NavLink>
+                <NavLink onClick={toggleNav} to={`/contact`}>
+                  Contact
+                </NavLink>
               </button>
             </ul>
           </div>
