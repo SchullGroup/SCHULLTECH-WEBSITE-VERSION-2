@@ -13,7 +13,7 @@ function Security() {
               <img src={Rectangle65} alt="schulltech" />
             </div>
             <div className="flex flex-col justify-center md:ml-16 sm:ml-2 pt-8 md:pt-0">
-              <h1 className="text-[#03228F] lg:text-2xl text-xl font-bold">
+              <h1 className="text-[#03228F] lg:text-3xl text-2xl font-bold">
                 Security & Compliance
               </h1>
               <p className="text-[#747171]  pt-3 lg:pt-5 ">

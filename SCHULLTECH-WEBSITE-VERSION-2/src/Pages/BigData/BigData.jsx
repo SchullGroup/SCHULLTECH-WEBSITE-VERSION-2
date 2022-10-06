@@ -1,23 +1,29 @@
 import React from 'react';
 import rectangle73 from '../../assets/rectangle73.png';
+import Rectangle59 from '../../assets/Rectangle59.svg';
 import BookConsultation from '../../components/BookConsultation';
 
 function BigData() {
   return (
     <>
       <section className="py-8">
-        <div
+        <div className='hidden sm:block'
           style={{
             backgroundImage: `url(${rectangle73})`,
-            height: '382px',
+            height: '450px',
             backgroundSize: 'cover',
             backgroundRepeat: 'no-repeat',
-            width: '100%',
+            // width: '100%',
           }}
-          className="w-full py-16"
         ></div>
+
+        <div className='sm:hidden mx-auto'>
+          <img className='mx-auto' src={Rectangle59} alt="schulltech" />
+        </div>
+
+
         <div className="w-full max-w-[1280px] mx-auto py-16 px-4">
-          <h2 className="text-center text-[#03228F] font-bold lg:text-3xl text-2xl md:pt-8">
+          <h2 className="md:text-center text-[#03228F] font-bold lg:text-3xl text-2xl md:pt-8">
             Big Data & Analytics
           </h2>
           <p className="text-[#373737] pt-4">

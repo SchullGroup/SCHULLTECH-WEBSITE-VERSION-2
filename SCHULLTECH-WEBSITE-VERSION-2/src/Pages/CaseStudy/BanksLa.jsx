@@ -1,5 +1,5 @@
 import React from 'react';
-import BanksHeader from '../../assets/Header39.png';
+import BanksHeader from '../../assets/Group7226.svg';
 import WebLaunchIcon from '../../assets/Vector1.svg';
 import BanksVideo from '../../assets/Group7200.png';
 import PaymentImg from '../../assets/Group7202.png';
@@ -7,32 +7,30 @@ import BGFrame from '../../assets/Frame.png';
 import Phone from '../../assets/MobileWeb.png';
 import GoogleBtn from '../../assets/googlePlay.png';
 import AppleBtn from '../../assets/appleStore.png';
+import ContactUs from '../../components/ContactMobile'
+
 
 function BanksLa() {
   return (
     <>
       <section className="w-full py-16 ">
-        <div className="max-w-[1280px] mx-auto px-4">
-          <div
-            style={{
-              backgroundImage: `url(${BanksHeader})`,
-              height: '630px',
-              backgroundSize: 'cover',
-              backgroundRepeat: 'no-repeat',
-              // width: '100%',
-            }}
-          >
-            <div className="md:pt-60 md:pl-32 md:text-left text-center pt-64">
-              <h1 className="text-[#F04D22] md:text-4xl text-3xl font-bold ">
-                Banks.LA
-              </h1>
-              <p className="text-[#373737] text-lg font-semibold pt-2 ">
-                Real Estate
-              </p>
+        <div className="max-w-[1280px] mx-auto">
+          <div className='grid md:grid-cols-3'>
+            <div className="flex flex-col justify-center px-4  md:pl-32 ">
+             <h1 className="text-[#F04D22] md:text-4xl text-3xl font-bold ">
+              Banks.LA
+             </h1>
+             <p className="text-[#373737] text-lg font-semibold pt-2 ">
+               Real Estate
+             </p>
+            </div>
+            <div className='col-span-2'>
+              <img className='lg:ml-20 ' src={BanksHeader} alt="shull.io" />
             </div>
           </div>
 
-          <div className="py-24 grid md:grid-cols-3">
+          
+          <div className="py-24 grid md:grid-cols-3 px-4">
             <div className="flex flex-col justify-center">
               <h1 className="text-[#373737] lg:text-3xl  text-2xl font-bold">
                 The Challenge
@@ -86,7 +84,7 @@ function BanksLa() {
         </div>
 
         <div className="bg-[#F04D22] py-16">
-          <div className="max-w-[1000px] px-4 mx-auto">
+          <div className="max-w-[900px] px-4 mx-auto">
             <img src={BanksVideo} alt="schull.io" />
           </div>
         </div>
@@ -152,6 +150,9 @@ function BanksLa() {
             </div>
           </div>
         </div>
+
+        <ContactUs/>
+
       </section>
     </>
   );

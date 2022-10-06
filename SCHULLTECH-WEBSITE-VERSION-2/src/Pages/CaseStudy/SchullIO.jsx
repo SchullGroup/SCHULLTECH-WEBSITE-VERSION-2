@@ -1,33 +1,30 @@
 import React from 'react';
-import SchullHeader from '../../assets/Header35.png';
+import SchullHeader from '../../assets/Group7220.svg';
 import WebLaunchIcon from '../../assets/Vector1.svg';
 import SchullVideo from '../../assets/Group7201.png';
+import ContactUs from '../../components/ContactMobile'
 
 function SchullIO() {
   return (
     <>
       <section className="w-full py-16 ">
-        <div className="max-w-[1280px] mx-auto px-4">
-          <div
-            style={{
-              backgroundImage: `url(${SchullHeader})`,
-              height: '630px',
-              backgroundSize: 'cover',
-              backgroundRepeat: 'no-repeat',
-              // width: '100%',
-            }}
-          >
-            <div className="md:pt-60 md:pl-32 md:text-left text-center pt-64">
-              <h1 className="text-[#FFCC00] md:text-4xl text-3xl font-bold ">
-                Schull.io
-              </h1>
-              <p className="text-[#373737] text-lg font-semibold pt-2 ">
-                Edu-Tech
-              </p>
+       
+        <div className="max-w-[1280px] mx-auto">
+          <div className='grid md:grid-cols-3'>
+            <div className="flex flex-col justify-center px-4  md:pl-32 ">
+             <h1 className="text-[#FFCC00] md:text-4xl text-3xl font-bold ">
+              Schull.io
+             </h1>
+             <p className="text-[#373737] text-lg font-semibold pt-2 ">
+              Edu-Tech
+             </p>
+            </div>
+            <div className='col-span-2'>
+              <img className='lg:ml-20 ' src={SchullHeader} alt="shull.io" />
             </div>
           </div>
-
-          <div className="py-24 grid md:grid-cols-3">
+          
+          <div className="py-24 grid md:grid-cols-3 px-4">
             <div className="flex flex-col justify-center">
               <h1 className="text-[#373737] lg:text-3xl  text-2xl font-bold">
                 The Challenge
@@ -81,7 +78,7 @@ function SchullIO() {
         </div>
 
         <div className="bg-[#FFCC00] py-16">
-          <div className="max-w-[1000px] px-4 mx-auto">
+          <div className="max-w-[900px] px-4 mx-auto">
             <img src={SchullVideo} alt="schull.io" />
           </div>
         </div>
@@ -102,6 +99,8 @@ function SchullIO() {
             nulla facilisi.
           </p>
         </div>
+
+        <ContactUs/>
       </section>
     </>
   );

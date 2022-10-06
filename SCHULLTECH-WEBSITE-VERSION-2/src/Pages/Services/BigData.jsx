@@ -10,7 +10,7 @@ function BigData() {
         <div className="bg-[#FFF6F6] w-full py-16">
           <div className="max-w-[1280px] mx-auto px-4 grid md:grid-cols-2">
             <div className="flex flex-col justify-center">
-              <h1 className="text-[#03228F] lg:text-2xl text-xl font-bold ">
+              <h1 className="text-[#03228F] lg:text-3xl text-2xl font-bold ">
                 Big Data & Analytics
               </h1>
               <p className="text-[#747171]  pt-3 lg:pt-5 ">

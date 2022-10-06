@@ -1,12 +1,13 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import HelpBG from '../../assets/HelpBg.png';
+import ContactUs from '../../components/ContactMobile';
 
 function NeedHelp() {
   return (
     <>
       <section
-        className="w-full px-4 my-24 "
+        className="hidden md:block w-full px-4 my-24 "
         style={{
           backgroundImage: `url(${HelpBG})`,
           // height: '320px',
@@ -31,6 +32,8 @@ function NeedHelp() {
           </div>
         </div>
       </section>
+              <ContactUs/>
+
     </>
   );
 }

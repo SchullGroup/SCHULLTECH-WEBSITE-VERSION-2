@@ -54,7 +54,7 @@ function Navbar() {
             <img src={Logo} alt="" />
           </NavLink>
 
-          <ul className="hidden md:flex items-center gap-3">
+          <ul className="hidden lg:flex items-center gap-3">
             <li className="p-4">
               <NavLink
                 className={({ isActive }) => (isActive ? 'text-[#242323]' : '')}
@@ -103,6 +103,16 @@ function Navbar() {
               </NavLink>
             </li>
 
+            <li className="p-4">
+              <NavLink
+                className={({ isActive }) => (isActive ? 'text-[#242323]' : '')}
+                to={`/career`}
+              >
+                Career
+              </NavLink>
+            </li>
+
+
             <div>
               <button className="uppercase md:normal-case peer inline-flex items-center">
                 Case Study
@@ -134,12 +144,14 @@ function Navbar() {
             </div>
 
             <li className="p-4">
-              <NavLink
-                className={({ isActive }) => (isActive ? 'text-[#242323]' : '')}
-                to={`/training`}
-              >
-                Training
-              </NavLink>
+              <a onClick={toggleNav}
+                className={({ isActive }) =>
+                    isActive ? 'text-[#242323]' : ''
+                  } 
+                href="https://schull.io" target="_blank">
+                    Training
+              </a>
+              
             </li>
 
             <button className="bg-[#03228F] text-white w-[140px] h-[48px] ml-8 rounded-lg">
@@ -148,7 +160,7 @@ function Navbar() {
           </ul>
 
           {/* MOBILE NAV */}
-          <button onClick={toggleNav} className="block md:hidden">
+          <button onClick={toggleNav} className="block lg:hidden">
             {open ? <AiOutlineClose size={28} /> : <AiOutlineBars size={28} />}
           </button>
 
@@ -176,7 +188,7 @@ function Navbar() {
               </li>
 
               <div className="p-4">
-                <button className="uppercase md:normal-case peer inline-flex items-center">
+                <button className="uppercase lg:normal-case peer inline-flex items-center">
                   Services
                   <img className="ml-1" src={Arrow} alt="schulltech" />
                 </button>
@@ -217,8 +229,19 @@ function Navbar() {
                 </NavLink>
               </li>
 
+              <li className="p-4" onClick={toggleNav}>
+                <NavLink
+                  className={({ isActive }) =>
+                    isActive ? 'text-[#242323]' : ''
+                  }
+                  to={`/career`}
+                >
+                  Career
+                </NavLink>
+              </li>
+
               <div className="p-4">
-                <button className="uppercase md:normal-case peer inline-flex items-center">
+                <button className="uppercase lg:normal-case peer inline-flex items-center">
                   Case Study
                   <img className="ml-1" src={Arrow} alt="schulltech" />
                 </button>
@@ -249,15 +272,14 @@ function Navbar() {
               </div>
 
               <li className="p-4">
-                <NavLink
-                  onClick={toggleNav}
+                <a onClick={toggleNav}
                   className={({ isActive }) =>
                     isActive ? 'text-[#242323]' : ''
-                  }
-                  to={`/training`}
-                >
-                  Training
-                </NavLink>
+                  } 
+                  href="https://schull.io" target="_blank">
+                    Training
+                </a>
+                
               </li>
 
               <button className="bg-[#03228F] text-white w-[100px] h-[38px] rounded-lg ml-2 uppercase">

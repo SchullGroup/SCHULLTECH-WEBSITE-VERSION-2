@@ -8,7 +8,7 @@ function BookConsultation() {
       <section className="md:my-32 my-4 mb-8">
         <div className="bg-[#172451] w-full ">
           <div className="mx-auto px-4 grid md:grid-cols-2">
-            <div className="flex flex-col justify-center text-white text-center md:text-start md:pl-8">
+            <div className="flex flex-col justify-center text-white md:pl-8">
               <h2 className="font-bold lg:text-3xl text-2xl pt-8">
                 Book a Consultation
               </h2>
@@ -25,11 +25,14 @@ function BookConsultation() {
                 </button>
               </Link>
             </div>
-            <div className="hidden md:block lg:ml-20 ">
-              <img src={BookImage} alt="schulltech" />
+            <div className="hidden lg:block lg:ml-20 ">
+              <img src={BookImage} alt="schulltech" /> 
             </div>
           </div>
         </div>
+
+        <img className='mx-auto md:hidden' src={BookImage}  />
+
       </section>
     </>
   );

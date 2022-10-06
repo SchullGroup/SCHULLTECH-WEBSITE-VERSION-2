@@ -1,33 +1,31 @@
 import React from 'react';
-import BikoHeader from '../../assets/Header37.png';
+import BikoHeader from '../../assets/Group7225.svg';
 import WebLaunchIcon from '../../assets/Vector1.svg';
 import BikoVideo from '../../assets/Group7199.png';
+import ContactUs from '../../components/ContactMobile'
+
+
 
 function BikoBeta() {
   return (
     <>
       <section className="w-full py-16 ">
-        <div className="max-w-[1280px] mx-auto px-4">
-          <div
-            style={{
-              backgroundImage: `url(${BikoHeader})`,
-              height: '630px',
-              backgroundSize: 'cover',
-              backgroundRepeat: 'no-repeat',
-              // width: '100%',
-            }}
-          >
-            <div className="md:pt-60 md:pl-32 md:text-left text-center pt-64">
-              <h1 className="text-[#E80976] md:text-4xl text-3xl font-bold ">
-                Biko Beta
-              </h1>
-              <p className="text-[#373737] text-lg font-semibold pt-2 ">
-                Health App
-              </p>
+        <div className="max-w-[1280px] mx-auto">
+          <div className='grid md:grid-cols-3'>
+            <div className="flex flex-col justify-center px-4  md:pl-32 ">
+             <h1 className="text-[#E80976] md:text-4xl text-3xl font-bold ">
+              Biko Beta
+             </h1>
+             <p className="text-[#373737] text-lg font-semibold pt-2 ">
+              Health App
+             </p>
+            </div>
+            <div className='col-span-2'>
+              <img className='' src={BikoHeader} alt="shull.io" />
             </div>
           </div>
 
-          <div className="py-24 grid md:grid-cols-3">
+          <div className="py-24 grid md:grid-cols-3 px-4">
             <div className="flex flex-col justify-center">
               <h1 className="text-[#373737] lg:text-3xl  text-2xl font-bold">
                 The Challenge
@@ -70,7 +68,7 @@ function BikoBeta() {
               <br />
               <a
                 className="inline-flex items-center font-semibold"
-                href="https://schulltech.com/Case-study-our-client"
+                href="https://mybiko.com/"
                 target="_blank"
               >
                 <p>Launch website</p>
@@ -81,7 +79,7 @@ function BikoBeta() {
         </div>
 
         <div className="bg-[#E80976] py-16">
-          <div className="max-w-[1000px] px-4 mx-auto">
+          <div className="max-w-[900px] px-4 mx-auto">
             <img src={BikoVideo} alt="schull.io" />
           </div>
         </div>
@@ -102,6 +100,8 @@ function BikoBeta() {
             nulla facilisi.
           </p>
         </div>
+
+        <ContactUs/>
       </section>
     </>
   );

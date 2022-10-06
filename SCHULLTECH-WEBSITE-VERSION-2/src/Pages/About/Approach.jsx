@@ -11,7 +11,7 @@ function Approach() {
         className="w-full px-4 py-8 my-20"
         style={{
           backgroundColor: 'rgba(205, 211, 233, 0.2)',
-        }}
+        }} 
       >
         <div className="max-w-[800px] mx-auto pb-8">
           <div className="flex flex-col justify-center  mx-auto pt-8 text-center">
@@ -26,10 +26,10 @@ function Approach() {
         </div>
 
         <div className="max-w-[1280px] mx-auto flex justify-around items-center flex-wrap py-8">
-          <img className="mt-[20px]" src={Group151} alt="schulltech" />
-          <img className="mt-[-30px]" src={Group152} alt="schulltech" />
-          <img className="mt-[20px] " src={Group153} alt="schulltech" />
-          <img className="mt-[-30px]" src={Group154} alt="schulltech" />
+          <img className="mb-16 lg:mt-[20px]" src={Group151} alt="schulltech" />
+          <img className="mb-16 lg:mt-[-30px]" src={Group152} alt="schulltech" />
+          <img className="mb-16 lg:mt-[20px] " src={Group153} alt="schulltech" />
+          <img className="mb-16 lg:mt-[-30px]" src={Group154} alt="schulltech" />
         </div>
       </section>
     </>

@@ -3,14 +3,15 @@ import { Link } from 'react-router-dom';
 import Group17 from '../../assets/Group17.png';
 import Group26 from '../../assets/Group26.png';
 import Group22 from '../../assets/Group22.png';
+import ContactUs from '../../components/ContactMobile';
 
 function Help() {
   return (
     <>
-      <section>
+      <section className='hidden md:block'>
         <div className="w-full p-4 md:p-0 mx-auto flex justify-center items-center my-16">
           <div className="bg-white rounded-xl shadow-xl border border-white py-16 md:py-32 w-[559px] ">
-            <div className="pl-8 md:pl-16">
+            <div className="pl-8 md:pl-6 lg:pl-16">
               <h3 className="text-[#2D47A2] text-lg lg:text-2xl font-semibold md:pt-8">
                 HOW CAN WE HELP YOU OUT?
               </h3>
@@ -60,7 +61,7 @@ function Help() {
               //   width: 'auto',
               height: '403px',
             }}
-            className="hidden md:flex flex-col justify-center items-center"
+            className="flex flex-col justify-center items-center"
           >
             <div className="mx-auto">
               <div className="flex flex-col justify-center  mx-auto items-center text-center py-16">
@@ -82,6 +83,8 @@ function Help() {
           </div>
         </div>
       </section>
+
+      <ContactUs/>
     </>
   );
 }
