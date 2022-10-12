@@ -36,7 +36,7 @@ function OurProducts() {
 
   return (
     <>
-      <section className="w-full py-16 lg:py-28 px-0">
+      <section className="w-full py-16 lg:py-28 px-4">
         <div className="max-w-[1280px] mx-auto">
           <h2 className="text-[#373737] font-bold lg:text-3xl text-2xl">
             Our Product
@@ -51,7 +51,7 @@ function OurProducts() {
         </div>
       </section>
       <div
-        className="lg:flex flex-nowrap h-[100vh] w-[400%] screen"
+        className="xl:flex flex-nowrap h-[100vh] w-[400%] hidden"
         ref={panelsContainer}
       >
         {/* BIKO */}
@@ -65,9 +65,9 @@ function OurProducts() {
                 Biko Beta
               </h1>
               <p className="text-[#373737] lg:text-lg font-semibold pt-2 ">
-                Cloud Community
+                Health App
               </p>
-              <p className="text-[#373737]  pt-3 ">
+              <p className="text-[#373737] pt-3 ">
                 Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed
                 diam nonummy nibh euismod tincidunt ut laoreet dolore magna
                 aliquam erat volutpat. Ut wisi enim ad minim veniam, quis
@@ -76,6 +76,7 @@ function OurProducts() {
               </p>
             </Link>
           </div>
+
           <div
             className="hidden md:block"
             style={{
@@ -101,7 +102,7 @@ function OurProducts() {
                 Schull.io
               </h1>
               <p className="text-[#373737] lg:text-lg font-semibold pt-2 ">
-                Cloud Community
+                Edu-Tech
               </p>
               <p className="text-[#373737] pt-3 ">
                 Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed
@@ -141,7 +142,7 @@ function OurProducts() {
                 Banks.LA
               </h1>
               <p className="text-[#373737] lg:text-lg font-semibold pt-2 ">
-                Cloud Community
+                Real Estate
               </p>
               <p className="text-[#373737]  pt-3 ">
                 Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed

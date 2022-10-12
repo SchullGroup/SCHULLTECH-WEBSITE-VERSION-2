@@ -11,6 +11,37 @@ function Navbar() {
     setOpen(!open);
   };
 
+  // const [value, setValue] = useState();
+
+  // const refresh = () => {
+  //   // it re-renders the component
+  //   setValue({});
+  // };
+
+  const handleRefresh = () => {
+    // by calling this method react re-renders the component
+    setState({});
+  };
+
+  // const refreshPage = () => {
+  //   window.location.reload(true);
+  // };
+
+  let menuRef = useRef();
+  useEffect(() => {
+    let outsideClick = (e) => {
+      if (!menuRef.current.contains(e.target)) {
+        setOpen(false);
+      }
+    };
+
+    document.addEventListener('mousedown', outsideClick);
+
+    return () => {
+      document.removeEventListener('mousedown', outsideClick);
+    };
+  });
+
   const casestudyDropdown = [
     { id: 1, name: 'Biko Beta', link: '/biko-beta' },
     { id: 2, name: 'Banks.La', link: '/banksla' },
@@ -30,28 +61,12 @@ function Navbar() {
     { name: 'DevOps & Automation', link: '/devOps-automation' },
   ];
 
-  let menuRef = useRef();
-
-  useEffect(() => {
-    let outsideClick = (e) => {
-      if (!menuRef.current.contains(e.target)) {
-        setOpen(false);
-      }
-    };
-
-    document.addEventListener('mousedown', outsideClick);
-
-    return () => {
-      document.removeEventListener('mousedown', outsideClick);
-    };
-  });
-
   return (
     <>
       <section className="text-[#747171] w-full bg-[#f9f9f9]">
         <div className="flex justify-between items-center h-24 mx-auto px-4 max-w-[1280px]">
           <NavLink to={'/'}>
-            <img src={Logo} alt="" />
+            <img src={Logo} alt="logo" />
           </NavLink>
 
           <ul className="hidden lg:flex items-center gap-3">
@@ -96,6 +111,7 @@ function Navbar() {
 
             <li className="p-4">
               <NavLink
+                onClick={handleRefresh}
                 className={({ isActive }) => (isActive ? 'text-[#242323]' : '')}
                 to={`/about`}
               >
@@ -111,7 +127,6 @@ function Navbar() {
                 Career
               </NavLink>
             </li>
-
 
             <div>
               <button className="uppercase md:normal-case peer inline-flex items-center">
@@ -144,14 +159,9 @@ function Navbar() {
             </div>
 
             <li className="p-4">
-              <a onClick={toggleNav}
-                className={({ isActive }) =>
-                    isActive ? 'text-[#242323]' : ''
-                  } 
-                href="https://schull.io" target="_blank">
-                    Training
+              <a href="https://schull.io" target="_blank">
+                Training
               </a>
-              
             </li>
 
             <button className="bg-[#03228F] text-white w-[140px] h-[48px] ml-8 rounded-lg">
@@ -272,17 +282,12 @@ function Navbar() {
               </div>
 
               <li className="p-4">
-                <a onClick={toggleNav}
-                  className={({ isActive }) =>
-                    isActive ? 'text-[#242323]' : ''
-                  } 
-                  href="https://schull.io" target="_blank">
-                    Training
+                <a onClick={toggleNav} href="https://schull.io" target="_blank">
+                  Training
                 </a>
-                
               </li>
 
-              <button className="bg-[#03228F] text-white w-[100px] h-[38px] rounded-lg ml-2 uppercase">
+              <button className="bg-[#03228F] text-white w-[100px] h-[38px] rounded-lg ml-2 uppercase mt-2">
                 <NavLink onClick={toggleNav} to={`/contact`}>
                   Contact
                 </NavLink>
