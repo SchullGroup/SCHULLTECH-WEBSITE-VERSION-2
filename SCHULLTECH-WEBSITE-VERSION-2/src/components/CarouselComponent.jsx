@@ -9,6 +9,7 @@ import CMIcon from '../assets/svg1.png';
 import SCIcon from '../assets/svg2.png';
 import DIIcon from '../assets/svg3.png';
 import SDIcon from '../assets/svg4.png';
+import { handleRefresh } from '../RefreshPage';
 
 function CarouselComponent() {
   const breakPoints = [
@@ -98,6 +99,7 @@ const Card = (item) => {
           <p className="text-[#747171] pt-[40px]">{paragraph}</p>
 
           <Link
+            onClick={handleRefresh}
             to={link}
             className="inline-flex items-center pt-6  text-sm font-medium text-center text-[#2D47A2] "
           >

@@ -7,6 +7,9 @@ import Bank from '../../assets/IpadScreen-3.png';
 import Cloud from '../../assets/IpadScreen-4.png';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import MobileAnimation from '../../components/MobileAnimation';
+import { handleRefresh } from '../../RefreshPage';
+
 gsap.registerPlugin(ScrollTrigger);
 
 function OurProducts() {
@@ -41,7 +44,7 @@ function OurProducts() {
           <h2 className="text-[#373737] font-bold lg:text-3xl text-2xl">
             Our Product
           </h2>
-          <p className="text-[#373737] pt-4 md:w-[50%]">
+          <p className="text-[#373737] pt-4 lg:w-[50%]">
             Our multilingual, interdisciplinary team works with various entities
             to deliver star ratings, provide digital solutions and identify gaps
             in business operations. We assess each organization to provide and
@@ -60,7 +63,7 @@ function OurProducts() {
           ref={(e) => createPanelsRefs(e, 0)}
         >
           <div className="px-4 md:px-20 flex flex-col justify-center">
-            <Link to={'/biko-beta'}>
+            <Link onClick={handleRefresh} to={'/biko-beta'}>
               <h1 className="text-[#E80976] lg:text-4xl  text-2xl font-bold">
                 Biko Beta
               </h1>
@@ -97,7 +100,7 @@ function OurProducts() {
           ref={(e) => createPanelsRefs(e, 1)}
         >
           <div className="px-4 md:px-20 flex flex-col justify-center">
-            <Link to={'/schull-io'}>
+            <Link onClick={handleRefresh} to={'/schull-io'}>
               <h1 className="text-[#FFCC00] lg:text-4xl text-2xl font-bold pt-8 md:pt-0">
                 Schull.io
               </h1>
@@ -137,7 +140,7 @@ function OurProducts() {
           ref={(e) => createPanelsRefs(e, 2)}
         >
           <div className="px-4 md:px-20 flex flex-col justify-center">
-            <Link to={'/banksla'}>
+            <Link onClick={handleRefresh} to={'/banksla'}>
               <h1 className="text-[#F04D22] lg:text-4xl text-2xl font-bold pt-8 md:pt-0">
                 Banks.LA
               </h1>
@@ -173,7 +176,7 @@ function OurProducts() {
           ref={(e) => createPanelsRefs(e, 3)}
         >
           <div className="px-4 md:px-20 flex flex-col justify-center">
-            <Link to={'/cloud-paddie'}>
+            <Link onClick={handleRefresh} to={'/cloud-paddie'}>
               <h1 className="text-[#6698FF] lg:text-4xl text-2xl font-bold pt-8 md:pt-0">
                 Cloud Paddie
               </h1>
@@ -202,6 +205,10 @@ function OurProducts() {
             <img className="relative top-36 left-8" src={Cloud} alt="cloud" />
           </div>
         </section>
+      </div>
+
+      <div className="xl:hidden">
+        <MobileAnimation />
       </div>
     </>
   );

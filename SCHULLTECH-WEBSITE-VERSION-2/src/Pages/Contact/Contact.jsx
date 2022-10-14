@@ -23,15 +23,15 @@ function Contact() {
           </p>
         </div>
 
-        <div className='block pt-8 mx-auto md:hidden'>
-          <img className='mx-auto' src={ContactImageMobile} alt="schulltech" />
+        <div className="block pt-8 mx-auto md:hidden">
+          <img className="mx-auto" src={ContactImageMobile} alt="schulltech" />
         </div>
 
-        <div className='text-center pt-20 md:hidden'>
+        <div className="text-center pt-20 md:hidden">
           <h3 className="text-[#2D47A2] text-lg font-semibold">
             HOW CAN WE HELP YOU OUT?
           </h3>
-          <p style={{color: 'rgba(1, 7, 29, 0.7)'}} className="pt-2">
+          <p style={{ color: 'rgba(1, 7, 29, 0.7)' }} className="pt-2">
             Reach out to us in any of our nearest offices.
           </p>
         </div>
@@ -42,10 +42,13 @@ function Contact() {
               <h3 className="hidden md:block text-[#2D47A2] text-lg lg:text-2xl font-semibold ">
                 HOW CAN WE HELP YOU OUT?
               </h3>
-              <p style={{color: 'rgba(1, 7, 29, 0.7)'}} className="hidden md:block font-semibold text-sm md:text-[16px] pt-2 ">
+              <p
+                style={{ color: 'rgba(1, 7, 29, 0.7)' }}
+                className="hidden md:block font-semibold text-sm md:text-[16px] pt-2 "
+              >
                 Reach out to us in any of our nearest offices.
               </p>
-              <div style={{color: 'rgba(0, 0, 0, 0.7)'}}>
+              <div style={{ color: 'rgba(0, 0, 0, 0.7)' }}>
                 <div className="flex flex-row items-center text-sm md:text-[15px] pt-8">
                   <img src={Group17} alt="logo" />
                   <div className="pl-2">
@@ -86,11 +89,9 @@ function Contact() {
             <img src={ContactImage} alt="" />
           </div>
         </div>
-
       </section>
 
-      <ContactUs/>
-
+      <ContactUs />
     </>
   );
 }

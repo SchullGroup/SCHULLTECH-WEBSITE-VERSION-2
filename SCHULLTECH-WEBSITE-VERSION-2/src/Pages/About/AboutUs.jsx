@@ -1,5 +1,6 @@
 import React from 'react';
 import AboutUsImage from '../../assets/rectangle53.png';
+import MobileImage from '../../assets/Rectangle7x.png';
 
 function AboutUs() {
   return (
@@ -19,8 +20,11 @@ function AboutUs() {
             </p>
           </div>
         </div>
-        <div className="max-w-[1100px] mx-auto pt-16 w-full item-center ">
-          <img src={AboutUsImage} alt="" />
+        <div className="max-w-[1100px] mx-auto pt-16 w-full item-center hidden sm:block">
+          <img src={AboutUsImage} alt="schulltech" />
+        </div>
+        <div className="sm:hidden mx-auto pt-8">
+          <img className="mx-auto" src={MobileImage} alt="schulltech" />
         </div>
       </section>
     </>

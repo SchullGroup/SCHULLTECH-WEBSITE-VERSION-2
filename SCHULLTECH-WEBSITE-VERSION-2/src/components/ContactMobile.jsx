@@ -1,12 +1,12 @@
-import React from 'react'
+import React from 'react';
 import { Link } from 'react-router-dom';
 import BG from '../assets/Group55.svg';
-
+import { handleRefresh } from '../RefreshPage';
 
 function ContactMobile() {
   return (
     <>
-    <section className="md:hidden w-full px-4 my-12 bg-white py-4">
+      <section className="md:hidden w-full px-4 my-12 bg-white py-4">
         <div className="max-w-[800px] mx-auto">
           <div className="flex flex-col justify-center  mx-auto items-center text-center">
             <h2 className="font-bold lg:text-3xl text-2xl text-[#03228F] pt-8">
@@ -17,22 +17,20 @@ function ContactMobile() {
               your organization for maximum efficiency? Collaborate with us now.
             </p>
 
-            <Link to={'/contact'}>
+            <Link onClick={handleRefresh} to={'/contact'}>
               <button className="text-white bg-[#03228F] w-[140px] rounded-md text-sm  my-6  md:mx-0 py-3 ">
                 Contact Us
               </button>
             </Link>
           </div>
 
-          <div className='flex flex-row-reverse'>
+          <div className="flex flex-row-reverse">
             <img src={BG} />
           </div>
-
         </div>
       </section>
-    
     </>
-  )
+  );
 }
 
-export default ContactMobile
+export default ContactMobile;

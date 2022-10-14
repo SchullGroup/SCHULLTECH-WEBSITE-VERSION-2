@@ -24,7 +24,7 @@ function Hero() {
           </p>
         </div>
         <div className="lg:ml-20 sm:ml-16">
-          <img src={HeroImage} alt="" />
+          <img className="" src={HeroImage} alt="" />
         </div>
       </div>
 

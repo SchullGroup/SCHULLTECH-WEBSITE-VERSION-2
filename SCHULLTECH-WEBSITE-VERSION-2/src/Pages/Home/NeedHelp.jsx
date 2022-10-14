@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import HelpBG from '../../assets/HelpBg.png';
 import ContactUs from '../../components/ContactMobile';
+import { handleRefresh } from '../../RefreshPage';
 
 function NeedHelp() {
   return (
@@ -24,7 +25,7 @@ function NeedHelp() {
               your organization for maximum efficiency? Collaborate with us now.
             </p>
 
-            <Link to={'/contact'}>
+            <Link onClick={handleRefresh} to={'/contact'}>
               <button className="text-white bg-[#03228F] w-[140px] rounded-md text-sm  my-8  md:mx-0 py-3 ">
                 Contact Us
               </button>
@@ -32,8 +33,7 @@ function NeedHelp() {
           </div>
         </div>
       </section>
-              <ContactUs/>
-
+      <ContactUs />
     </>
   );
 }

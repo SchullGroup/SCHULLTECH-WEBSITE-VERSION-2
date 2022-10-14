@@ -1,8 +1,9 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { AiOutlineClose, AiOutlineBars } from 'react-icons/ai';
 import { NavLink } from 'react-router-dom';
 import Arrow from '../assets/Vector.svg';
 import Logo from '../assets/SchulltechLogo.png';
-import { AiOutlineClose, AiOutlineBars } from 'react-icons/ai';
+import { handleRefresh } from '../RefreshPage';
 
 function Navbar() {
   const [open, setOpen] = useState(false);
@@ -11,20 +12,11 @@ function Navbar() {
     setOpen(!open);
   };
 
-  // const [value, setValue] = useState();
-
-  // const refresh = () => {
-  //   // it re-renders the component
-  //   setValue({});
-  // };
-
-  const handleRefresh = () => {
-    // by calling this method react re-renders the component
-    setState({});
-  };
-
-  // const refreshPage = () => {
-  //   window.location.reload(true);
+  // const handleRefresh = () => {
+  //   if (window.location.pathname === '/') {
+  //     // by calling this method react re-renders the component
+  //     return setState({});
+  //   }
   // };
 
   let menuRef = useRef();
@@ -65,13 +57,14 @@ function Navbar() {
     <>
       <section className="text-[#747171] w-full bg-[#f9f9f9]">
         <div className="flex justify-between items-center h-24 mx-auto px-4 max-w-[1280px]">
-          <NavLink to={'/'}>
+          <NavLink onClick={() => setState({})} to={'/'}>
             <img src={Logo} alt="logo" />
           </NavLink>
 
           <ul className="hidden lg:flex items-center gap-3">
             <li className="p-4">
               <NavLink
+                onClick={() => setState({})}
                 className={({ isActive }) => (isActive ? 'text-[#242323]' : '')}
                 to={`/`}
               >
@@ -95,6 +88,7 @@ function Navbar() {
                         className="text-sm p-4 border-b border-[#D1CFCF] hover:bg-gray-200"
                       >
                         <NavLink
+                          onClick={handleRefresh}
                           to={link}
                           className={({ isActive }) =>
                             isActive ? 'text-[#242323]' : ''
@@ -121,6 +115,7 @@ function Navbar() {
 
             <li className="p-4">
               <NavLink
+                onClick={handleRefresh}
                 className={({ isActive }) => (isActive ? 'text-[#242323]' : '')}
                 to={`/career`}
               >
@@ -144,6 +139,7 @@ function Navbar() {
                         className="text-sm p-4 border-b border-[#D1CFCF] hover:bg-gray-200"
                       >
                         <NavLink
+                          onClick={handleRefresh}
                           to={link}
                           className={({ isActive }) =>
                             isActive ? 'text-[#242323]' : ''
@@ -164,9 +160,13 @@ function Navbar() {
               </a>
             </li>
 
-            <button className="bg-[#03228F] text-white w-[140px] h-[48px] ml-8 rounded-lg">
-              <NavLink to={`/contact`}>Contact</NavLink>
-            </button>
+            <li>
+              <button className="bg-[#03228F] text-white w-[140px] h-[48px] ml-8 rounded-lg">
+                <NavLink onClick={handleRefresh} to={`/contact`}>
+                  Contact
+                </NavLink>
+              </button>
+            </li>
           </ul>
 
           {/* MOBILE NAV */}
@@ -188,6 +188,7 @@ function Navbar() {
             <ul className="uppercase p-4">
               <li className="p-4" onClick={toggleNav}>
                 <NavLink
+                  onClick={() => setState({})}
                   className={({ isActive }) =>
                     isActive ? 'text-[#242323]' : ''
                   }
@@ -209,11 +210,12 @@ function Navbar() {
                     return (
                       <>
                         <li
+                          onClick={toggleNav}
                           key={index}
                           className="text-sm p-4 border-b border-[#D1CFCF] hover:bg-gray-200"
                         >
                           <NavLink
-                            onClick={toggleNav}
+                            onClick={handleRefresh}
                             to={link}
                             className={({ isActive }) =>
                               isActive ? 'text-[#242323]' : ''
@@ -230,6 +232,7 @@ function Navbar() {
 
               <li className="p-4" onClick={toggleNav}>
                 <NavLink
+                  onClick={handleRefresh}
                   className={({ isActive }) =>
                     isActive ? 'text-[#242323]' : ''
                   }
@@ -241,6 +244,7 @@ function Navbar() {
 
               <li className="p-4" onClick={toggleNav}>
                 <NavLink
+                  onClick={handleRefresh}
                   className={({ isActive }) =>
                     isActive ? 'text-[#242323]' : ''
                   }
@@ -262,11 +266,12 @@ function Navbar() {
                     return (
                       <>
                         <li
+                          onClick={toggleNav}
                           key={id}
                           className="text-sm p-4 border-b border-[#D1CFCF] hover:bg-gray-200"
                         >
                           <NavLink
-                            onClick={toggleNav}
+                            onClick={handleRefresh}
                             to={link}
                             className={({ isActive }) =>
                               isActive ? 'text-[#242323]' : ''
@@ -281,17 +286,19 @@ function Navbar() {
                 </div>
               </div>
 
-              <li className="p-4">
-                <a onClick={toggleNav} href="https://schull.io" target="_blank">
+              <li className="p-4" onClick={toggleNav}>
+                <a href="https://schull.io" target="_blank">
                   Training
                 </a>
               </li>
 
-              <button className="bg-[#03228F] text-white w-[100px] h-[38px] rounded-lg ml-2 uppercase mt-2">
-                <NavLink onClick={toggleNav} to={`/contact`}>
-                  Contact
-                </NavLink>
-              </button>
+              <li className="pt-4" onClick={toggleNav}>
+                <button className="bg-[#03228F] text-white w-[100px] h-[38px] rounded-lg ml-2 uppercase">
+                  <NavLink onClick={handleRefresh} to={`/contact`}>
+                    Contact
+                  </NavLink>
+                </button>
+              </li>
             </ul>
           </div>
         </div>

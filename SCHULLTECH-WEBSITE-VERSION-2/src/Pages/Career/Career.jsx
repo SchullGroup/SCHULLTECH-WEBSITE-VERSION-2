@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import BGImage from '../../assets/Group7203.png';
+import MobileBG from '../../assets/Rectangle56a.svg';
 
 function Career() {
   const jobs = [
@@ -29,6 +30,7 @@ function Career() {
     <>
       <section className="w-full max-w-[1280px] mx-auto px-4 py-16">
         <div
+          className="hidden md:block"
           style={{
             backgroundImage: `url(${BGImage})`,
             height: '382px',
@@ -37,6 +39,10 @@ function Career() {
             width: '100%',
           }}
         ></div>
+        <div className="md:hidden mx-auto">
+          <img className="mx-auto" src={MobileBG} alt="schulltech" />
+        </div>
+
         <div className="py-16 ">
           <h2 className="text-[#03228F] font-bold lg:text-3xl text-2xl md:pt-8">
             Current Job Opening
