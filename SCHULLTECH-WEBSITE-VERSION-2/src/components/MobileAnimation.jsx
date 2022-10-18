@@ -17,7 +17,7 @@ function MobileAnimation() {
     { width: 600, itemsToShow: 1.1 },
     { width: 700, itemsToShow: 1.1 },
     { width: 900, itemsToShow: 1.1 },
-    { width: 1000, itemsToShow: 1.095 },
+    { width: 1000, itemsToShow: 1.2 },
     { width: 1200, itemsToShow: 1 },
   ];
 

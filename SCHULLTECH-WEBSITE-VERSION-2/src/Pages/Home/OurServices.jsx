@@ -1,5 +1,6 @@
 import React from 'react';
 import CarouselComponent from '../../components/CarouselComponent';
+import MobileCarouselComponent from '../../components/MobileCarouselComponent';
 
 function OurServices() {
   return (
@@ -14,7 +15,13 @@ function OurServices() {
             eiusmod tempor incididunt ut labore et dolore magna aliqua.
           </p>
 
-          <CarouselComponent />
+          <div className="hidden lg:block">
+            <CarouselComponent />
+          </div>
+
+          <div className="lg:hidden">
+            <MobileCarouselComponent />
+          </div>
         </div>
       </section>
     </>

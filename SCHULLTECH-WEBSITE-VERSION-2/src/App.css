@@ -1,21 +1,19 @@
-/* html {
-  overflow-y: scroll;
-  height: 100%;
-  -webkit-overflow-scrolling: touch;
-}
 body {
-  overflow-y: visible;
-  position: relative;
-  height: unset;
   background: #f9f9f9;
 }
 
-html,
-body {
-  overflow-x: hidden;
-  margin: 0;
-} */
+.rec-arrow-right:hover,
+.rec-arrow-right:focus {
+  background-color: #03228f !important;
+  color: white !important;
+}
+.rec-arrow-left:hover,
+.rec-arrow-left:focus {
+  background-color: #03228f !important;
+  color: white !important;
+}
 
-body {
-  background: #f9f9f9;
+.rec-dot_active {
+  background-color: #fff !important;
+  box-shadow: 0 0 1px 3px rgb(3, 34, 143) !important;
 }

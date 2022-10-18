@@ -56,7 +56,7 @@ function Navbar() {
   return (
     <>
       <section className="text-[#747171] w-full bg-[#f9f9f9]">
-        <div className="flex justify-between items-center h-24 mx-auto px-4 max-w-[1280px]">
+        <div className="flex justify-between items-center h-20 mx-auto px-4 max-w-[1280px]">
           <NavLink onClick={() => setState({})} to={'/'}>
             <img src={Logo} alt="logo" />
           </NavLink>

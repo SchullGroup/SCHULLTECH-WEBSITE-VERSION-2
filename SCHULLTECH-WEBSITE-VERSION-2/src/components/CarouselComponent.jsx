@@ -13,10 +13,10 @@ import { handleRefresh } from '../RefreshPage';
 
 function CarouselComponent() {
   const breakPoints = [
-    { width: 100, itemsToShow: 1.1 },
-    { width: 200, itemsToShow: 1.1 },
-    { width: 300, itemsToShow: 1.2 },
-    { width: 400, itemsToShow: 1.2 },
+    { width: 100, itemsToShow: 1 },
+    { width: 200, itemsToShow: 1 },
+    { width: 300, itemsToShow: 1 },
+    { width: 400, itemsToShow: 1 },
     { width: 500, itemsToShow: 1.8 },
     { width: 600, itemsToShow: 2.2 },
     { width: 700, itemsToShow: 2.2 },
@@ -67,12 +67,12 @@ function CarouselComponent() {
     <>
       <div className="pt-20">
         <Carousel
-          showArrows={false}
+          // showArrows={false}
           easing="ease"
           tiltEasing="ease"
           pagination={false}
           breakPoints={breakPoints}
-          itemPadding={[0, 12]}
+          itemPadding={[0, 10]}
         >
           {serviceItem.map((item) => Card(item))}
         </Carousel>

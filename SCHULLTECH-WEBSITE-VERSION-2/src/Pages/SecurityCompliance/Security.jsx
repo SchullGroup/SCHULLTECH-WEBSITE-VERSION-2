@@ -1,5 +1,5 @@
 import React from 'react';
-import rectangle75 from '../../assets/rectangle75.png';
+import Rectangle75 from '../../assets/rectangle75.png';
 import Rectangle61 from '../../assets/Rectangle61.svg';
 import BookConsultation from '../../components/BookConsultation';
 
@@ -7,9 +7,10 @@ function Security() {
   return (
     <>
       <section className="py-8">
-        <div className='hidden sm:block'
+        <div
+          className="hidden sm:block"
           style={{
-            backgroundImage: `url(${rectangle75})`,
+            backgroundImage: `url(${Rectangle75})`,
             height: '450px',
             backgroundSize: 'cover',
             backgroundRepeat: 'no-repeat',
@@ -17,8 +18,8 @@ function Security() {
           }}
         ></div>
 
-        <div className='sm:hidden mx-auto'>
-          <img className='mx-auto' src={Rectangle61} alt="schulltech" />
+        <div className="sm:hidden mx-auto">
+          <img className="mx-auto" src={Rectangle61} alt="schulltech" />
         </div>
 
         <div className="w-full max-w-[1280px] mx-auto py-16 px-4">
