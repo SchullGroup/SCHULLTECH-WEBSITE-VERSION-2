@@ -1,7 +1,7 @@
 import React from 'react';
-import SoftwareDev from '../../assets/softwaredev.png';
-import Rectangle57 from '../../assets/Rectangle57.svg';
 import BookConsultation from '../../components/BookConsultation';
+import SoftwareDevImg from '../../assets/softwaredev.png';
+import Rectangle57 from '../../assets/Rectangle57.svg';
 
 function SoftwareDev() {
   return (
@@ -10,7 +10,7 @@ function SoftwareDev() {
         <div
           className="hidden sm:block"
           style={{
-            backgroundImage: `url(${SoftwareDev})`,
+            backgroundImage: `url(${SoftwareDevImg})`,
             height: '450px',
             backgroundSize: 'cover',
             backgroundRepeat: 'no-repeat',
