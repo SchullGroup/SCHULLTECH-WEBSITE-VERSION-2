@@ -1,5 +1,5 @@
 import React from 'react';
-import AboutUsImage from '../../assets/rectangle53.png';
+import AboutUsImage from '../../assets/Rectangle53.png';
 import MobileImage from '../../assets/Rectangle7x.png';
 
 function AboutUs() {

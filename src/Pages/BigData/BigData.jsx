@@ -1,5 +1,5 @@
 import React from 'react';
-import rectangle73 from '../../assets/rectangle73.png';
+import rectangle73 from '../../assets/Rectangle73.png';
 import Rectangle59 from '../../assets/Rectangle59.svg';
 import BookConsultation from '../../components/BookConsultation';
 

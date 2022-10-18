@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import Image from '../../assets/rectangle.png';
+import Image from '../../assets/Rectangle.png';
 import { handleRefresh } from '../../RefreshPage';
 
 function WhoAreWe() {
