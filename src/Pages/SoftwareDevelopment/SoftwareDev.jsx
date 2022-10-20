@@ -1,25 +1,16 @@
 import React from 'react';
-<<<<<<< HEAD
-import Softwaredev from '../../assets/softwaredev.png';
-import Rectangle57 from '../../assets/Rectangle57.svg';
-=======
->>>>>>> d2040663f234deaf2028ae5b1818e3589455270f
 import BookConsultation from '../../components/BookConsultation';
 import SoftwareDevImg from '../../assets/softwaredev.png';
 import Rectangle57 from '../../assets/Rectangle57.svg';
 
-function SoftwareDev() { 
+function SoftwareDev() {
   return (
     <>
       <section className="py-8">
         <div
           className="hidden sm:block"
           style={{
-<<<<<<< HEAD
-            backgroundImage: `url(${Softwaredev})`,
-=======
             backgroundImage: `url(${SoftwareDevImg})`,
->>>>>>> d2040663f234deaf2028ae5b1818e3589455270f
             height: '450px',
             backgroundSize: 'cover',
             backgroundRepeat: 'no-repeat',

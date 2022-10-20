@@ -1,29 +1,28 @@
 import React from 'react';
-import SchullHeader from '../../assets/Group7220.svg';
+import SchullScreen from '../../assets/schull-io-screen.svg';
 import WebLaunchIcon from '../../assets/Vector1.svg';
 import SchullVideo from '../../assets/Group7201.png';
-import ContactUs from '../../components/ContactMobile'
+import ContactUs from '../../components/ContactMobile';
 
 function SchullIO() {
   return (
     <>
       <section className="w-full py-16 ">
-       
         <div className="max-w-[1280px] mx-auto">
-          <div className='grid md:grid-cols-3'>
+          <div className="grid md:grid-cols-3">
             <div className="flex flex-col justify-center px-4  md:pl-32 ">
-             <h1 className="text-[#FFCC00] md:text-4xl text-3xl font-bold ">
-              Schull.io
-             </h1>
-             <p className="text-[#373737] text-lg font-semibold pt-2 ">
-              Edu-Tech
-             </p>
+              <h1 className="text-[#FFCC00] md:text-4xl text-3xl font-bold ">
+                Schull.io
+              </h1>
+              <p className="text-[#373737] text-lg font-semibold pt-2 ">
+                Edu-Tech
+              </p>
             </div>
-            <div className='col-span-2'>
-              <img className='lg:ml-20 ' src={SchullHeader} alt="shull.io" />
+            <div className="col-span-2">
+              <img className="lg:ml-20 " src={SchullScreen} alt="shull.io" />
             </div>
           </div>
-          
+
           <div className="py-24 grid md:grid-cols-3 px-4">
             <div className="flex flex-col justify-center">
               <h1 className="text-[#373737] lg:text-3xl  text-2xl font-bold">
@@ -100,7 +99,7 @@ function SchullIO() {
           </p>
         </div>
 
-        <ContactUs/>
+        <ContactUs />
       </section>
     </>
   );

@@ -1,12 +1,37 @@
-import React from 'react';
+import React, { useState } from 'react';
 import Group17 from '../../assets/Group17.png';
 import Group26 from '../../assets/Group26.png';
 import Group22 from '../../assets/Group22.png';
 import ContactImage from '../../assets/Rectangle47.svg';
 import ContactImageMobile from '../../assets/rec.png';
-import ContactUs from '../../components/ContactMobile';
 
-function Contact() {
+const Contact = () => {
+  const [person, setPerson] = useState({
+    firstName: '',
+    lastName: '',
+    phone: '',
+    email: '',
+    message: '',
+  });
+
+  const handleChange = (e) => {
+    const name = e.target.name;
+    const value = e.target.value;
+    setPerson({ ...person, [name]: value });
+  };
+
+  const handleSumbit = (e) => {
+    e.preventDefault();
+    setPerson({
+      firstName: '',
+      lastName: '',
+      phone: '',
+      email: '',
+      message: '',
+    });
+    console.log(person);
+  };
+
   return (
     <>
       <section className="w-full max-w-[1280px] mx-auto py-16 px-4">
@@ -22,26 +47,20 @@ function Contact() {
             approaches.
           </p>
         </div>
+
         {/* Mobile image */}
         <div className="block pt-8 mx-auto md:hidden">
           <img className="mx-auto" src={ContactImageMobile} alt="schulltech" />
         </div>
 
-        <div className="text-center pt-20 md:hidden">
-          <h3 className="text-[#2D47A2] text-lg font-semibold">
-            HOW CAN WE HELP YOU OUT?
-          </h3>
-          <p style={{ color: 'rgba(1, 7, 29, 0.7)' }} className="pt-2">
-            Reach out to us in any of our nearest offices.
-          </p>
-        </div>
-
-        <div className="max-w-[1280px] mx-auto grid md:grid-cols-2 md:pt-16">
+        <div className="max-w-[1280px] mx-auto md:pt-16">
           <div className="hidden md:block">
             <img src={ContactImage} alt="" />
+          </div>
 
-            <div className="ml-8 pt-16" style={{ color: 'rgba(0, 0, 0, 0.7)' }}>
-              <div className="flex flex-row items-center text-sm md:text-[15px] pt-8">
+          <div className="flex flex-col-reverse md:grid md:grid-cols-3">
+            <div className="ml-4 pt-16" style={{ color: 'rgba(0, 0, 0, 0.7)' }}>
+              <div className="flex flex-row items-center text-sm md:text-[15px] py-2">
                 <img src={Group17} alt="logo" />
                 <div className="pl-2">
                   <p className="text-[#03228F] font-semibold">Email Address</p>
@@ -60,7 +79,7 @@ function Contact() {
                 <img src={Group22} alt="logo" />
                 <div className="pl-2">
                   <p className="text-[#03228F] font-semibold">USA Address</p>
-                  <p className="w-[70%]">
+                  <p className="w-[65%]">
                     1738 Elton Road, Suite 130, Silver Spring, MD 20903, USA
                   </p>
                 </div>
@@ -71,31 +90,98 @@ function Contact() {
                   <p className="text-[#03228F] font-semibold">
                     Nigeria Address
                   </p>
-                  <p className="w-[70%]">
+                  <p className="w-[60%]">
                     2nd Floor, 42 Montgomery Road, Yaba, Lagos, Nigeria.
                   </p>
                 </div>
               </div>
             </div>
-          </div>
 
-          <div className="bg-white rounded-xl shadow-xl border border-white py-2 md:py-32  mt-8 ">
-            <div className="pl-8 md:pl-16">
-              <h3 className="hidden md:block text-[#2D47A2] text-lg lg:text-2xl font-semibold ">
-                HOW CAN WE HELP YOU OUT?
-              </h3>
-              <p
-                style={{ color: 'rgba(1, 7, 29, 0.7)' }}
-                className="hidden md:block font-semibold text-sm md:text-[16px] pt-2 "
+            <div className="col-span-2 bg-white rounded-xl md:rounded-md border border-white p-8 mt-8 md:p-16 md:relative top-[-270px]">
+              <form
+                onSubmit={handleSumbit}
+                className="flex flex-col space-y-8 mx-auto"
               >
-                Reach out to us in any of our nearest offices.
-              </p>
+                <div className="space-y-8 md:flex md:space-x-6 md:space-y-0">
+                  <div className="md:w-1/2">
+                    <label htmlFor="firstName">First Name</label>
+                    <input
+                      className="border border-gray-200 py-2 px-4 w-full rounded-lg focus:outline-none"
+                      type="text"
+                      required
+                      id="firstName"
+                      name="firstName"
+                      value={person.firstName}
+                      onChange={handleChange}
+                    />
+                  </div>
+                  <div className="md:w-1/2">
+                    <label htmlFor="lastName">Last Name</label>
+                    <input
+                      className="border border-gray-200 py-2 px-4 w-full rounded-lg focus:outline-none"
+                      type="text"
+                      required
+                      id="lastName"
+                      name="lastName"
+                      value={person.lastName}
+                      onChange={handleChange}
+                    />
+                  </div>
+                </div>
+
+                <div className="space-y-8 md:flex md:space-x-6 md:space-y-0">
+                  <div className="md:w-1/2">
+                    <label htmlFor="phone">Phone Number</label>
+                    <input
+                      className="border border-gray-200 py-2 px-4 w-full rounded-lg focus:outline-none"
+                      type="text"
+                      id="phone"
+                      name="phone"
+                      value={person.phone}
+                      onChange={handleChange}
+                    />
+                  </div>
+                  <div className="md:w-1/2">
+                    <label htmlFor="email">Email Address</label>
+                    <input
+                      className="border border-gray-200 py-2 px-4 w-full rounded-lg focus:outline-none"
+                      type="email"
+                      required
+                      id="email"
+                      name="email"
+                      value={person.email}
+                      onChange={handleChange}
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label htmlFor="message">Message</label>
+                  <textarea
+                    className="border border-gray-200 py-2 px-4 w-full rounded-lg focus:outline-none"
+                    cols="30"
+                    rows="10"
+                    required
+                    name="message"
+                    id="message"
+                    value={person.message}
+                    onChange={handleChange}
+                  ></textarea>
+                </div>
+
+                <button
+                  className="text-white bg-[#03228F] w-[140px] rounded-md text-sm  my-4  md:mx-0 py-3 "
+                  type="submit"
+                >
+                  Send Message
+                </button>
+              </form>
             </div>
           </div>
         </div>
       </section>
     </>
   );
-}
+};
 
 export default Contact;

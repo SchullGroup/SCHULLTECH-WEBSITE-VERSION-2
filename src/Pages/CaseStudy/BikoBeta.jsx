@@ -1,27 +1,25 @@
 import React from 'react';
-import BikoHeader from '../../assets/Group7225.svg';
+import BikoScreen from '../../assets/biko-screen.svg';
 import WebLaunchIcon from '../../assets/Vector1.svg';
 import BikoVideo from '../../assets/Group7199.png';
-import ContactUs from '../../components/ContactMobile'
-
-
+import ContactUs from '../../components/ContactMobile';
 
 function BikoBeta() {
   return (
     <>
       <section className="w-full py-16 ">
         <div className="max-w-[1280px] mx-auto">
-          <div className='grid md:grid-cols-3'>
+          <div className="grid md:grid-cols-3">
             <div className="flex flex-col justify-center px-4  md:pl-32 ">
-             <h1 className="text-[#E80976] md:text-4xl text-3xl font-bold ">
-              Biko Beta
-             </h1>
-             <p className="text-[#373737] text-lg font-semibold pt-2 ">
-              Health App
-             </p>
+              <h1 className="text-[#E80976] md:text-4xl text-3xl font-bold ">
+                Biko Beta
+              </h1>
+              <p className="text-[#373737] text-lg font-semibold pt-2 ">
+                Health App
+              </p>
             </div>
-            <div className='col-span-2'>
-              <img className='' src={BikoHeader} alt="shull.io" />
+            <div className="col-span-2">
+              <img className="" src={BikoScreen} alt="shull.io" />
             </div>
           </div>
 
@@ -101,7 +99,7 @@ function BikoBeta() {
           </p>
         </div>
 
-        <ContactUs/>
+        <ContactUs />
       </section>
     </>
   );

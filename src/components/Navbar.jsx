@@ -12,13 +12,6 @@ function Navbar() {
     setOpen(!open);
   };
 
-  // const handleRefresh = () => {
-  //   if (window.location.pathname === '/') {
-  //     // by calling this method react re-renders the component
-  //     return setState({});
-  //   }
-  // };
-
   let menuRef = useRef();
   useEffect(() => {
     let outsideClick = (e) => {

@@ -1,27 +1,29 @@
 import React from 'react';
-import CloudHeader from '../../assets/Group7224.svg';
+import CloudPaddieScreen from '../../assets/cloud-paddie-screen.svg';
 import WebLaunchIcon from '../../assets/Vector1.svg';
 import CloudVideo from '../../assets/Group7198.png';
-import ContactUs from '../../components/ContactMobile'
-
+import ContactUs from '../../components/ContactMobile';
 
 function CloudPaddie() {
   return (
     <>
       <section className="w-full py-16 ">
         <div className="max-w-[1280px] mx-auto">
-
-          <div className='grid md:grid-cols-3'>
+          <div className="grid md:grid-cols-3">
             <div className="flex flex-col justify-center px-4  md:pl-32 ">
-             <h1 className="text-[#6698FF] md:text-4xl text-3xl font-bold ">
-              Cloud Paddie
-             </h1>
-             <p className="text-[#373737] text-lg font-semibold pt-2 ">
-               Cloud Community
-             </p>
+              <h1 className="text-[#6698FF] md:text-4xl text-3xl font-bold ">
+                Cloud Paddie
+              </h1>
+              <p className="text-[#373737] text-lg font-semibold pt-2 ">
+                Cloud Community
+              </p>
             </div>
-            <div className='col-span-2'>
-              <img className='lg:ml-20 ' src={CloudHeader} alt="shull.io" />
+            <div className="col-span-2">
+              <img
+                className="lg:ml-20 "
+                src={CloudPaddieScreen}
+                alt="shull.io"
+              />
             </div>
           </div>
 
@@ -100,7 +102,7 @@ function CloudPaddie() {
             nulla facilisi.
           </p>
         </div>
-        <ContactUs/>
+        <ContactUs />
       </section>
     </>
   );
