@@ -70,7 +70,7 @@ function MobileCarouselComponent() {
           showArrows={false}
           easing="ease"
           tiltEasing="ease"
-          // pagination={false}
+          pagination={false}
           breakPoints={breakPoints}
           itemPadding={[0, 10]}
         >
