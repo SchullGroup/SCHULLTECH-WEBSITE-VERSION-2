@@ -45,11 +45,10 @@ function OurProducts() {
             Our Product
           </h2>
           <p className="text-[#373737] pt-4 lg:w-[50%]">
-            Our multilingual, interdisciplinary team works with various entities
-            to deliver star ratings, provide digital solutions and identify gaps
-            in business operations. We assess each organization to provide and
-            implement tailored solutions that meet their needs to optimize
-            quality of care.
+            Our Multilingual, Interdisciplinary Team delivers highly rated
+            digital solutions and identifies gaps in business operations. We
+            assess each organization to provide and implement tailored solutions
+            that meet their needs to optimize quality of care.
           </p>
         </div>
       </section>

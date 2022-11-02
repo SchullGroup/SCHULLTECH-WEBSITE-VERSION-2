@@ -7,7 +7,8 @@ function CloudMigration() {
   return (
     <>
       <section className="py-8">
-        <div className='hidden sm:block'
+        <div
+          className="hidden sm:block"
           style={{
             backgroundImage: `url(${rectangle72})`,
             height: '450px',
@@ -17,8 +18,8 @@ function CloudMigration() {
           }}
         ></div>
 
-        <div className='sm:hidden mx-auto'>
-          <img className='mx-auto' src={Rectangle58} alt="schulltech" />
+        <div className="sm:hidden mx-auto">
+          <img className="mx-auto" src={Rectangle58} alt="schulltech" />
         </div>
 
         <div className="w-full max-w-[1280px] mx-auto py-16 px-4">
@@ -26,33 +27,34 @@ function CloudMigration() {
             Cloud Migration
           </h2>
           <p className="text-[#373737] pt-4">
-            We help organizations bring applications to market faster through
-            the cloud and reduce risk with consistent, secure and reliable
-            deployments through automation and self-service. We help build,
-            support and deploy across multi-cloud and existing IT platforms to
-            maximize return on investment. In comparison to hosting on a local
-            server, the cloud gives enterprises more freedom.
+            Nothing seems as daunting as bringing applications to market. With
+            our help, you can do this with ease and minimal risk. We promise you
+            consistent, secure deployments using automation and self-service.
+            Enjoy increased freedom and the maximum return on investment through
+            our use of the cloud. A local server could never compete.
             <br />
             <br />
-            Furthermore, if you require additional bandwidth, a cloud-based
-            service may provide it immediately rather than requiring a complex
-            (and costly) upgrade to your IT infrastructure. Businesses may avoid
-            the upfront expenses and complexity of establishing and maintaining
-            their own IT infrastructure by paying just for what they need, when
-            they need it, thanks to cloud computing. Cloud computing services
-            today include everything from basic storage, networking, and
-            processing power to natural language processing and artificial
-            intelligence, as well as common office applications. Software
-            vendors are increasingly delivering their applications as services
-            through the internet rather than as separate goods as they aim to
-            transition to a subscription model, and cloud computing is becoming
-            the default option for many apps.
-            <br />
-            <br />
-            Cloud computing can be divided into several components, each
-            concentrating on a distinct aspect of the technological stack and a
-            particular use case. Infrastructure as a Service (IaaS), Platform as
-            a Service (PaaS), Software as a Service (SaaS).
+            And if you desperately need additional bandwidth? Switching to a
+            cloud-based service is usually less costly and complex than
+            upgrading your current IT infrastructure. A few perks of our cloud
+            services include:
+            <div className="max-w-[1000px] grid grid-cols-2 pt-8 px-6 md:px-16">
+              <div>
+                <ul className="list-disc">
+                  <li>Storage</li>
+                  <li>Networking</li>
+                  <li>Natural language processing</li>
+                </ul>
+              </div>
+
+              <div className="pl-6 md:pl-0">
+                <ul className="list-disc">
+                  <li>Storage</li>
+                  <li>Networking</li>
+                  <li>Natural language processing</li>
+                </ul>
+              </div>
+            </div>
           </p>
         </div>
         <div>

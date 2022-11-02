@@ -27,15 +27,34 @@ function Security() {
             Security & Compliance
           </h2>
           <p className="text-[#373737] pt-4">
-            Schull Tech is a technology solutions company focused on securing
-            Information Technology and Physical assets for public and private
-            (Federal, Defense, Finance, Energy, and Higher Education) clients.
-            We specialize in Computer Network Defense, Information Assurance and
-            Technical Surveillance Countermeasures. Our Management framework is
-            applied to delivery of all our solutions and helps improve the
-            efficiency, operational capacity and security of our client’s
-            environment. Take a moment to discover how our solutions can help
-            your organization achieve your mission.
+            Schull Technologies is a technology solutions company focused on
+            securing Information Technology and Physical assets for public and
+            private (Federal, Defense, Finance, Energy, and Higher Education)
+            clients. We apply our management framework to the delivery of all
+            our solutions. This framework improves our clients’ efficiency,
+            operational capacity and security. At SchullTech, we safeguard our
+            clients’ Information, technology and physical assets.
+          </p>
+
+          <div className="text-[#373737] pt-5">
+            <p>Our specializations include:</p>
+
+            <ul className="list-disc pt-4 px-7 md:px-10">
+              <li>Computer Network Defense </li>
+              <li>Information Assurance Technical</li>
+              <li>Surveillance Counter measures</li>
+            </ul>
+          </div>
+
+          <p className="text-[#373737] pt-5">
+            Our management framework helps attain and implement information
+            security standards no matter their industry. These standards are not
+            limited to Cyber Essentials, or other industry specific standards.
+            Realizing these standards help our clients meet the needs of their
+            customers or suppliers. Our toolkit of IT governance, risk
+            management and cyber security compliance ensures the protection of
+            your business information and users . Take a moment to discover how
+            our solutions can help your organization achieve your mission.
           </p>
         </div>
         <div>

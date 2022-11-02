@@ -11,8 +11,9 @@ function OurServices() {
             Our Service
           </h2>
           <p className="text-[#373737] pt-4 md:w-[50%]">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-            eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            SchullTech offers services that are tried, tested and trusted . Our
+            Design Build Framework provides solutions powered by intelligent and
+            seamless technology.
           </p>
 
           <div className="hidden lg:block">
