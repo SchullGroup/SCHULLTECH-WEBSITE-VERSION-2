@@ -8,11 +8,13 @@ import WhoAreWe from './WhoAreWe';
 function Home() {
   return (
     <>
-      <Hero />
-      <OurServices />
-      <OurProducts />
-      <WhoAreWe />
-      <NeedHelp />
+      <div className="overflow-x-hidden">
+        <Hero />
+        <OurServices />
+        <OurProducts />
+        <WhoAreWe />
+        <NeedHelp />
+      </div>
     </>
   );
 }

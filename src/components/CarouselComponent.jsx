@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useRef } from 'react';
 import { Link } from 'react-router-dom';
 import Carousel from 'react-elastic-carousel';
 import CMbg from '../assets/CMbg.png';
@@ -12,6 +12,8 @@ import SDIcon from '../assets/svg4.png';
 import { handleRefresh } from '../RefreshPage';
 
 function CarouselComponent() {
+  const sliderRef = useRef(null);
+  console.log(sliderRef.current);
   const breakPoints = [
     { width: 100, itemsToShow: 1 },
     { width: 200, itemsToShow: 1 },
@@ -67,6 +69,7 @@ function CarouselComponent() {
     <>
       <div className="pt-20">
         <Carousel
+          ref={sliderRef}
           // showArrows={false}
           easing="ease"
           tiltEasing="ease"
