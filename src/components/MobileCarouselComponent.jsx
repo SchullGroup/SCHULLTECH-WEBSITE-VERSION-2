@@ -9,7 +9,6 @@ import Icon1 from '../assets/svg1.png';
 import Icon2 from '../assets/svg2.png';
 import Icon3 from '../assets/svg3.png';
 import Icon4 from '../assets/svg4.png';
-import { handleRefresh } from '../RefreshPage';
 
 function MobileCarouselComponent() {
   const breakPoints = [
@@ -98,7 +97,6 @@ const Card = (item) => {
           <p className="text-[#747171] pt-4 text-sm">{paragraph}</p>
 
           <Link
-            onClick={handleRefresh}
             to={link}
             className="inline-flex items-center pt-6 text-sm font-medium text-center text-[#2D47A2] "
           >
