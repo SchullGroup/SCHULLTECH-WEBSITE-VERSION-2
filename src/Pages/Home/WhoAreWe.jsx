@@ -1,7 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import Image from '../../assets/Rectangle.png';
-import { handleRefresh } from '../../RefreshPage';
 
 function WhoAreWe() {
   return (
@@ -17,7 +16,7 @@ function WhoAreWe() {
               technology that will help our partners improve their operational
               effectiveness through digital transformation.
             </p>
-            <Link onClick={handleRefresh} to={'/about'}>
+            <Link to={'/about'}>
               <button className="text-[#2D47A2] bg-white w-[140px] rounded-md text-sm  my-8  md:mx-0 py-3 ">
                 Learn More
               </button>
