@@ -1,7 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import BG from '../assets/Group55.svg';
-import { handleRefresh } from '../RefreshPage';
 
 function ContactMobile() {
   return (
@@ -17,7 +16,7 @@ function ContactMobile() {
               your organization for maximum efficiency? Collaborate with us now.
             </p>
 
-            <Link onClick={handleRefresh} to={'/contact'}>
+            <Link to={'/contact'}>
               <button className="text-white bg-[#03228F] w-[140px] rounded-md text-sm  my-6  md:mx-0 py-3 ">
                 Contact Us
               </button>

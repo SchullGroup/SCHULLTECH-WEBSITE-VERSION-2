@@ -1,7 +1,6 @@
 import React from 'react';
 import { NavLink } from 'react-router-dom';
 import Logo from '../assets/SchulltechLogo.png';
-import { handleRefresh } from '../RefreshPage';
 
 function Footer() {
   return (
@@ -25,17 +24,15 @@ function Footer() {
             <h6 className="text-lg font-bold">IT Service</h6>
             <ul className="pt-4">
               <li className="py-2 text-sm">
-                <NavLink onClick={handleRefresh} to={'/cloud-migration'}>
-                  Cloud Computing
-                </NavLink>
+                <NavLink to={'/cloud-migration'}>Cloud Computing</NavLink>
               </li>
               <li className="py-2 text-sm">
-                <NavLink onClick={handleRefresh} to={'/software-development'}>
+                <NavLink to={'/software-development'}>
                   Software Development
                 </NavLink>
               </li>
               <li className="py-2 text-sm">
-                <NavLink onClick={handleRefresh} to={'/agile-transformation'}>
+                <NavLink to={'/agile-transformation'}>
                   Agile Transformation
                 </NavLink>
               </li>
@@ -48,19 +45,13 @@ function Footer() {
             <h6 className="text-lg font-bold">Company</h6>
             <ul className="pt-4">
               <li className="py-2 text-sm">
-                <NavLink onClick={handleRefresh} to={'/about'}>
-                  About
-                </NavLink>
+                <NavLink to={'/about'}>About</NavLink>
               </li>
               <li className="py-2 text-sm">
-                <NavLink onClick={handleRefresh} to={'/services'}>
-                  Services
-                </NavLink>
+                <NavLink to={'/services'}>Services</NavLink>
               </li>
               <li className="py-2 text-sm">
-                <NavLink onClick={handleRefresh} to={'/career'}>
-                  Career
-                </NavLink>
+                <NavLink to={'/career'}>Career</NavLink>
               </li>
             </ul>
           </div>
