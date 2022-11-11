@@ -31,7 +31,7 @@ function CoreValues() {
               <div className="py-4">
                 <img className="mt-4" src={DIcon} alt="" />
                 <h5 className="pt-3 text-2xl text-xl font-semibold">
-                  Deligence
+                  Diligence
                 </h5>
 
                 <p className="pt-3 text-gray-600">
@@ -58,7 +58,7 @@ function CoreValues() {
               <div className="py-4">
                 <img className="mt-4" src={IIcon} alt="" />
                 <h5 className="pt-3 text-2xl text-xl font-semibold">
-                  Intergrity
+                  Integrity
                 </h5>
                 <p className="pt-3 text-gray-600 w-">
                   Everything we stand for is based on truth and honesty: We say

@@ -20,7 +20,7 @@ import BikoBeta from './Pages/CaseStudy/BikoBeta';
 import BanksLa from './Pages/CaseStudy/BanksLa';
 import Layout from './Layout/Layout';
 import ScrollToTop from './ScrollToTop';
-import Career from './Pages/Career/Career';
+// import Career from './Pages/Career/Career';
 // import PMAAS from './Pages/Services/PMAAS';
 
 function RouteWithLayout({ Layout, Component, ...rest }) {
@@ -103,10 +103,10 @@ function App() {
             path="/banksla"
             element={<RouteWithLayout Layout={Layout} Component={BanksLa} />}
           />
-          <Route
+          {/* <Route
             path="/career"
             element={<RouteWithLayout Layout={Layout} Component={Career} />}
-          />
+          /> */}
         </Routes>
       </BrowserRouter>
     </>

@@ -25,18 +25,18 @@ function ProductCarousel() {
     {
       img: BikoImg,
       name: 'Biko',
-      category: 'Cloud Community',
+      category: 'Health App',
       paragraph:
         'Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.',
       link: '/biko-beta',
     },
     {
       img: BikoImg,
-      name: 'SnitchIT',
-      category: 'Cloud Community',
+      name: 'Banks.La',
+      category: 'Real Estate',
       paragraph:
         'Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.',
-      link: '/biko-beta',
+      link: '/banksla',
     },
     {
       img: BikoImg,
@@ -44,15 +44,15 @@ function ProductCarousel() {
       category: 'Cloud Community',
       paragraph:
         'Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.',
-      link: '/biko-beta',
+      link: '/cloud-paddie',
     },
     {
       img: BikoImg,
-      name: 'Confam Pay',
-      category: 'Cloud Community',
+      name: 'Schull.io',
+      category: 'Edu-Tech',
       paragraph:
         'Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.',
-      link: '/biko-beta',
+      link: '/schull-io',
     },
   ];
 

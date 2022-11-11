@@ -102,14 +102,14 @@ function Navbar() {
               </NavLink>
             </li>
 
-            <li className="p-4">
+            {/* <li className="p-4">
               <NavLink
                 className={({ isActive }) => (isActive ? 'text-[#242323]' : '')}
                 to={`/career`}
               >
                 Career
               </NavLink>
-            </li>
+            </li> */}
 
             <div>
               <button className="uppercase md:normal-case peer inline-flex items-center">
@@ -224,7 +224,7 @@ function Navbar() {
                 </NavLink>
               </li>
 
-              <li className="p-4" onClick={toggleNav}>
+              {/* <li className="p-4" onClick={toggleNav}>
                 <NavLink
                   className={({ isActive }) =>
                     isActive ? 'text-[#242323]' : ''
@@ -233,7 +233,7 @@ function Navbar() {
                 >
                   Career
                 </NavLink>
-              </li>
+              </li> */}
 
               <div className="p-4">
                 <button className="uppercase lg:normal-case peer inline-flex items-center">
