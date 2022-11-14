@@ -1,25 +1,28 @@
 import React from 'react';
-import TeamImg from '../../images/Rectangle69.png';
+import KO from '../../images/kenny.jpeg';
+import Iyimide from '../../images/iyimide.jpeg';
+import Tochi from '../../images/tochi.jpeg';
+import Kene from '../../images/kene.jpeg';
 
 function Team() {
   const teamInfo = [
     {
-      img: TeamImg,
+      img: KO,
       name: 'Kenny Oseni',
       position: 'Executive Director',
     },
     {
-      img: TeamImg,
+      img: Iyimide,
       name: 'Shola-Shittu',
       position: 'Lead Strategist',
     },
     {
-      img: TeamImg,
+      img: Tochi,
       name: 'Tochi Nwachukwu',
       position: 'Technology Lead',
     },
     {
-      img: TeamImg,
+      img: Kene,
       name: 'Kene Nwachukwu',
       position: 'Product Design Lead',
     },
@@ -52,7 +55,7 @@ function Team() {
         </div>
 
         <div className="max-w-[1280px] mx-auto ">
-          <div className="grid md:grid-cols-4 gap-8">
+          <div className="grid md:grid-cols-4 gap-8 pt-4">
             {teamInfo.map((info, index) => {
               const { img, name, position } = info;
               return (

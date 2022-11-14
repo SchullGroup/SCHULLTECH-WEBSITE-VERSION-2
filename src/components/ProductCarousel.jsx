@@ -31,7 +31,8 @@ function ProductCarousel() {
       category: 'Health App',
       paragraph:
         'Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.',
-      link: '/biko-beta',
+      link: '/biko',
+      color: '#E80976',
     },
     {
       img: BanksLaImg,
@@ -40,6 +41,7 @@ function ProductCarousel() {
       paragraph:
         'Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.',
       link: '/banksla',
+      color: '#F04D22',
     },
     {
       img: CloudPaddieImg,
@@ -48,6 +50,7 @@ function ProductCarousel() {
       paragraph:
         'Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.',
       link: '/cloud-paddie',
+      color: '#6698FF',
     },
     // {
     //   img: SchullImg,
@@ -71,23 +74,31 @@ function ProductCarousel() {
           breakPoints={breakPoints}
         >
           {products.map((product) => {
-            const { img, name, category, paragraph, link } = product;
+            const { img, name, category, paragraph, link, color } = product;
             return (
               <>
                 <div className="max-w-[1280px] px-2 grid md:grid-cols-2 gap-x-24">
                   <div>
-                    <img src={img} alt="Biko" />
+                    <img src={img} alt="schulltech" />
                   </div>
 
                   <div className="flex flex-col justify-center pt-8 md:pt-0">
-                    <h1 className="lg:text-4xl  text-2xl font-bold">{name}</h1>
-                    <h4 className="text-[#373737] lg:text-lg pt-1">
+                    <h1
+                      style={{ color: color }}
+                      className="lg:text-4xl  text-2xl font-bold"
+                    >
+                      {name}
+                    </h1>
+                    <h4 className="text-[#373737] lg:text-lg pt-1 font-bold">
                       {category}
                     </h4>
                     <p className="text-[#373737] pt-4 ">{paragraph}</p>
 
                     <Link className="w-[193px]" to={link}>
-                      <button className="text-white bg-[#03228F] px-10 rounded-md text-sm  my-7 md:mx-0 py-3">
+                      <button
+                        style={{ backgroundColor: color }}
+                        className="text-white  px-10 rounded-md text-sm  my-7 md:mx-0 py-3"
+                      >
                         View Case Study
                       </button>
                     </Link>
