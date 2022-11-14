@@ -1,5 +1,5 @@
 import React from 'react';
-import KO from '../../images/kenny.jpeg';
+import Kenny from '../../images/kenny.jpeg';
 import Iyimide from '../../images/iyimide.jpeg';
 import Tochi from '../../images/tochi.jpeg';
 import Kene from '../../images/kene.jpeg';
@@ -7,7 +7,7 @@ import Kene from '../../images/kene.jpeg';
 function Team() {
   const teamInfo = [
     {
-      img: KO,
+      img: Kenny,
       name: 'Kenny Oseni',
       position: 'Executive Director',
     },
