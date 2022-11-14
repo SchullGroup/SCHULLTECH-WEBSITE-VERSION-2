@@ -149,7 +149,7 @@ function Navbar() {
 
             <li>
               <button className="bg-[#03228F] text-white w-[140px] h-[48px] ml-8 rounded-lg">
-                <NavLink to={`/contact`}>Contact</NavLink>
+                <NavLink to={`/contact`}>Let's talk</NavLink>
               </button>
             </li>
           </ul>
@@ -273,8 +273,8 @@ function Navbar() {
               </li>
 
               <li className="pt-4" onClick={toggleNav}>
-                <button className="bg-[#03228F] text-white w-[100px] h-[38px] rounded-lg ml-2 uppercase">
-                  <NavLink to={`/contact`}>Contact</NavLink>
+                <button className="bg-[#03228F] text-white px-5 py-2 rounded-lg ml-2 uppercase">
+                  <NavLink to={`/contact`}>Let's talk</NavLink>
                 </button>
               </li>
             </ul>

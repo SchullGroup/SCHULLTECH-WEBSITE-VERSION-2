@@ -2,6 +2,9 @@ import React, { useRef } from 'react';
 import { Link } from 'react-router-dom';
 import Carousel from 'react-elastic-carousel';
 import BikoImg from '../assets/pregnant-woman.png';
+import BanksLaImg from '../assets/realestate-dail.png';
+import CloudPaddieImg from '../assets/cloudpaddie.png';
+import SchullImg from '../assets/cloud-students.png';
 import CircleArrowRight from '../assets/circle-arrow-right.svg';
 import CircleArrowLeft from '../assets/circle-arrow-left.svg';
 
@@ -31,7 +34,7 @@ function ProductCarousel() {
       link: '/biko-beta',
     },
     {
-      img: BikoImg,
+      img: BanksLaImg,
       name: 'Banks.La',
       category: 'Real Estate',
       paragraph:
@@ -39,7 +42,7 @@ function ProductCarousel() {
       link: '/banksla',
     },
     {
-      img: BikoImg,
+      img: CloudPaddieImg,
       name: 'Cloud Paddie',
       category: 'Cloud Community',
       paragraph:
@@ -47,7 +50,7 @@ function ProductCarousel() {
       link: '/cloud-paddie',
     },
     {
-      img: BikoImg,
+      img: SchullImg,
       name: 'Schull.io',
       category: 'Edu-Tech',
       paragraph:
@@ -94,7 +97,7 @@ function ProductCarousel() {
             );
           })}
         </Carousel>
-        <div className=" flex gap-x-4 md:relative px-4 md:left-[440px] lg:left-[545px] xl:left-[670px] lg:top-[-100px] z-30 bg-[#f9f9f9] py-8">
+        <div className=" flex gap-x-4 md:relative px-4 md:left-[440px] lg:left-[545px] xl:left-[670px] lg:top-[-100px] z-30 bg-[#f9f9f9] pt-8 pb-8">
           <div
             className="cursor-pointer"
             onClick={() => carouselRef.current.onPrevStart()}

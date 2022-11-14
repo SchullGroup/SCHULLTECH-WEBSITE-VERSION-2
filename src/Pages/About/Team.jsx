@@ -33,7 +33,7 @@ function Team() {
             <h2 className="font-bold lg:text-4xl text-2xl text-[##373737]">
               Our Team Members
             </h2>
-            <p className="pt-6 text-gray-600">
+            <p className="pt-6 text-gray-600 ">
               At Schulltech, we believe that a solid team is made of
               well-rounded individuals. We can only provide top-notch services
               for you without initial self investment. This is why we cultivate

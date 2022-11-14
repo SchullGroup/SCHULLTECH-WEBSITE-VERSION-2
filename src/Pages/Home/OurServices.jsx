@@ -1,6 +1,6 @@
 import React from 'react';
-import CarouselComponent from '../../components/CarouselComponent';
-import MobileCarouselComponent from '../../components/MobileCarouselComponent';
+import ServiceCarousel from '../../components/ServiceCarousel';
+import MobileServiceCarousel from '../../components/MobileServiceCarousel';
 
 function OurServices() {
   return (
@@ -17,14 +17,13 @@ function OurServices() {
           </p>
 
           <div className="hidden lg:block">
-            <CarouselComponent />
-          </div>
-
-          <div className="lg:hidden">
-            <MobileCarouselComponent />
+            <ServiceCarousel />
           </div>
         </div>
       </section>
+      <div className="lg:hidden pb-16 ">
+        <MobileServiceCarousel />
+      </div>
     </>
   );
 }
