@@ -4,7 +4,7 @@ import WebLaunchIcon from '../../assets/Vector1.svg';
 import BikoVideo from '../../assets/Group7199.png';
 import ContactUs from '../../components/ContactMobile';
 
-function BikoBeta() {
+function Biko() {
   return (
     <>
       <section className="w-full py-16 ">
@@ -12,7 +12,7 @@ function BikoBeta() {
           <div className="grid md:grid-cols-3">
             <div className="flex flex-col justify-center px-4  md:pl-32 ">
               <h1 className="text-[#E80976] md:text-4xl text-3xl font-bold ">
-                Biko Beta
+                Biko
               </h1>
               <p className="text-[#373737] text-lg font-semibold pt-2 ">
                 Health App
@@ -62,16 +62,16 @@ function BikoBeta() {
                 dignissim qui blandit praesent luptatum zzril delenit augue duis
                 dolore te feugait nulla facilisi.
               </p>
-              <br />
-              <br />
-              <a
+              {/* <br />
+              <br /> */}
+              {/* <a
                 className="inline-flex items-center font-semibold"
                 href="https://mybiko.com/"
                 target="_blank"
               >
                 <p>Launch website</p>
                 <img className="pl-2" src={WebLaunchIcon} alt="schull.io" />
-              </a>
+              </a> */}
             </div>
           </div>
         </div>
@@ -105,4 +105,4 @@ function BikoBeta() {
   );
 }
 
-export default BikoBeta;
+export default Biko;

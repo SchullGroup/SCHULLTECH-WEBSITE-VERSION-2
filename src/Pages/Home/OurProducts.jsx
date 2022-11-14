@@ -7,7 +7,7 @@ function OurProducts() {
       <section className="w-full py-10 px-4">
         <div className="max-w-[1280px] mx-auto">
           <h2 className="text-[#373737] font-bold lg:text-3xl text-2xl">
-            Our Product
+            Our Products
           </h2>
           <p className="text-[#373737] pt-4 lg:w-[50%]">
             Our Multilingual, Interdisciplinary Team delivers highly rated

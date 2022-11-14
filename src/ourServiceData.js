@@ -24,7 +24,7 @@ export const serviceItem = [
     id: 3,
     link: '/data-analytics',
     bgImage: DIEbg,
-    title: 'Data Intelligence & Engineering ',
+    title: 'Big Data & Analytics',
     paragraph:
       'We use data analytics tools to give deep business insights geared towards process optimization.',
   },

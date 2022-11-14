@@ -8,11 +8,11 @@ function OurServices() {
       <section className="w-full py-16 px-4">
         <div className="max-w-[1280px] mx-auto">
           <h2 className="text-[#373737] font-bold lg:text-3xl text-2xl">
-            Our Service
+            Our Services
           </h2>
           <p className="text-[#373737] pt-4 md:w-[50%]">
             SchullTech offers services that are tried, tested and trusted . Our
-            Design Build Framework provides solutions powered by intelligent and
+            design build framework provides solutions powered by intelligent and
             seamless technology.
           </p>
 

@@ -27,10 +27,10 @@ function Navbar() {
   });
 
   const casestudyDropdown = [
-    { id: 1, name: 'Biko Beta', link: '/biko-beta' },
+    { id: 1, name: 'Biko', link: '/biko' },
     { id: 2, name: 'Banks.La', link: '/banksla' },
     { id: 3, name: 'Cloud Paddie', link: '/cloud-paddie' },
-    { id: 4, name: 'Schull.io', link: '/schull-io' },
+    // { id: 4, name: 'Schull.io', link: '/schull-io' },
   ];
 
   const servicesDropdown = [
@@ -65,7 +65,7 @@ function Navbar() {
 
             <div>
               <button className="uppercase md:normal-case peer inline-flex items-center">
-                Services
+                Our Services
                 <img className="ml-1" src={Arrow} alt="schulltech" />
               </button>
 
@@ -184,7 +184,7 @@ function Navbar() {
 
               <div className="p-4">
                 <button className="uppercase lg:normal-case peer inline-flex items-center">
-                  Services
+                  Our Services
                   <img className="ml-1" src={Arrow} alt="schulltech" />
                 </button>
 

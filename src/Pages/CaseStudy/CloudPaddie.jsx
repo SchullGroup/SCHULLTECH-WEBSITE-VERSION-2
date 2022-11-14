@@ -66,7 +66,7 @@ function CloudPaddie() {
                 dignissim qui blandit praesent luptatum zzril delenit augue duis
                 dolore te feugait nulla facilisi.
               </p>
-              <br />
+              {/* <br />
               <br />
               <a
                 className="inline-flex items-center font-semibold"
@@ -75,7 +75,7 @@ function CloudPaddie() {
               >
                 <p>Launch website</p>
                 <img className="pl-2" src={WebLaunchIcon} alt="schull.io" />
-              </a>
+              </a> */}
             </div>
           </div>
         </div>
