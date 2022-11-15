@@ -36,37 +36,19 @@ function BanksLa() {
             </div>
             <div className="col-span-2 text-[#373737] pt-4">
               <p>
-                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed
-                diam nonummy nibh euismod tincidunt ut laoreet dolore magna
-                aliquam erat volutpat. Ut wisi enim ad minim veniam, quis
-                nostrud exerci tation ullamcorper suscipit lobortis nisl ut
-                aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor
-                in hendrerit in vulputate velit esse molestie consequat, vel
-                illum dolore eu feugiat nulla facilisis at vero eros et accumsan
-                et iusto odio dignissim qui blandit praesent luptatum zzril
-                delenit augue duis dolore te feugait nulla facilisi.
+                In the past, short let accommodation was used almost exclusively
+                by tourists and visitors. This has changed in the past two years
+                as users increasingly flock to them for self care and staycation
+                options.
+                <br />
+                <br />
+                Banks.la seeks the need of a customized facility management
+                software, an apartment booking mobile application, and web
+                application to give a unique seamless, classy, and luxurious
+                experience to new and existing Banks.LA customers, while using
+                any of the short let apartments.
               </p>
-              <br />
-              <p>
-                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed
-                diam nonummy nibh euismod tincidunt ut laoreet dolore magna
-                aliquam erat volutpat. Ut wisi enim ad minim veniam, quis
-                nostrud exerci tation ullamcorper suscipit lobortis nisl ut
-                aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor
-                in hendrerit in vulputate velit esse molestie consequat, vel
-                illum dolore eu feugiat nulla facilisis at vero eros et accumsan
-                et iusto odio dignissim qui blandit praesent luptatum zzril
-                delenit augue duis dolore te feugait nulla facilisi. Lorem ipsum
-                dolor sit amet, consectetuer adipiscing elit, sed diam nonummy
-                nibh euismod tincidunt ut laoreet dolore magna aliquam erat
-                volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci
-                tation ullamcorper suscipit lobortis nisl ut aliquip ex ea
-                commodo consequat. Duis autem vel eum iriure dolor in hendrerit
-                in vulputate velit esse molestie consequat, vel illum dolore eu
-                feugiat nulla facilisis at vero eros et accumsan et iusto odio
-                dignissim qui blandit praesent luptatum zzril delenit augue duis
-                dolore te feugait nulla facilisi.
-              </p>
+
               {/* <br />
               <br />
               <a
@@ -87,7 +69,20 @@ function BanksLa() {
           </div>
         </div>
 
-        <div className="bg-[#F8FAFC] max-w-[1280px] mx-auto px-4 py-8 mt-20">
+        <div className="max-w-[1280px] px-4 mx-auto py-24">
+          <h1 className="text-[#747171] lg:text-3xl  text-2xl font-bold">
+            Targeted Audience
+          </h1>
+          <p className="pt-4 text-[#747171] md:w-[65%]">
+            Biko’s connects financially vulnerable expectant mothers to sponsors
+            and donors who are willing to support life-saving health services
+            and improve maternal and neonatal health.
+          </p>
+        </div>
+
+        <ContactUs />
+
+        {/* <div className="bg-[#F8FAFC] max-w-[1280px] mx-auto px-4 py-8 mt-20">
           <div className="max-w-[800px] flex flex-col justify-center  mx-auto pt-8 text-center">
             <h2 className="text-[#F04D22] text-2xl font-bold">
               Payment Confirmation Layout
@@ -103,10 +98,10 @@ function BanksLa() {
           <div className="max-w-[1000px] px-4 mx-auto pt-12">
             <img src={PaymentImg} alt="schull.io" />
           </div>
-        </div>
+        </div> */}
 
         {/* Phone section */}
-        <div className="w-full max-w-[1280px] mx-auto flex justify-center items-center py-24">
+        {/* <div className="w-full max-w-[1280px] mx-auto flex justify-center items-center py-24">
           <div
             style={{
               backgroundImage: `url(${BGFrame})`,
@@ -119,7 +114,6 @@ function BanksLa() {
           >
             <img src={Phone} alt="" />
           </div>
-          {/* download section */}
           <div className="bg-[#FFF4F1] w-[673px] flex flex-col justify-center">
             <div className="">
               <div className="p-8 flex flex-col justify-center mx-auto py-16">
@@ -147,9 +141,7 @@ function BanksLa() {
               </div>
             </div>
           </div>
-        </div>
-
-        <ContactUs />
+        </div> */}
       </section>
     </>
   );

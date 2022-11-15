@@ -31,36 +31,26 @@ function Biko() {
             </div>
             <div className="col-span-2 text-[#373737] pt-4">
               <p>
-                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed
-                diam nonummy nibh euismod tincidunt ut laoreet dolore magna
-                aliquam erat volutpat. Ut wisi enim ad minim veniam, quis
-                nostrud exerci tation ullamcorper suscipit lobortis nisl ut
-                aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor
-                in hendrerit in vulputate velit esse molestie consequat, vel
-                illum dolore eu feugiat nulla facilisis at vero eros et accumsan
-                et iusto odio dignissim qui blandit praesent luptatum zzril
-                delenit augue duis dolore te feugait nulla facilisi.
+                The Scale of maternal mortality in Nigeria has become so
+                alarming that urgent calls systems to fashion out a blueprint
+                that will attenuate this pressing challenge has brought about
+                the Solution Biko brings. “The cases of maternal mortality can
+                be attributed to not being able to reach the hospital. If you
+                add those who reached the hospital and are not attending because
+                of a deposit, they are going to be between 30 to 40 per cent.
+                Nigeria has about 512 maternal mortalities per 100,000 births
+                now, that’s about the worst in the world.
               </p>
               <br />
               <p>
-                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed
-                diam nonummy nibh euismod tincidunt ut laoreet dolore magna
-                aliquam erat volutpat. Ut wisi enim ad minim veniam, quis
-                nostrud exerci tation ullamcorper suscipit lobortis nisl ut
-                aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor
-                in hendrerit in vulputate velit esse molestie consequat, vel
-                illum dolore eu feugiat nulla facilisis at vero eros et accumsan
-                et iusto odio dignissim qui blandit praesent luptatum zzril
-                delenit augue duis dolore te feugait nulla facilisi. Lorem ipsum
-                dolor sit amet, consectetuer adipiscing elit, sed diam nonummy
-                nibh euismod tincidunt ut laoreet dolore magna aliquam erat
-                volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci
-                tation ullamcorper suscipit lobortis nisl ut aliquip ex ea
-                commodo consequat. Duis autem vel eum iriure dolor in hendrerit
-                in vulputate velit esse molestie consequat, vel illum dolore eu
-                feugiat nulla facilisis at vero eros et accumsan et iusto odio
-                dignissim qui blandit praesent luptatum zzril delenit augue duis
-                dolore te feugait nulla facilisi.
+                Biko is a safe space that gives visibility to pregnant women who
+                are financially vulnerable. With Biko, they will have access to
+                financial support, and adequate information before, during and
+                after birth, which will lead to a direct and measurable
+                improvement in maternal and neonatal health outcomes. Biko’s
+                mission is to connect financially vulnerable expectant mothers
+                to sponsors and donors who are willing to support life-saving
+                health services and improve maternal and neonatal health.
               </p>
               {/* <br />
               <br /> */}
@@ -87,15 +77,9 @@ function Biko() {
             Targeted Audience
           </h1>
           <p className="pt-4 text-[#747171] md:w-[65%]">
-            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam
-            nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat
-            volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation
-            ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo
-            consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate
-            velit esse molestie consequat, vel illum dolore eu feugiat nulla
-            facilisis at vero eros et accumsan et iusto odio dignissim qui
-            blandit praesent luptatum zzril delenit augue duis dolore te feugait
-            nulla facilisi.
+            Biko’s connects financially vulnerable expectant mothers to sponsors
+            and donors who are willing to support life-saving health services
+            and improve maternal and neonatal health.
           </p>
         </div>
 
