@@ -1,25 +1,28 @@
 import React from 'react';
-import TeamImg from '../../images/Rectangle69.png';
+import Kenny from '../../images/kenny.jpeg';
+import Iyimide from '../../images/iyimide.jpeg';
+import Tochi from '../../images/tochi.jpeg';
+import Kene from '../../images/kene.jpeg';
 
 function Team() {
   const teamInfo = [
     {
-      img: TeamImg,
+      img: Kenny,
       name: 'Kenny Oseni',
       position: 'Executive Director',
     },
     {
-      img: TeamImg,
+      img: Iyimide,
       name: 'Shola-Shittu',
       position: 'Lead Strategist',
     },
     {
-      img: TeamImg,
+      img: Tochi,
       name: 'Tochi Nwachukwu',
       position: 'Technology Lead',
     },
     {
-      img: TeamImg,
+      img: Kene,
       name: 'Kene Nwachukwu',
       position: 'Product Design Lead',
     },
@@ -33,7 +36,7 @@ function Team() {
             <h2 className="font-bold lg:text-4xl text-2xl text-[##373737]">
               Our Team Members
             </h2>
-            <p className="pt-6 text-gray-600">
+            <p className="pt-6 text-gray-600 ">
               At Schulltech, we believe that a solid team is made of
               well-rounded individuals. We can only provide top-notch services
               for you without initial self investment. This is why we cultivate
@@ -52,7 +55,7 @@ function Team() {
         </div>
 
         <div className="max-w-[1280px] mx-auto ">
-          <div className="grid md:grid-cols-4 gap-8">
+          <div className="grid md:grid-cols-4 gap-8 pt-4">
             {teamInfo.map((info, index) => {
               const { img, name, position } = info;
               return (

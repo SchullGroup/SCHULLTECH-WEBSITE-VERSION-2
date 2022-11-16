@@ -11,25 +11,37 @@ function Approach() {
         className="w-full px-4 py-8 my-20"
         style={{
           backgroundColor: 'rgba(205, 211, 233, 0.2)',
-        }} 
+        }}
       >
         <div className="max-w-[800px] mx-auto pb-8">
           <div className="flex flex-col justify-center  mx-auto pt-8 text-center">
             <h2 className="font-bold lg:text-4xl text-2xl text-[#03228F]">
               Our Approach
             </h2>
-            <p className="pt-6 text-gray-600">
+            <p className="pt-6 text-gray-600 md:w-[70%] mx-auto">
               Schulltech prides itself on being a foundation for technical
-              innovation and <br /> dedication in every project we execute.
+              innovation and dedication in every project we execute.
             </p>
           </div>
         </div>
 
         <div className="max-w-[1280px] mx-auto flex justify-around items-center flex-wrap py-8">
           <img className="mb-16 lg:mt-[20px]" src={Group151} alt="schulltech" />
-          <img className="mb-16 lg:mt-[-30px]" src={Group152} alt="schulltech" />
-          <img className="mb-16 lg:mt-[20px] " src={Group153} alt="schulltech" />
-          <img className="mb-16 lg:mt-[-30px]" src={Group154} alt="schulltech" />
+          <img
+            className="mb-16 lg:mt-[-30px]"
+            src={Group152}
+            alt="schulltech"
+          />
+          <img
+            className="mb-16 lg:mt-[20px] "
+            src={Group153}
+            alt="schulltech"
+          />
+          <img
+            className="mb-16 lg:mt-[-30px]"
+            src={Group154}
+            alt="schulltech"
+          />
         </div>
       </section>
     </>

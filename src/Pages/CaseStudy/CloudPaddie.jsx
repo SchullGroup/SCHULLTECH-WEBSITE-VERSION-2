@@ -35,38 +35,30 @@ function CloudPaddie() {
             </div>
             <div className="col-span-2 text-[#373737] pt-4">
               <p>
-                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed
-                diam nonummy nibh euismod tincidunt ut laoreet dolore magna
-                aliquam erat volutpat. Ut wisi enim ad minim veniam, quis
-                nostrud exerci tation ullamcorper suscipit lobortis nisl ut
-                aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor
-                in hendrerit in vulputate velit esse molestie consequat, vel
-                illum dolore eu feugiat nulla facilisis at vero eros et accumsan
-                et iusto odio dignissim qui blandit praesent luptatum zzril
-                delenit augue duis dolore te feugait nulla facilisi.
+                The tech labor market is experiencing a deficit caused by a
+                supply that cannot keep up with the skyrocketing demand.
+                Thousands of businesses were forced to embrace digitization
+                during the pandemic. As a result, there simply aren't enough
+                tech talents, particularly Cloud Devops talents, to fulfill the
+                increasing need.
               </p>
               <br />
               <p>
-                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed
-                diam nonummy nibh euismod tincidunt ut laoreet dolore magna
-                aliquam erat volutpat. Ut wisi enim ad minim veniam, quis
-                nostrud exerci tation ullamcorper suscipit lobortis nisl ut
-                aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor
-                in hendrerit in vulputate velit esse molestie consequat, vel
-                illum dolore eu feugiat nulla facilisis at vero eros et accumsan
-                et iusto odio dignissim qui blandit praesent luptatum zzril
-                delenit augue duis dolore te feugait nulla facilisi. Lorem ipsum
-                dolor sit amet, consectetuer adipiscing elit, sed diam nonummy
-                nibh euismod tincidunt ut laoreet dolore magna aliquam erat
-                volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci
-                tation ullamcorper suscipit lobortis nisl ut aliquip ex ea
-                commodo consequat. Duis autem vel eum iriure dolor in hendrerit
-                in vulputate velit esse molestie consequat, vel illum dolore eu
-                feugiat nulla facilisis at vero eros et accumsan et iusto odio
-                dignissim qui blandit praesent luptatum zzril delenit augue duis
-                dolore te feugait nulla facilisi.
+                Cloud Paddie is a web platform whose aim is to reduce the cloud
+                Devops talent deficit in the market by providing a community
+                that connects highly skilled cloud engineers to prospective
+                clients. These cloud engineers take on cloud engineering
+                projects for clients in sub-saharan countries and solve various
+                business problems.
               </p>
               <br />
+              <p>
+                Cloud Paddie serves as a job board where highly trained and
+                certified cloud engineering alumni from our training pipeline
+                (Schull.io) are placed for full time or contract based job
+                opportunities.
+              </p>
+              {/* <br />
               <br />
               <a
                 className="inline-flex items-center font-semibold"
@@ -75,7 +67,7 @@ function CloudPaddie() {
               >
                 <p>Launch website</p>
                 <img className="pl-2" src={WebLaunchIcon} alt="schull.io" />
-              </a>
+              </a> */}
             </div>
           </div>
         </div>
@@ -91,15 +83,10 @@ function CloudPaddie() {
             Targeted Audience
           </h1>
           <p className="pt-4 text-[#747171] md:w-[65%]">
-            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam
-            nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat
-            volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation
-            ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo
-            consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate
-            velit esse molestie consequat, vel illum dolore eu feugiat nulla
-            facilisis at vero eros et accumsan et iusto odio dignissim qui
-            blandit praesent luptatum zzril delenit augue duis dolore te feugait
-            nulla facilisi.
+            Cloudpaddie bridges the gap between well trained certified Cloud
+            Engineers, hiring clients and organizations within and outside
+            sub-saharan Africa to supply qualified candidates to meet the high
+            demand in today’s tech market .
           </p>
         </div>
         <ContactUs />

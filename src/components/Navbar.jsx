@@ -27,10 +27,10 @@ function Navbar() {
   });
 
   const casestudyDropdown = [
-    { id: 1, name: 'Biko Beta', link: '/biko-beta' },
+    { id: 1, name: 'Biko', link: '/biko' },
     { id: 2, name: 'Banks.La', link: '/banksla' },
     { id: 3, name: 'Cloud Paddie', link: '/cloud-paddie' },
-    { id: 4, name: 'Schull.io', link: '/schull-io' },
+    // { id: 4, name: 'Schull.io', link: '/schull-io' },
   ];
 
   const servicesDropdown = [
@@ -65,7 +65,7 @@ function Navbar() {
 
             <div>
               <button className="uppercase md:normal-case peer inline-flex items-center">
-                Services
+                Our Services
                 <img className="ml-1" src={Arrow} alt="schulltech" />
               </button>
 
@@ -102,14 +102,14 @@ function Navbar() {
               </NavLink>
             </li>
 
-            <li className="p-4">
+            {/* <li className="p-4">
               <NavLink
                 className={({ isActive }) => (isActive ? 'text-[#242323]' : '')}
                 to={`/career`}
               >
                 Career
               </NavLink>
-            </li>
+            </li> */}
 
             <div>
               <button className="uppercase md:normal-case peer inline-flex items-center">
@@ -149,7 +149,7 @@ function Navbar() {
 
             <li>
               <button className="bg-[#03228F] text-white w-[140px] h-[48px] ml-8 rounded-lg">
-                <NavLink to={`/contact`}>Contact</NavLink>
+                <NavLink to={`/contact`}>Let's talk</NavLink>
               </button>
             </li>
           </ul>
@@ -184,7 +184,7 @@ function Navbar() {
 
               <div className="p-4">
                 <button className="uppercase lg:normal-case peer inline-flex items-center">
-                  Services
+                  Our Services
                   <img className="ml-1" src={Arrow} alt="schulltech" />
                 </button>
 
@@ -224,7 +224,7 @@ function Navbar() {
                 </NavLink>
               </li>
 
-              <li className="p-4" onClick={toggleNav}>
+              {/* <li className="p-4" onClick={toggleNav}>
                 <NavLink
                   className={({ isActive }) =>
                     isActive ? 'text-[#242323]' : ''
@@ -233,7 +233,7 @@ function Navbar() {
                 >
                   Career
                 </NavLink>
-              </li>
+              </li> */}
 
               <div className="p-4">
                 <button className="uppercase lg:normal-case peer inline-flex items-center">
@@ -273,8 +273,8 @@ function Navbar() {
               </li>
 
               <li className="pt-4" onClick={toggleNav}>
-                <button className="bg-[#03228F] text-white w-[100px] h-[38px] rounded-lg ml-2 uppercase">
-                  <NavLink to={`/contact`}>Contact</NavLink>
+                <button className="bg-[#03228F] text-white px-5 py-2 rounded-lg ml-2 uppercase">
+                  <NavLink to={`/contact`}>Let's talk</NavLink>
                 </button>
               </li>
             </ul>

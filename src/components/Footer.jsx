@@ -1,4 +1,5 @@
 import React from 'react';
+import { FaLinkedin, FaInstagram, FaTwitter } from 'react-icons/fa';
 import { NavLink } from 'react-router-dom';
 import Logo from '../assets/SchulltechLogo.png';
 
@@ -50,9 +51,9 @@ function Footer() {
               <li className="py-2 text-sm">
                 <NavLink to={'/services'}>Services</NavLink>
               </li>
-              <li className="py-2 text-sm">
+              {/* <li className="py-2 text-sm">
                 <NavLink to={'/career'}>Career</NavLink>
-              </li>
+              </li> */}
             </ul>
           </div>
           <div>
@@ -64,8 +65,22 @@ function Footer() {
               </li>
               <li className="py-2 text-sm">+234 (814) 500 0081</li>
               <li className="py-2 text-sm">admin@schulltech.com</li>
-              <li className="py-2 text-sm">Opening Hour: 10:00am - 6:00pm</li>
+              <li className="py-2 text-sm">Opening Hour: 9:00am - 5:00pm</li>
             </ul>
+            <div className="pt-4 flex space-x-8">
+              <a
+                href="https://www.linkedin.com/company/schull-technologies-group/"
+                target="_blank"
+              >
+                <FaLinkedin size={30} />
+              </a>
+              <a href="https://www.instagram.com/schulltech_/" target="_blank">
+                <FaInstagram size={30} />
+              </a>
+              <a href="https://twitter.com/Schull_Tech" target="_blank">
+                <FaTwitter size={30} />
+              </a>
+            </div>
           </div>
         </div>
       </section>
