@@ -1,7 +1,7 @@
 import React from 'react';
 import BanksLaScreen from '../../assets/banks-la-screen.svg';
 import WebLaunchIcon from '../../assets/Vector1.svg';
-import BanksVideo from '../../assets/Group7200.png';
+import BanksVideo from '../../assets/banksla-homepage.png';
 import PaymentImg from '../../assets/Group7202.png';
 import BGFrame from '../../assets/Frame.png';
 import Phone from '../../assets/MobileWeb.png';
@@ -74,9 +74,10 @@ function BanksLa() {
             Targeted Audience
           </h1>
           <p className="pt-4 text-[#747171] md:w-[65%]">
-            Biko’s connects financially vulnerable expectant mothers to sponsors
-            and donors who are willing to support life-saving health services
-            and improve maternal and neonatal health.
+            Bank.la connects with luxury apartments investors and high-income
+            guests. Whether you are in town for business, leisure or pleasure,
+            Banks.LA's short apartments deliver nothing less than an
+            unforgettably opulent experience.
           </p>
         </div>
 

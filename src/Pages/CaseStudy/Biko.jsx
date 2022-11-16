@@ -1,7 +1,7 @@
 import React from 'react';
 import BikoScreen from '../../assets/biko-screen.svg';
 import WebLaunchIcon from '../../assets/Vector1.svg';
-import BikoVideo from '../../assets/Group7199.png';
+import BikoVideo from '../../assets/biko-homepage.png';
 import ContactUs from '../../components/ContactMobile';
 
 function Biko() {
