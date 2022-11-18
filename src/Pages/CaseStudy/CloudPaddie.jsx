@@ -1,7 +1,7 @@
 import React from 'react';
 import CloudPaddieScreen from '../../assets/cloud-paddie-screen.svg';
 import WebLaunchIcon from '../../assets/Vector1.svg';
-import CloudVideo from '../../assets/Group7198.png';
+import CloudVideo from '../../assets/cloudpaddie-homepage.png';
 import ContactUs from '../../components/ContactMobile';
 
 function CloudPaddie() {

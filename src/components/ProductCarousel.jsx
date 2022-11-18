@@ -30,7 +30,7 @@ function ProductCarousel() {
       name: 'Biko',
       category: 'Health App',
       paragraph:
-        'Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.',
+        'Biko is a safe space that gives visibility to pregnant women who are financially vulnerable. With Biko, they will have access to financial support, and adequate information before, during and after birth, which will lead to a direct and measurable improvement in maternal and neonatal health outcomes.',
       link: '/biko',
       color: '#E80976',
     },
@@ -39,7 +39,7 @@ function ProductCarousel() {
       name: 'Banks.La',
       category: 'Real Estate',
       paragraph:
-        'Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.',
+        ' Banks.la seeks the need of a customized facility management software, an apartment booking mobile application, and web application to give a unique seamless, classy, and luxurious experience to new and existing Banks.LA customers, while using any of the short let apartments.',
       link: '/banksla',
       color: '#F04D22',
     },
@@ -48,7 +48,7 @@ function ProductCarousel() {
       name: 'Cloud Paddie',
       category: 'Cloud Community',
       paragraph:
-        'Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.',
+        'Cloud Paddie is a web platform whose aim is to reduce the cloud Devops talent deficit in the market by providing a community that connects highly skilled cloud engineers to prospective clients. These cloud engineers take on cloud engineering projects for clients in sub-saharan countries and solve various business problems.',
       link: '/cloud-paddie',
       color: '#6698FF',
     },
