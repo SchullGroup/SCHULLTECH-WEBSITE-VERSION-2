@@ -12,7 +12,9 @@ function Footer() {
       >
         <div className="text-[#595959] max-w-[1280px] mx-auto grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-4 gap-8 py-16 ">
           <div className="lg:pt-16">
-            <img src={Logo} alt="schulltech" />
+            <NavLink to={'/'}>
+              <img src={Logo} alt="schulltech" />
+            </NavLink>
             <p className=" text-sm mt-4 pt-2">
               We pride ourselves in being the digital business transformation
               partner of choice, utilizing human-centered design and
@@ -25,7 +27,7 @@ function Footer() {
             <h6 className="text-lg font-bold">IT Service</h6>
             <ul className="pt-4">
               <li className="py-2 text-sm">
-                <NavLink to={'/cloud-migration'}>Cloud Computing</NavLink>
+                <NavLink to={'/cloud-computing'}>Cloud Computing</NavLink>
               </li>
               <li className="py-2 text-sm">
                 <NavLink to={'/software-development'}>
@@ -37,19 +39,20 @@ function Footer() {
                   Agile Transformation
                 </NavLink>
               </li>
-              <li className="py-2 text-sm">Data Intelligence & Engineering</li>
-              <li className="py-2 text-sm">Blockchain Technologies</li>
-              <li className="py-2 text-sm">Cybersecurity</li>
+
+              <li className="py-2 text-sm">
+                <NavLink to={'/data-analytics'}>Big Data & Analytics</NavLink>
+              </li>
             </ul>
           </div>
           <div className="lg:pt-16 lg:pl-20">
             <h6 className="text-lg font-bold">Company</h6>
             <ul className="pt-4">
               <li className="py-2 text-sm">
-                <NavLink to={'/about'}>About</NavLink>
+                <NavLink to={'/about'}>About Us</NavLink>
               </li>
               <li className="py-2 text-sm">
-                <NavLink to={'/services'}>Services</NavLink>
+                <NavLink to={'/services'}>Our Services</NavLink>
               </li>
               {/* <li className="py-2 text-sm">
                 <NavLink to={'/career'}>Career</NavLink>

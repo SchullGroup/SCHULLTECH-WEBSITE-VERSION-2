@@ -34,7 +34,7 @@ function Navbar() {
   ];
 
   const servicesDropdown = [
-    { name: 'Cloud Migration', link: '/cloud-migration' },
+    { name: 'Cloud Computing', link: '/cloud-computing' },
     { name: 'Big Data & Analytics', link: '/data-analytics' },
     { name: 'Security & Compliance', link: '/security-compliance' },
     {
@@ -53,7 +53,7 @@ function Navbar() {
             <img src={Logo} alt="logo" />
           </NavLink>
 
-          <ul className="hidden lg:flex items-center gap-3">
+          <ul className="hidden lg:flex items-center gap-x-5">
             <li className="p-4">
               <NavLink
                 className={({ isActive }) => (isActive ? 'text-[#242323]' : '')}
@@ -98,7 +98,7 @@ function Navbar() {
                 className={({ isActive }) => (isActive ? 'text-[#242323]' : '')}
                 to={`/about`}
               >
-                About
+                About Us
               </NavLink>
             </li>
 
@@ -220,7 +220,7 @@ function Navbar() {
                   }
                   to={`/about`}
                 >
-                  About
+                  About Us
                 </NavLink>
               </li>
 

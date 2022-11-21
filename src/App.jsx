@@ -11,7 +11,7 @@ import Footer from './components/Footer';
 import SoftwareDev from './Pages/SoftwareDevelopment/SoftwareDev';
 import AgileTrans from './Pages/AgileTransformation/AgileTrans';
 import BigData from './Pages/BigData/BigData';
-import CloudMigration from './Pages/CloudMigration/CloudMigration';
+import CloudComputing from './Pages/CloudComputing/CloudComputing';
 import DevOps from './Pages/DevOps/DevOps';
 import Security from './Pages/SecurityCompliance/Security';
 import SchullIO from './Pages/CaseStudy/SchullIO';
@@ -68,9 +68,9 @@ function App() {
             element={<RouteWithLayout Layout={Layout} Component={BigData} />}
           />
           <Route
-            path="/cloud-migration"
+            path="/cloud-computing"
             element={
-              <RouteWithLayout Layout={Layout} Component={CloudMigration} />
+              <RouteWithLayout Layout={Layout} Component={CloudComputing} />
             }
           />
           <Route

@@ -3,7 +3,7 @@ import rectangle72 from '../../assets/Rectangle72.png';
 import Rectangle58 from '../../assets/Rectangle58.svg';
 import BookConsultation from '../../components/BookConsultation';
 
-function CloudMigration() {
+function CloudComputing() {
   return (
     <>
       <section className="py-8">
@@ -24,7 +24,7 @@ function CloudMigration() {
 
         <div className="w-full max-w-[1280px] mx-auto py-16 px-4">
           <h2 className="md:text-center text-[#03228F] font-bold lg:text-3xl text-2xl md:pt-8">
-            Cloud Migration
+            Cloud Computing
           </h2>
           <p className="text-[#373737] pt-4">
             Nothing seems as daunting as bringing applications to market. With
@@ -65,4 +65,4 @@ function CloudMigration() {
   );
 }
 
-export default CloudMigration;
+export default CloudComputing;

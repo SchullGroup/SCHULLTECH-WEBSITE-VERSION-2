@@ -6,9 +6,9 @@ import SDIEbg from './assets/SD&IEbg.png';
 export const serviceItem = [
   {
     id: 1,
-    link: '/cloud-migration',
+    link: '/cloud-computing',
     bgImage: CMbg,
-    title: 'Cloud Migration ',
+    title: 'Cloud Computing ',
     paragraph:
       'We help organizations bring applications to market faster through the cloud and reduce risk with consistent, secure and reliable deployments through automation and self-service. ',
   },
