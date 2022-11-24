@@ -24,7 +24,7 @@ function Footer() {
             </p>
           </div>
           <div className="lg:pt-16 lg:pl-20">
-            <h6 className="text-lg font-bold">IT Service</h6>
+            <h6 className="text-lg font-bold">IT Services</h6>
             <ul className="pt-4">
               <li className="py-2 text-sm">
                 <NavLink to={'/cloud-computing'}>Cloud Computing</NavLink>
