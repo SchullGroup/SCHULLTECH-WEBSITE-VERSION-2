@@ -4,15 +4,22 @@ import Group26 from '../../assets/Group26.png';
 import Group22 from '../../assets/Group22.png';
 import ContactImage from '../../assets/Rectangle47.svg';
 import ContactImageMobile from '../../assets/rec.png';
+import axios from 'axios';
 
 const Contact = () => {
   const [person, setPerson] = useState({
     firstName: '',
     lastName: '',
-    phone: '',
     email: '',
+    phone: '',
     message: '',
   });
+  const [errorMessage, setErrorMessage] = useState(null);
+  const [successMessage, setSuccessMessage] = useState(null);
+  const [sendMessageStatus, setSendMessageStatus] = useState(false);
+
+  const mailingAPI =
+    'https://r150n7ncna.execute-api.us-east-1.amazonaws.com/prod/mailing';
 
   const handleChange = (e) => {
     const name = e.target.name;
@@ -20,15 +27,66 @@ const Contact = () => {
     setPerson({ ...person, [name]: value });
   };
 
+  const mailingData = {
+    config: {
+      fromEmailAddress: 'schull.io@schull.io',
+      toEmailAddress: 'ilenikhenajnr@gmail.com',
+    },
+    body: {
+      subject: 'SchullTech Contact Form',
+      message: `
+      <p><b>Name:</b> ${person.firstName} ${person.lastName}</p>       
+      <p><b>Email:</b> ${person.email}</p>       
+      <p><b>Phone:</b> ${person.phone}</p>       
+      <h4><b>MESSAGE:</b></h4> <p>${person.message}</p>       
+      `,
+    },
+  };
+
   const handleSumbit = (e) => {
+    setErrorMessage(null);
     e.preventDefault();
-    setPerson({
-      firstName: '',
-      lastName: '',
-      phone: '',
-      email: '',
-      message: '',
-    });
+    if (
+      person.firstName === '' ||
+      person.lastName === '' ||
+      person.phone === '' ||
+      person.email === '' ||
+      person.message === ''
+    ) {
+      setErrorMessage('Please fill all fields');
+      return;
+    }
+    setSendMessageStatus(true);
+    axios
+      .post(mailingAPI, mailingData)
+      .then((response) => {
+        console.log(response);
+        setSuccessMessage(response.data);
+        setSendMessageStatus(false);
+
+        setPerson({
+          firstName: '',
+          lastName: '',
+          email: '',
+          phone: '',
+          message: '',
+        });
+      })
+      .catch((error) => {
+        setSendMessageStatus(false);
+        console.error(error);
+        if (error) {
+          setErrorMessage('Sorry...something went wrong, please try again');
+        } else if (
+          error.response.status === 401 ||
+          error.response.status === 403
+        ) {
+          setErrorMessage(error.response.data.message);
+        } else {
+          setErrorMessage('Sorry...something went wrong, please try again');
+        }
+      });
+
     console.log(person);
   };
 
@@ -97,16 +155,13 @@ const Contact = () => {
               </div>
             </div>
 
-            <div className="col-span-2 bg-white rounded-xl md:rounded-md border border-white p-8 mt-8 md:p-16 md:relative top-[-270px]">
-              <form
-                onSubmit={handleSumbit}
-                className="flex flex-col space-y-8 mx-auto"
-              >
+            <div className="text-sm col-span-2 bg-white rounded-xl md:rounded-md border border-white p-8 mt-8 md:p-16 md:relative top-[-270px]">
+              <form className="flex flex-col space-y-8 mx-auto">
                 <div className="space-y-8 md:flex md:space-x-6 md:space-y-0">
                   <div className="md:w-1/2">
                     <label htmlFor="firstName">First Name</label>
                     <input
-                      className="border border-gray-200 py-2 px-4 w-full rounded-lg focus:outline-none"
+                      className="mt-1 border border-gray-200 py-2 px-4 w-full rounded-lg focus:outline-none"
                       type="text"
                       required
                       id="firstName"
@@ -118,7 +173,7 @@ const Contact = () => {
                   <div className="md:w-1/2">
                     <label htmlFor="lastName">Last Name</label>
                     <input
-                      className="border border-gray-200 py-2 px-4 w-full rounded-lg focus:outline-none"
+                      className="mt-1 border border-gray-200 py-2 px-4 w-full rounded-lg focus:outline-none"
                       type="text"
                       required
                       id="lastName"
@@ -133,7 +188,7 @@ const Contact = () => {
                   <div className="md:w-1/2">
                     <label htmlFor="phone">Phone Number</label>
                     <input
-                      className="border border-gray-200 py-2 px-4 w-full rounded-lg focus:outline-none"
+                      className="mt-1 border border-gray-200 py-2 px-4 w-full rounded-lg focus:outline-none"
                       type="text"
                       id="phone"
                       name="phone"
@@ -144,7 +199,7 @@ const Contact = () => {
                   <div className="md:w-1/2">
                     <label htmlFor="email">Email Address</label>
                     <input
-                      className="border border-gray-200 py-2 px-4 w-full rounded-lg focus:outline-none"
+                      className="mt-1 border border-gray-200 py-2 px-4 w-full rounded-lg focus:outline-none"
                       type="email"
                       required
                       id="email"
@@ -158,7 +213,7 @@ const Contact = () => {
                 <div>
                   <label htmlFor="message">Message</label>
                   <textarea
-                    className="border border-gray-200 py-2 px-4 w-full rounded-lg focus:outline-none"
+                    className="mt-1 border border-gray-200 py-2 px-4 w-full rounded-lg focus:outline-none"
                     cols="30"
                     rows="10"
                     required
@@ -169,10 +224,29 @@ const Contact = () => {
                   ></textarea>
                 </div>
 
+                {errorMessage ? (
+                  <p className="self-end font-light text-right text-xs mt-[8px] text-red-600 ">
+                    {errorMessage}
+                  </p>
+                ) : (
+                  <p className="self-end font-light text-right text-xs mt-[8px] text-green-600 ">
+                    {successMessage}
+                  </p>
+                )}
+
                 <button
+                  onClick={handleSumbit}
                   className="text-white bg-[#03228F] w-[140px] rounded-md text-sm  my-4  md:mx-0 py-3 "
                   type="submit"
                 >
+                  {sendMessageStatus ? (
+                    <div
+                      className="spinner-border animate-spin inline-block w-4 h-4 border-2 rounded-full mr-1"
+                      role="status"
+                    >
+                      <span className="visually-hidden">Loading...</span>
+                    </div>
+                  ) : null}
                   Send Message
                 </button>
               </form>
