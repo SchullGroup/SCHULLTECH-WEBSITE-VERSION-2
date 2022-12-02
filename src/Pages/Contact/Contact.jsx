@@ -30,7 +30,7 @@ const Contact = () => {
   const mailingData = {
     config: {
       fromEmailAddress: 'schull.io@schull.io',
-      toEmailAddress: 'ilenikhenajnr@gmail.com',
+      toEmailAddress: 'admin@schulltech.com',
     },
     body: {
       subject: 'SchullTech Contact Form',
