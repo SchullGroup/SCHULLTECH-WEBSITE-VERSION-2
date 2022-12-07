@@ -110,7 +110,7 @@ function ProductCarousel() {
         </Carousel>
 
         {/* Carousel Buttons */}
-        <div className=" flex gap-x-4 md:relative px-4 md:left-[440px] lg:left-[545px] xl:left-[670px] lg:top-[-100px] z-30 bg-[#f9f9f9] pt-8 pb-8">
+        <div className=" flex gap-x-4 md:relative px-4 md:left-[440px] lg:left-[545px] xl:left-[670px] lg:top-[-100px] z-10 bg-[#f9f9f9] pt-8 pb-8">
           <div
             className="cursor-pointer"
             onClick={() => carouselRef.current.onPrevStart()}
