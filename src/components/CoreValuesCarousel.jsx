@@ -35,7 +35,7 @@ function CoreValuesCarousel() {
                 <div className="py-4">
                   <img className="mt-2" src={icon} alt="" />
 
-                  <h5 className="pt-3 text-2xl text-xl font-semibold">
+                  <h5 className="pt-3 text-xl md:text-2xl font-semibold">
                     {value}
                   </h5>
 

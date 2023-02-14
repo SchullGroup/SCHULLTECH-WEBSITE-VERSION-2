@@ -47,6 +47,33 @@ function Navbar() {
 
   return (
     <>
+      <div className="bg-red-900 px-4 py-3 text-white">
+        <div className="flex flex-col items-center opacity-90">
+          <div className="text-sm lg:text-base flex flex-col lg:flex-row items-center justify-center gap-x-6">
+            <p className="text-center">
+              Schull Tech Valentine Special:{' '}
+              <strong className="font-bold">30% off</strong> on all website and
+              custom Software development projects. Use promo code:{' '}
+              <strong className="font-bold">STechlove30</strong>
+            </p>
+
+            <a
+              href="https://zfrmz.com/CZTCqzAO5UHLIZQPcUxn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {' '}
+              <button className="my-1.5 lg:py-0 border border-white rounded-lg px-4 w-[140px] h-[48px] hover:bg-white hover:text-[#03228F]">
+                Claim Offer
+              </button>
+            </a>
+          </div>
+
+          <p className="text-[12px] md:text-sm pt-1">
+            Offer Valid from 13th to 17th February 2023
+          </p>
+        </div>
+      </div>
       <section className="text-[#747171] w-full bg-[#f9f9f9] sticky top-0 z-30">
         <div className="flex justify-between items-center h-28 mx-auto px-4 max-w-[1280px]">
           <NavLink to={'/'}>
