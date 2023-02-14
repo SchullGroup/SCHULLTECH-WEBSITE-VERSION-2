@@ -47,7 +47,7 @@ function Navbar() {
 
   return (
     <>
-      <div className="bg-[#03228F] px-4 py-3 text-white">
+      <div className="bg-red-900 px-4 py-3 text-white">
         <div className="flex flex-col items-center opacity-90">
           <div className="text-sm lg:text-base flex flex-col lg:flex-row items-center justify-center gap-x-6">
             <p className="text-center">
