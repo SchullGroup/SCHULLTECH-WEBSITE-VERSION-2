@@ -58,16 +58,16 @@ function CloudPaddie() {
                 (Schull.io) are placed for full time or contract based job
                 opportunities.
               </p>
-              {/* <br />
+              <br />
               <br />
               <a
                 className="inline-flex items-center font-semibold"
-                href="https://schulltech.com/Case-study-our-client"
+                href="https://cloudpaddie.com/"
                 target="_blank"
               >
                 <p>Launch website</p>
                 <img className="pl-2" src={WebLaunchIcon} alt="schull.io" />
-              </a> */}
+              </a>
             </div>
           </div>
         </div>
