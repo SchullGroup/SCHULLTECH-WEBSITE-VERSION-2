@@ -49,16 +49,16 @@ function BanksLa() {
                 any of the short let apartments.
               </p>
 
-              {/* <br />
+              <br />
               <br />
               <a
                 className="inline-flex items-center font-semibold"
-                href="https://schulltech.com/Case-study-our-client"
+                href="https://banksluxuryapartments.com/"
                 target="_blank"
               >
                 <p>Launch website</p>
                 <img className="pl-2" src={WebLaunchIcon} alt="schull.io" />
-              </a> */}
+              </a>
             </div>
           </div>
         </div>

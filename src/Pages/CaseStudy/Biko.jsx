@@ -52,16 +52,16 @@ function Biko() {
                 to sponsors and donors who are willing to support life-saving
                 health services and improve maternal and neonatal health.
               </p>
-              {/* <br />
-              <br /> */}
-              {/* <a
+              <br />
+              <br />
+              <a
                 className="inline-flex items-center font-semibold"
                 href="https://mybiko.com/"
                 target="_blank"
               >
                 <p>Launch website</p>
                 <img className="pl-2" src={WebLaunchIcon} alt="schull.io" />
-              </a> */}
+              </a>
             </div>
           </div>
         </div>
