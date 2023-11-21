@@ -7,13 +7,12 @@ function NeedHelp() {
   return (
     <>
       <section
-        className="hidden md:block w-full px-4 my-24 "
+        className="hidden md:block w-full px-4"
         style={{
           backgroundImage: `url(${HelpBG})`,
           // height: '320px',
           width: '100%',
-        }}
-      >
+        }}>
         <div className="max-w-[800px] mx-auto">
           <div className="flex flex-col justify-center  mx-auto items-center text-center py-16">
             <h2 className="font-bold lg:text-3xl text-2xl text-[#03228F] pt-8">
