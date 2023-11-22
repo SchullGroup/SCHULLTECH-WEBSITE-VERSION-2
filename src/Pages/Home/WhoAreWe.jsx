@@ -6,7 +6,7 @@ function WhoAreWe() {
   return (
     <>
       <section className="w-full py-32 px-4 bg-[#03228F] text-white ">
-        <div className="max-w-[1280px] mx-auto flex flex-row-reverse flex-wrap justify-between gap-x-[57px]">
+        <div className="max-w-[1280px] mx-auto flex flex-row-reverse flex-wrap justify-center xl:justify-between gap-x-[57px]">
           <div className="max-w-[515px] flex flex-col justify-center">
             <h2 className="font-bold lg:text-3xl text-2xl">Who Are We</h2>
             <p className="pt-8 md:w-[85%]">
