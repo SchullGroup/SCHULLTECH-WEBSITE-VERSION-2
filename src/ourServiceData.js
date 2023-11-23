@@ -8,7 +8,7 @@ export const serviceItem = [
     id: 1,
     link: '/cloud-computing',
     bgImage: CMbg,
-    title: 'Cloud Computing ',
+    title: 'Cloud Migration ',
     paragraph:
       'We help organizations bring applications to market faster through the cloud and reduce risk with consistent, secure and reliable deployments through automation and self-service. ',
   },
@@ -24,7 +24,7 @@ export const serviceItem = [
     id: 3,
     link: '/data-analytics',
     bgImage: DIEbg,
-    title: 'Big Data & Analytics',
+    title: 'Data Intelligence & Engineering',
     paragraph:
       'We use data analytics tools to give deep business insights geared towards process optimization.',
   },

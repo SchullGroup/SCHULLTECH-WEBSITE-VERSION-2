@@ -1,13 +1,13 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import Image from '../../assets/Rectangle.png';
+import Image from '../../assets/who-we-are-img.png';
 
 function WhoAreWe() {
   return (
     <>
-      <section className="w-full py-16 px-4 bg-[#2D47A2] text-white ">
-        <div className="max-w-[1280px] mx-auto grid md:grid-cols-2">
-          <div className="flex flex-col justify-center">
+      <section className="w-full py-32 px-4 bg-[#03228F] text-white ">
+        <div className="max-w-[1280px] mx-auto flex flex-row-reverse flex-wrap justify-center xl:justify-between gap-x-[57px]">
+          <div className="max-w-[515px] flex flex-col justify-center">
             <h2 className="font-bold lg:text-3xl text-2xl">Who Are We</h2>
             <p className="pt-8 md:w-[85%]">
               We pride ourselves in being the digital business transformation
@@ -17,7 +17,7 @@ function WhoAreWe() {
               effectiveness through digital transformation.
             </p>
             <Link to={'/about'}>
-              <button className="text-[#2D47A2] bg-white w-[140px] rounded-md text-sm  my-8  md:mx-0 py-3 ">
+              <button className="text-[#2D47A2] bg-white w-[274px] rounded-md text-sm  my-8 font-semibold  md:mx-0 py-3 ">
                 Learn More
               </button>
             </Link>

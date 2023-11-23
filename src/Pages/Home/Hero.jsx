@@ -1,5 +1,5 @@
 import React from 'react';
-import HeroImage from '../../assets/HeroImage.png';
+import HeroImage from '../../assets/hero-bg.png';
 import AWS from '../../assets/AWS.png';
 import Azure from '../../assets/Azure.png';
 import GCP from '../../assets/GCP.png';
@@ -9,22 +9,17 @@ import HPE from '../../assets/HPE.png';
 
 function Hero() {
   return (
-    <section className="py-8 w-full  px-4">
-      <div className="max-w-[1280px] mx-auto grid md:grid-cols-2 ">
-        <div className="flex flex-col justify-center">
-          <h1 className="text-[#333333] lg:text-6xl md:text-5xl sm:text-4xl text-3xl font-bold">
-            <span className="text-[#373737]">We are your</span>{' '}
-            <span className="text-[#03228F]">Digital Transformation</span>{' '}
-            <br /> <span className="text-[#373737]">Partner</span>
+    <section className="pb-8 w-full">
+      <div className="h-[697px] pb-[25px] lg:pb-[113px] bg-[url('./src/assets/hero-bg.png')] bg-cover bg-x-center flex flex-col items-center justify-end">
+        <div className="w-[330px] md:w-fit">
+          <h1 className="text-white text-center max-w-[720px] lg:text-6xl md:text-5xl sm:text-4xl text-3xl font-bold">
+            We are your Digital Transformation Partner
           </h1>
-          <p className="text-[#747171] lg:text-xl pt-3 lg:pt-5 ">
+          <p className="text-white text-center max-w-[683px] lg:text-xl pt-3 lg:pt-5 ">
             We combine digital expertise with a deep understanding of how
             industries operate to enable meaningful transformation and business
             process modernization.
           </p>
-        </div>
-        <div className="lg:ml-20 sm:ml-16">
-          <img className="" src={HeroImage} alt="" />
         </div>
       </div>
 

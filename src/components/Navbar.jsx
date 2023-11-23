@@ -30,7 +30,7 @@ function Navbar() {
     { id: 1, name: 'Biko', link: '/biko' },
     { id: 2, name: 'Banks.La', link: '/banksla' },
     { id: 3, name: 'Cloud Paddie', link: '/cloud-paddie' },
-    // { id: 4, name: 'Schull.io', link: '/schull-io' },
+    { id: 4, name: 'Schull.io', link: '/schull-io' },
   ];
 
   const servicesDropdown = [
@@ -41,6 +41,7 @@ function Navbar() {
       name: 'Software Development & Integration',
       link: '/software-development',
     },
+    { name: 'PMAAS', link: '/pmaas' },
     { name: 'Agile Transformation', link: '/agile-transformation' },
     { name: 'DevOps & Automation', link: '/devOps-automation' },
   ];
@@ -57,8 +58,7 @@ function Navbar() {
             <li className="p-4">
               <NavLink
                 className={({ isActive }) => (isActive ? 'text-[#242323]' : '')}
-                to={`/`}
-              >
+                to={`/`}>
                 Home
               </NavLink>
             </li>
@@ -76,14 +76,12 @@ function Navbar() {
                     <>
                       <li
                         key={index}
-                        className="text-sm p-4 border-b border-[#D1CFCF] hover:bg-gray-200"
-                      >
+                        className="text-sm border-b border-[#D1CFCF] hover:bg-gray-200">
                         <NavLink
                           to={link}
                           className={({ isActive }) =>
-                            isActive ? 'text-[#242323]' : ''
-                          }
-                        >
+                            isActive ? 'text-[#242323] p-4 block' : 'p-4 block'
+                          }>
                           {name}
                         </NavLink>
                       </li>
@@ -96,8 +94,7 @@ function Navbar() {
             <li className="p-4">
               <NavLink
                 className={({ isActive }) => (isActive ? 'text-[#242323]' : '')}
-                to={`/about`}
-              >
+                to={`/about`}>
                 About Us
               </NavLink>
             </li>
@@ -124,14 +121,12 @@ function Navbar() {
                     <>
                       <li
                         key={id}
-                        className="text-sm p-4 border-b border-[#D1CFCF] hover:bg-gray-200"
-                      >
+                        className="text-sm border-b border-[#D1CFCF] hover:bg-gray-200">
                         <NavLink
                           to={link}
                           className={({ isActive }) =>
-                            isActive ? 'text-[#242323]' : ''
-                          }
-                        >
+                            isActive ? 'text-[#242323] p-4 block' : 'p-4 block'
+                          }>
                           {name}
                         </NavLink>
                       </li>
@@ -165,19 +160,17 @@ function Navbar() {
               open
                 ? 'fixed left-0 top-0 w-[75%] h-full border-r border-r-gray-200 bg-[#f9f9f9] ease-out duration-500'
                 : 'fixed left-[-100%]'
-            }
-          >
+            }>
             <a>
               <img className="mt-7 pl-3" src={Logo} alt="" />
             </a>
             <ul className="uppercase p-4">
-              <li className="p-4" onClick={toggleNav}>
+              <li className="" onClick={toggleNav}>
                 <NavLink
                   className={({ isActive }) =>
-                    isActive ? 'text-[#242323]' : ''
+                    isActive ? 'text-[#242323] p-4' : 'p-4'
                   }
-                  to={`/`}
-                >
+                  to={`/`}>
                   Home
                 </NavLink>
               </li>
@@ -196,14 +189,14 @@ function Navbar() {
                         <li
                           onClick={toggleNav}
                           key={index}
-                          className="text-sm p-4 border-b border-[#D1CFCF] hover:bg-gray-200"
-                        >
+                          className="text-sm border-b border-[#D1CFCF] hover:bg-gray-200">
                           <NavLink
                             to={link}
                             className={({ isActive }) =>
-                              isActive ? 'text-[#242323]' : ''
-                            }
-                          >
+                              isActive
+                                ? 'text-[#242323] p-4 block'
+                                : 'p-4 block'
+                            }>
                             {name}
                           </NavLink>
                         </li>
@@ -218,8 +211,7 @@ function Navbar() {
                   className={({ isActive }) =>
                     isActive ? 'text-[#242323]' : ''
                   }
-                  to={`/about`}
-                >
+                  to={`/about`}>
                   About Us
                 </NavLink>
               </li>
@@ -249,14 +241,14 @@ function Navbar() {
                         <li
                           onClick={toggleNav}
                           key={id}
-                          className="text-sm p-4 border-b border-[#D1CFCF] hover:bg-gray-200"
-                        >
+                          className="text-sm border-b border-[#D1CFCF] hover:bg-gray-200">
                           <NavLink
                             to={link}
                             className={({ isActive }) =>
-                              isActive ? 'text-[#242323]' : ''
-                            }
-                          >
+                              isActive
+                                ? 'text-[#242323] p-4 block'
+                                : 'p-4 block'
+                            }>
                             {name}
                           </NavLink>
                         </li>
