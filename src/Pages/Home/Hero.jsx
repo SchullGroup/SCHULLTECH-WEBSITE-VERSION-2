@@ -10,7 +10,7 @@ import HPE from '../../assets/HPE.png';
 function Hero() {
   return (
     <section className="pb-8 w-full">
-      <div className="h-[697px] pb-[25px] lg:pb-[113px] bg-[url('./src/assets/hero-bg.png')] bg-cover bg-x-center flex flex-col items-center justify-end">
+      <div  style={{backgroundImage: `url(${HeroImage})`}} className="h-[697px] pb-[25px] lg:pb-[113px]  bg-cover bg-x-center flex flex-col items-center justify-end">
         <div className="w-[330px] md:w-fit">
           <h1 className="text-white text-center max-w-[720px] lg:text-6xl md:text-5xl sm:text-4xl text-3xl font-bold">
             We are your Digital Transformation Partner
