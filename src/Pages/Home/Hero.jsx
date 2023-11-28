@@ -15,10 +15,10 @@ function Hero() {
           <h1 className="text-white text-center max-w-[720px] lg:text-6xl md:text-5xl sm:text-4xl text-3xl font-bold">
             We are your Digital Transformation Partner
           </h1>
-          <p className="text-white text-center max-w-[683px] lg:text-xl pt-3 lg:pt-5 ">
-            We combine digital expertise with a deep understanding of how
-            industries operate to enable meaningful transformation and business
-            process modernization.
+          <p className="text-white text-center max-w-[700px] lg:text-xl pt-3 lg:pt-5 ">
+            We combine digital expertise with an in-depth knowledge of industry
+            operations to enable meaningful transformation and business process
+            modernization.
           </p>
         </div>
       </div>
