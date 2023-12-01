@@ -31,6 +31,7 @@ function Navbar() {
     { id: 2, name: 'Banks.La', link: '/banksla' },
     { id: 3, name: 'Cloud Paddie', link: '/cloud-paddie' },
     { id: 4, name: 'Schull.io', link: '/schull-io' },
+    { id: 4, name: 'SnitchIT', link: '/snitchit' },
   ];
 
   const servicesDropdown = [
