@@ -89,10 +89,10 @@ function App() {
             path="/biko"
             element={<RouteWithLayout Layout={Layout} Component={Biko} />}
           />
-          {/* <Route
+          <Route
             path="/schull-io"
             element={<RouteWithLayout Layout={Layout} Component={SchullIO} />}
-          /> */}
+          />
           <Route
             path="/cloud-paddie"
             element={
