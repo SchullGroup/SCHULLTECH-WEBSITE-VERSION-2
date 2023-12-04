@@ -119,13 +119,13 @@ const SnitchIT = () => {
             ))}
           </div>
         </div>
-        <div className="">
+        {/* <div className="">
           <a
             href=""
             className="w-[180px] mx-auto my-[24px] px-[18px] py-[8px] flex justify-evenly bg-[#03228F] text-white rounded-[8px]">
             Launch Website <img src={LinkOutIcon} alt="" />
           </a>
-        </div>
+        </div> */}
 
         <div className="text-[#373737] px-[5vw] lg:px-[8vw]">
           <h3 className="text-[24px] lg:text-[32px] mb-[16px] font-semibold">
