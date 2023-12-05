@@ -134,7 +134,7 @@ function SchullIO() {
         </div>
         <div className="">
           <a
-            href=""
+            href="https://schull.io"
             className="w-[180px] mx-auto my-[24px] px-[18px] py-[8px] flex justify-evenly bg-[#03228F] text-white rounded-[8px]">
             Launch Website <img src={LinkOutIcon} alt="" />
           </a>

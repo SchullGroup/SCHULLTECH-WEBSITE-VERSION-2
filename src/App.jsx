@@ -20,6 +20,7 @@ import Biko from './Pages/CaseStudy/Biko';
 import BanksLa from './Pages/CaseStudy/BanksLa';
 import Layout from './Layout/Layout';
 import ScrollToTop from './ScrollToTop';
+import SnitchIT from './Pages/CaseStudy/SnitchIT';
 // import Career from './Pages/Career/Career';
 // import PMAAS from './Pages/Services/PMAAS';
 
@@ -102,6 +103,10 @@ function App() {
           <Route
             path="/banksla"
             element={<RouteWithLayout Layout={Layout} Component={BanksLa} />}
+          />
+          <Route
+            path="/snitchit"
+            element={<RouteWithLayout Layout={Layout} Component={SnitchIT} />}
           />
           {/* <Route
             path="/career"
