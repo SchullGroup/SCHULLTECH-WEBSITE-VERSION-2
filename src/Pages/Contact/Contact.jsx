@@ -130,7 +130,6 @@ const Contact = () => {
                 <div className="pl-2">
                   <p className="text-[#03228F] font-semibold">Phone Number</p>
                   <p>+234 (814) 500 0081</p>
-                  <p>+234 (810) 185 4429</p>
                 </div>
               </div>
               <div className="flex flex-row items-center text-sm md:text-[15px] pt-8">
