@@ -12,7 +12,7 @@ const Khunu = () => {
 					<div className="grid md:grid-cols-3">
 						<div className="flex flex-col justify-center px-4  md:pl-32 ">
 							<h1 className="lg:text-8xl md:text-4xl text-3xl font-bold ">
-								Khunu
+								Kuhnu
 							</h1>
 							<p className="text-[#373737] text-lg font-semibold pt-2 ">
 								Research Library
@@ -35,17 +35,17 @@ const Khunu = () => {
 									Project Overview
 								</h3>
 								<p className="">
-									Khunu is an ambitious initiative aimed at revolutionizing the
+									Kuhnu is an ambitious initiative aimed at revolutionizing the
 									landscape of academic research by offering a comprehensive and
 									user-centric digital library. With a primary focus on
-									providing an extensive collection of academic materials, Khunu
+									providing an extensive collection of academic materials, Kuhnu
 									aspires to create a seamless and highly productive environment
 									tailored for scholars, students, and researchers globally. It
 									curates a comprehensive collection of academic materials
 									meticulously gathered from across disciplines, eras, and
 									continents. Whether you seek rare manuscripts, peer-reviewed
 									journals, historical documents, or cutting-edge research
-									papers, Khunu's expansive repository ensures that no knowledge
+									papers, Kuhnu's expansive repository ensures that no knowledge
 									remains out of reach. <br />
 									<br />
 									This online platform serves as a comprehensive repository of
@@ -73,7 +73,7 @@ const Khunu = () => {
 							traditional limitations, fostering an environment that is both
 							user-friendly and highly productive, thereby empowering academic
 							pursuits while facilitating collaborative exploration and
-							interdisciplinary learning. <br /> Khunu aims to revolutionize the
+							interdisciplinary learning. <br /> Kuhnu aims to revolutionize the
 							way information is accessed, organized and shared within the
 							academic and research community.
 						</p>

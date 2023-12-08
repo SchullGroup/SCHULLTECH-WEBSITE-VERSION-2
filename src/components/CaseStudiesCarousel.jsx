@@ -42,9 +42,9 @@ function CaseStudiesCarousel() {
     },
     {
       img: SchullLmsImg,
-      name: 'Schull LMS',
-      paragraph: 'The Schull learning management system',
-      link: '/banksla',
+      name: 'Schull.io',
+      paragraph: 'Edu Tech Platform',
+      link: '/schull-io',
       color: '#FFF9E1',
     },
     {
@@ -52,15 +52,15 @@ function CaseStudiesCarousel() {
       name: 'Khunu',
       paragraph:
         ' Banks.la seeks the need of a customized facility management software, an apartment booking mobile application, and web application to give a unique seamless, classy, and luxurious experience to new and existing Banks.LA customers, while using any of the short let apartments.',
-      link: '/banksla',
+      link: '/khunu',
       color: '#E3E6F1',
     },
     {
       img: SnitchItImg,
       name: 'Snitch IT',
       paragraph:
-        ' Banks.la seeks the need of a customized facility management software, an apartment booking mobile application, and web application to give a unique seamless, classy, and luxurious experience to new and existing Banks.LA customers, while using any of the short let apartments.',
-      link: '/banksla',
+        'Banks.la seeks the need of a customized facility management software, an apartment booking mobile application, and web application to give a unique seamless, classy, and luxurious experience to new and existing Banks.LA customers, while using any of the short let apartments.',
+      link: '/snitchit',
       color: '#F1DBFF',
     },
   ];
