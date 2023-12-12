@@ -1,16 +1,16 @@
-import { useRef } from 'react';
-import { Link } from 'react-router-dom';
-import Carousel from 'react-elastic-carousel';
-import { serviceItem } from '../ourServiceData';
-import CircleArrowRight from '../assets/circle-arrow-right.svg';
-import CircleArrowLeft from '../assets/circle-arrow-left.svg';
-import BikoImg from '../assets/biko-img.png';
-import CloudPaddieImg from '../assets/cloud-paddie-img.png';
-import BanksLaImg from '../assets/banks-la-img.png';
-import SchullLmsImg from '../assets/schull-lms-img.png';
-import KhunuImg from '../assets/khunu-img.png';
-import SnitchItImg from '../assets/snitchit-img.png';
-import ArrowIcon from '../assets/angle-arrow.svg';
+import { useRef } from "react";
+import { Link } from "react-router-dom";
+import Carousel from "react-elastic-carousel";
+import { serviceItem } from "../ourServiceData";
+import CircleArrowRight from "../assets/circle-arrow-right.svg";
+import CircleArrowLeft from "../assets/circle-arrow-left.svg";
+import BikoImg from "../assets/biko-img.png";
+import CloudPaddieImg from "../assets/cloud-paddie-img.png";
+import BanksLaImg from "../assets/banks-la-img.png";
+import SchullLmsImg from "../assets/schull-lms-img.png";
+import KhunuImg from "../assets/khunu-img.png";
+import SnitchItImg from "../assets/snitchit-img.png";
+import ArrowIcon from "../assets/angle-arrow.svg";
 
 function CaseStudiesCarousel() {
   const carouselRef = useRef(null);
@@ -18,50 +18,50 @@ function CaseStudiesCarousel() {
   const caseStudies = [
     {
       img: BikoImg,
-      name: 'Biko',
+      name: "Biko",
       paragraph:
-        'Biko is a safe space that gives visibility to pregnant women who are financially vulnerable. With Biko, they will have access to financial support, and adequate information before, during and after birth, which will lead to a direct and measurable improvement in maternal and neonatal health outcomes.',
-      link: '/biko',
-      color: '#FEE2EF',
+        "Biko is a safe space that gives visibility to pregnant women who are financially vulnerable. With Biko, they will have access to financial support, and adequate information before, during and after birth, which will lead to a direct and measurable improvement in maternal and neonatal health outcomes.",
+      link: "/biko",
+      color: "#FEE2EF",
     },
     {
       img: CloudPaddieImg,
-      name: 'Cloud Paddie',
+      name: "Cloud Paddie",
       paragraph:
-        'Cloud Paddie is a web platform whose aim is to reduce the cloud Devops talent deficit in the market by providing a community that connects highly skilled cloud engineers to prospective clients. These cloud engineers take on cloud engineering projects for clients in sub-saharan countries and solve various business problems.',
-      link: '/cloud-paddie',
-      color: '#E0FBF1',
+        "Cloud Paddie is a web platform whose aim is to reduce the cloud Devops talent deficit in the market by providing a community that connects highly skilled cloud engineers to prospective clients. These cloud engineers take on cloud engineering projects for clients in sub-saharan countries and solve various business problems.",
+      link: "/cloud-paddie",
+      color: "#E0FBF1",
     },
     {
       img: BanksLaImg,
-      name: 'Banks.La',
+      name: "Banks.La",
       paragraph:
-        ' Banks.la seeks the need of a customized facility management software, an apartment booking mobile application, and web application to give a unique seamless, classy, and luxurious experience to new and existing Banks.LA customers, while using any of the short let apartments.',
-      link: '/banksla',
-      color: '#FFE1DC',
+        " Banks LA is an online platform that facilitates the booking of luxury apartments for both business and personal use. ",
+      link: "/banksla",
+      color: "#FFE1DC",
     },
     {
       img: SchullLmsImg,
-      name: 'Schull.io',
-      paragraph: 'Edu Tech Platform',
-      link: '/schull-io',
-      color: '#FFF9E1',
+      name: "Schull.io",
+      paragraph: "Edu Tech Platform",
+      link: "/schull-io",
+      color: "#FFF9E1",
     },
     {
       img: KhunuImg,
-      name: 'Khunu',
+      name: "Khunu",
       paragraph:
-        ' Banks.la seeks the need of a customized facility management software, an apartment booking mobile application, and web application to give a unique seamless, classy, and luxurious experience to new and existing Banks.LA customers, while using any of the short let apartments.',
-      link: '/khunu',
-      color: '#E3E6F1',
+        " Kuhnu is an ambitious initiative aimed at revolutionizing the landscape of academic research by offering a comprehensive and user-centric digital library.",
+      link: "/khunu",
+      color: "#E3E6F1",
     },
     {
       img: SnitchItImg,
-      name: 'Snitch IT',
+      name: "Snitch IT",
       paragraph:
-        'Banks.la seeks the need of a customized facility management software, an apartment booking mobile application, and web application to give a unique seamless, classy, and luxurious experience to new and existing Banks.LA customers, while using any of the short let apartments.',
-      link: '/snitchit',
-      color: '#F1DBFF',
+        "SnitchIT is a revolutionary community-based social responsibility app designed to empower individuals to report and respond to emergencies, traffic situations, events, and businesses in their vicinity.",
+      link: "/snitchit",
+      color: "#F1DBFF",
     },
   ];
 
@@ -88,7 +88,8 @@ function CaseStudiesCarousel() {
           tiltEasing="ease"
           pagination={false}
           breakPoints={breakPoints}
-          itemPadding={[0, 8]}>
+          itemPadding={[0, 8]}
+        >
           {caseStudies.map((item) => Card(item))}
         </Carousel>
 
@@ -97,13 +98,15 @@ function CaseStudiesCarousel() {
           <div className="w-fit flex gap-x-4 absolute md:right-0 px-4 lg:top-0 z-10 bg-[#f9f9f9] pt-8 pb-8">
             <div
               className="cursor-pointer"
-              onClick={() => carouselRef.current.onPrevStart()}>
+              onClick={() => carouselRef.current.onPrevStart()}
+            >
               <img src={CircleArrowLeft} alt="schulltech" />
             </div>
 
             <div
               className="cursor-pointer"
-              onClick={() => carouselRef.current.onNextStart()}>
+              onClick={() => carouselRef.current.onNextStart()}
+            >
               <img
                 className="cursor-pointer"
                 src={CircleArrowRight}
@@ -126,7 +129,8 @@ const Card = (item) => {
           <img src={img} alt="" className="h-[408px] object-cover" />
           <div
             style={{ backgroundColor: `${color}` }}
-            className="pt-[34px] pb-[51px] px-[24px]">
+            className="pt-[34px] pb-[51px] px-[24px]"
+          >
             <span className="mb-[16px] flex justify-between items-start">
               <h3 className="text-[32px] font-semibold">{name}</h3>
               <img src={ArrowIcon} alt="" />
@@ -134,7 +138,8 @@ const Card = (item) => {
             <p className="mb-[16px] line-clamp-2 min-h-[48px]">{paragraph}</p>
             <Link
               to={link}
-              className="block w-fit px-[22px] py-[10px] rounded-lg font-[14px] font-semibold bg-white">
+              className="block w-fit px-[22px] py-[10px] rounded-lg font-[14px] font-semibold bg-white"
+            >
               View Case Study
             </Link>
           </div>
