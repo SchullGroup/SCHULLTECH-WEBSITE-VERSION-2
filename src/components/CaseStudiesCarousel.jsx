@@ -100,7 +100,7 @@ function CaseStudiesCarousel() {
               className="cursor-pointer"
               onClick={() => carouselRef.current.onPrevStart()}
             >
-              <img src={CircleArrowLeft} alt="schulltech" />
+              <img src={CircleArrowLeft} alt="left-icon" />
             </div>
 
             <div
@@ -110,7 +110,7 @@ function CaseStudiesCarousel() {
               <img
                 className="cursor-pointer"
                 src={CircleArrowRight}
-                alt="schulltech"
+                alt="right-icon"
               />
             </div>
           </div>

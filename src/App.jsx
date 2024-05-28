@@ -26,101 +26,101 @@ import Khunu from "./Pages/CaseStudy/Khunu";
 // import PMAAS from './Pages/Services/PMAAS';
 
 function RouteWithLayout({ Layout, Component, ...rest }) {
-	return (
-		<Layout {...rest}>
-			<Component {...rest} />
-		</Layout>
-	);
+  return (
+    <Layout {...rest}>
+      <Component {...rest} />
+    </Layout>
+  );
 }
 
 function App() {
-	return (
-		<>
-			<BrowserRouter>
-				<ScrollToTop />
-				<Routes>
-					<Route
-						path="/"
-						element={<RouteWithLayout Layout={Layout} Component={Home} />}
-					/>
-					<Route
-						path="/about"
-						element={<RouteWithLayout Layout={Layout} Component={About} />}
-					/>
-					<Route
-						path="/contact"
-						element={<RouteWithLayout Layout={Layout} Component={Contact} />}
-					/>
-					<Route
-						path="/services"
-						element={<RouteWithLayout Layout={Layout} Component={Services} />}
-					/>
-					<Route
-						path="/software-development"
-						element={
-							<RouteWithLayout Layout={Layout} Component={SoftwareDev} />
-						}
-					/>
-					<Route
-						path="/agile-transformation"
-						element={<RouteWithLayout Layout={Layout} Component={AgileTrans} />}
-					/>
-					<Route
-						path="/data-analytics"
-						element={<RouteWithLayout Layout={Layout} Component={BigData} />}
-					/>
-					<Route
-						path="/cloud-computing"
-						element={
-							<RouteWithLayout Layout={Layout} Component={CloudComputing} />
-						}
-					/>
-					<Route
-						path="/devOps-automation"
-						element={<RouteWithLayout Layout={Layout} Component={DevOps} />}
-					/>
-					<Route
-						path="/security-compliance"
-						element={<RouteWithLayout Layout={Layout} Component={Security} />}
-					/>
-					{/* <Route
+  return (
+    <div className="font-inter">
+      <BrowserRouter>
+        <ScrollToTop />
+        <Routes>
+          <Route
+            path="/"
+            element={<RouteWithLayout Layout={Layout} Component={Home} />}
+          />
+          <Route
+            path="/about"
+            element={<RouteWithLayout Layout={Layout} Component={About} />}
+          />
+          <Route
+            path="/contact"
+            element={<RouteWithLayout Layout={Layout} Component={Contact} />}
+          />
+          <Route
+            path="/services"
+            element={<RouteWithLayout Layout={Layout} Component={Services} />}
+          />
+          <Route
+            path="/software-development"
+            element={
+              <RouteWithLayout Layout={Layout} Component={SoftwareDev} />
+            }
+          />
+          <Route
+            path="/agile-transformation"
+            element={<RouteWithLayout Layout={Layout} Component={AgileTrans} />}
+          />
+          <Route
+            path="/data-analytics"
+            element={<RouteWithLayout Layout={Layout} Component={BigData} />}
+          />
+          <Route
+            path="/cloud-computing"
+            element={
+              <RouteWithLayout Layout={Layout} Component={CloudComputing} />
+            }
+          />
+          <Route
+            path="/devOps-automation"
+            element={<RouteWithLayout Layout={Layout} Component={DevOps} />}
+          />
+          <Route
+            path="/security-compliance"
+            element={<RouteWithLayout Layout={Layout} Component={Security} />}
+          />
+          {/* <Route
             path="/pmaas"
             element={<RouteWithLayout Layout={Layout} Component={PMAAS} />}
           /> */}
-					<Route
-						path="/biko"
-						element={<RouteWithLayout Layout={Layout} Component={Biko} />}
-					/>
-					<Route
-						path="/schull-io"
-						element={<RouteWithLayout Layout={Layout} Component={SchullIO} />}
-					/>
-					<Route
-						path="/cloud-paddie"
-						element={
-							<RouteWithLayout Layout={Layout} Component={CloudPaddie} />
-						}
-					/>
-					<Route
-						path="/banksla"
-						element={<RouteWithLayout Layout={Layout} Component={BanksLa} />}
-					/>
-					<Route
-						path="/snitchit"
-						element={<RouteWithLayout Layout={Layout} Component={SnitchIT} />}
-					/>
-					<Route
-						path="/khunu"
-						element={<RouteWithLayout Layout={Layout} Component={Khunu} />}
-					/>
-					{/* <Route
+          <Route
+            path="/biko"
+            element={<RouteWithLayout Layout={Layout} Component={Biko} />}
+          />
+          <Route
+            path="/schull-io"
+            element={<RouteWithLayout Layout={Layout} Component={SchullIO} />}
+          />
+          <Route
+            path="/cloud-paddie"
+            element={
+              <RouteWithLayout Layout={Layout} Component={CloudPaddie} />
+            }
+          />
+          <Route
+            path="/banksla"
+            element={<RouteWithLayout Layout={Layout} Component={BanksLa} />}
+          />
+          <Route
+            path="/snitchit"
+            element={<RouteWithLayout Layout={Layout} Component={SnitchIT} />}
+          />
+          <Route
+            path="/khunu"
+            element={<RouteWithLayout Layout={Layout} Component={Khunu} />}
+          />
+          {/* <Route
             path="/career"
             element={<RouteWithLayout Layout={Layout} Component={Career} />}
           /> */}
-				</Routes>
-			</BrowserRouter>
-		</>
-	);
+        </Routes>
+      </BrowserRouter>
+    </div>
+  );
 }
 
 export default App;
