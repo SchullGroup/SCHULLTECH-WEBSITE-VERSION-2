@@ -1,21 +1,21 @@
-import React from 'react';
-import SchullScreen from '../../assets/schull-io-screen.png';
-import Device1 from '../../assets/schullio-device-1.png';
-import Device2 from '../../assets/schullio-device-2.png';
-import WebLaunchIcon from '../../assets/Vector1.svg';
-import SchullVideo from '../../assets/Group7201.png';
-import ChallengeImg from '../../assets/the-challenge-img-schullio.png';
-import LinkOutIcon from '../../assets/link-out.svg';
-import MacbookScreen from '../../assets/schull-io-macbook-screen.png';
-import ContactUs from '../../components/ContactMobile';
+import React from "react";
+import SchullScreen from "../../assets/schull-io-screen.png";
+import Device1 from "../../assets/schullio-device-1.png";
+import Device2 from "../../assets/schullio-device-2.png";
+import WebLaunchIcon from "../../assets/Vector1.svg";
+import SchullVideo from "../../assets/Group7201.png";
+import ChallengeImg from "../../assets/the-challenge-img-schullio.png";
+import LinkOutIcon from "../../assets/link-out.svg";
+import MacbookScreen from "../../assets/schull-io-macbook-screen.png";
+import ContactUs from "../../components/ContactMobile";
 
 function SchullIO() {
   const solution = [
-    'Seamless Course Delivery',
-    'Comprehensive Learning Tools',
-    'Flexible Content Management',
-    'Assessment and Progress Tracking',
-    'Engagement and Collaboration Features',
+    "Seamless Course Delivery",
+    "Comprehensive Learning Tools",
+    "Flexible Content Management",
+    "Assessment and Progress Tracking",
+    "Engagement and Collaboration Features",
   ];
   return (
     <>
@@ -23,7 +23,7 @@ function SchullIO() {
         <div className="max-w-[1280px] mx-auto">
           <div className="flex flex-col md:hidden">
             <div className="flex flex-col justify-center px-4  md:pl-32 ">
-              <h1 className="md:text-4xl text-3xl font-bold ">Schull.io</h1>
+              <h2 className="md:text-4xl text-3xl font-bold ">Schull.io</h2>
               <p className="text-[#373737] text-lg font-semibold pt-2 ">
                 Edu-Tech
               </p>
@@ -135,8 +135,9 @@ function SchullIO() {
         <div className="">
           <a
             href="https://schull.io"
-            className="w-[180px] mx-auto my-[24px] px-[18px] py-[8px] flex justify-evenly bg-[#03228F] text-white rounded-[8px]">
-            Launch Website <img src={LinkOutIcon} alt="" />
+            className="w-[180px] mx-auto my-[24px] px-[18px] py-[8px] flex justify-evenly bg-[#03228F] text-white rounded-[8px]"
+          >
+            Launch Website <img src={LinkOutIcon} alt="open in new tab" />
           </a>
         </div>
         <section className="lg:flex items-center max-w-[1280px] mx-auto">

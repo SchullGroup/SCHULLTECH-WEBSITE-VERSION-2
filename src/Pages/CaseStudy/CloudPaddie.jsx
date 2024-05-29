@@ -1,14 +1,14 @@
-import React from 'react';
-import CloudPaddieScreen from '../../assets/cloud-paddie-screen.svg';
-import WebLaunchIcon from '../../assets/Vector1.svg';
-import CloudVideo from '../../assets/cloudpaddie-homepage.png';
-import HeroImg from '../../assets/cloud-paddie-hero-img.png';
-import OverviewImg from '../../assets/cloud-paddie-project-overview.png';
-import OverviewDesktopImg from '../../assets/overview-desktop-img.png';
-import Screens from '../../assets/cloud-paddie-homepage-img.png';
-import LinkOutIcon from '../../assets/link-out.svg';
-import Cpimg from '../../assets/cp-img.png';
-import ContactUs from '../../components/ContactMobile';
+import React from "react";
+import CloudPaddieScreen from "../../assets/cloud-paddie-screen.svg";
+import WebLaunchIcon from "../../assets/Vector1.svg";
+import CloudVideo from "../../assets/cloudpaddie-homepage.png";
+import HeroImg from "../../assets/cloud-paddie-hero-img.png";
+import OverviewImg from "../../assets/cloud-paddie-project-overview.png";
+import OverviewDesktopImg from "../../assets/overview-desktop-img.png";
+import Screens from "../../assets/cloud-paddie-homepage-img.png";
+import LinkOutIcon from "../../assets/link-out.svg";
+import Cpimg from "../../assets/cp-img.png";
+import ContactUs from "../../components/ContactMobile";
 
 function CloudPaddie() {
   return (
@@ -83,8 +83,9 @@ function CloudPaddie() {
         <div className="">
           <a
             href="https://cloudpaddie.com"
-            className="w-[180px] mx-auto my-[24px] px-[18px] py-[8px] flex justify-evenly bg-[#03228F] text-white rounded-[8px]">
-            Launch Website <img src={LinkOutIcon} alt="" />
+            className="w-[180px] mx-auto my-[24px] px-[18px] py-[8px] flex justify-evenly bg-[#03228F] text-white rounded-[8px]"
+          >
+            Launch Website <img src={LinkOutIcon} alt="open in new tab" />
           </a>
         </div>
         <div className="mt-[68px] flex items-center justify-evenly">

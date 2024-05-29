@@ -18,8 +18,8 @@ export const websites = [
     img: USCExpertImg,
     name: "USC Experts",
     paragraph:
-      "US College Experts provides personalized support and guidance to students",
-    link: "/usce",
+      "US College Experts provides personalized support and guidance to students and their families throughout the college application process.",
+    link: "https://uscexperts.com",
     color: "#FEE2EF",
   },
   {
@@ -27,22 +27,22 @@ export const websites = [
     name: "Global Harvest Church",
     paragraph:
       "The official website of global harvest church, Maryland, U.S.A.",
-    link: "/ghc",
+    link: "https://gharvest.us",
     color: "#CDB6FC",
   },
   {
     img: NeadITImg,
     name: "Nead IT Solutions",
     paragraph:
-      "The official website of Nead IT solutions, providing support to people to...",
-    link: "/neadit",
+      "The official website of Nead IT solutions, providing support to people to achieve their career goals.",
+    link: "https://neaditsolutions.com",
     color: "#FDE7E7",
   },
   {
     img: DoxanTechImg,
     name: "Doxan Tech",
     paragraph: "The official website of Doxan Technologies.",
-    link: "/doxan",
+    link: "https://doxantech.com",
     color: "#ADD2FF",
   },
   {
@@ -50,7 +50,7 @@ export const websites = [
     name: "Hadexx Solutions",
     paragraph:
       "The official website of Hadexx solutions, an innovative solutions provider.",
-    link: "/hadexx",
+    link: "https://hadexxsolutions.com",
     color: "#C0CAE2",
   },
 ];

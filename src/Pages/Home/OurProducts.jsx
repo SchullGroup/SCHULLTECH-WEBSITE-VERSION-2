@@ -77,12 +77,23 @@ const ProductCard = ({ item }) => {
         <p className="mb-4 line-clamp-2 min-h-[48px] text-xs md:text-base ">
           {paragraph}
         </p>
-        <Link
-          to={link}
-          className="block w-fit px-6 py-2.5 rounded-lg text-xs md:text-sm font-semibold bg-white"
-        >
-          View Case Study
-        </Link>
+        {link.charAt(0) === "/" ? (
+          <Link
+            to={link}
+            className="block w-fit px-6 py-2.5 rounded-lg text-xs md:text-sm font-semibold bg-white"
+          >
+            View Case Study
+          </Link>
+        ) : (
+          <a
+            className="block w-fit px-6 py-2.5 rounded-lg text-xs md:text-sm font-semibold bg-white"
+            href={link}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View Website
+          </a>
+        )}
       </div>
     </div>
   );

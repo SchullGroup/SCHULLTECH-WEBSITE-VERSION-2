@@ -22,6 +22,10 @@ import Layout from "./Layout/Layout";
 import ScrollToTop from "./ScrollToTop";
 import SnitchIT from "./Pages/CaseStudy/SnitchIT";
 import Khunu from "./Pages/CaseStudy/Khunu";
+import Prepsity from "./Pages/CaseStudy/Prepsity";
+import GeansEdge from "./Pages/CaseStudy/GeansEdge";
+import Zohbo from "./Pages/CaseStudy/Zohbo";
+import BlueEconomy from "./Pages/CaseStudy/BlueEconomy";
 // import Career from './Pages/Career/Career';
 // import PMAAS from './Pages/Services/PMAAS';
 
@@ -112,6 +116,24 @@ function App() {
           <Route
             path="/khunu"
             element={<RouteWithLayout Layout={Layout} Component={Khunu} />}
+          />
+          <Route
+            path="/prepsity"
+            element={<RouteWithLayout Layout={Layout} Component={Prepsity} />}
+          />
+          <Route
+            path="/geans-edge"
+            element={<RouteWithLayout Layout={Layout} Component={GeansEdge} />}
+          />
+          <Route
+            path="/zohbo"
+            element={<RouteWithLayout Layout={Layout} Component={Zohbo} />}
+          />
+          <Route
+            path="/blue-economy"
+            element={
+              <RouteWithLayout Layout={Layout} Component={BlueEconomy} />
+            }
           />
           {/* <Route
             path="/career"
