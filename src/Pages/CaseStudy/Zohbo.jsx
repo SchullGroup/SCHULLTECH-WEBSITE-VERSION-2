@@ -8,7 +8,7 @@ const Zohbo = () => {
       <div className="grid grid-cols-1 md:grid-cols-2 mx-5 md:mx-10 lg:mx-20">
         <div className="flex flex-col space-y-4">
           <h2 className="font-semibold text-2xl md:text-[2.5rem] lg:text-[4rem]">
-            Geans Edge
+            Zohbo
           </h2>
           <p className="md:text-2xl">Edu-Tech</p>
         </div>
