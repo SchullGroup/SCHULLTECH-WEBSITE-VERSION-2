@@ -10,7 +10,7 @@ const Zohbo = () => {
           <h2 className="font-semibold text-2xl md:text-[2.5rem] lg:text-[4rem]">
             Zohbo
           </h2>
-          <p className="md:text-2xl">Edu-Tech</p>
+          <p className="md:text-2xl">FinTech</p>
         </div>
         <img
           src={ZohboScreen}
