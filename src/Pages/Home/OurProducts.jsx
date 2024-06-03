@@ -41,7 +41,7 @@ function OurProducts() {
             className={`rounded-[2.5rem] py-2.5 px-4 font-semibold transition-all ${
               filter.name === selectedFilter.name
                 ? "bg-accent text-white"
-                : "bg-white text-accent border-2 border-dashed border-accent"
+                : "bg-white text-accent border-[1.5px] border-dashed border-accent"
             }  `}
           >
             {filter.name}

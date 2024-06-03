@@ -74,7 +74,7 @@ const Zohbo = () => {
         <img
           src={ZohboIphone}
           alt="zohbo on screen"
-          className="max-h-[367px] w-full"
+          className="mt-[-3rem] w-full"
         />
       </div>
     </div>
