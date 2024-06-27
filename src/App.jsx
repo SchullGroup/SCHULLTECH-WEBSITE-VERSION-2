@@ -114,7 +114,7 @@ function App() {
             element={<RouteWithLayout Layout={Layout} Component={SnitchIT} />}
           />
           <Route
-            path="/khunu"
+            path="/kuhnu"
             element={<RouteWithLayout Layout={Layout} Component={Khunu} />}
           />
           <Route

@@ -88,7 +88,7 @@ const Khunu = () => {
 
         <div className="mt-10">
           <a
-            href="https://khunu.com"
+            href="https://kuhnu.com"
             target="_blank"
             rel="noopener noreferrer"
             className="w-[180px] mx-auto my-[24px] px-[18px] py-[8px] flex justify-evenly bg-[#03228F] text-white rounded-[8px]"
