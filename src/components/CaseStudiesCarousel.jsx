@@ -49,10 +49,10 @@ function CaseStudiesCarousel() {
     },
     {
       img: KhunuImg,
-      name: "Khunu",
+      name: "Kuhnu",
       paragraph:
-        " Kuhnu is an ambitious initiative aimed at revolutionizing the landscape of academic research by offering a comprehensive and user-centric digital library.",
-      link: "/khunu",
+        "Kuhnu is an ambitious initiative aimed at revolutionizing the landscape of academic research by offering a comprehensive and user-centric digital library.",
+      link: "/kuhnu",
       color: "#E3E6F1",
     },
     {
