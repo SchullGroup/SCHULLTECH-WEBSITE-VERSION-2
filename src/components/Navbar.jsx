@@ -34,7 +34,7 @@ function Navbar() {
     { name: "Biko", link: "/biko" },
     { name: "Cloud Paddie", link: "/cloud-paddie" },
     { name: "SnitchIT", link: "/snitchit" },
-    { name: "Khunu", link: "/khunu" },
+    { name: "Kuhnu", link: "/kuhnu" },
     { name: "Zohbo", link: "/zohbo" },
     { name: "Geans Edge", link: "/geans-edge" },
   ];
