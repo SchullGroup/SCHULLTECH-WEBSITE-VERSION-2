@@ -26,6 +26,7 @@ import Prepsity from "./Pages/CaseStudy/Prepsity";
 import GeansEdge from "./Pages/CaseStudy/GeansEdge";
 import Zohbo from "./Pages/CaseStudy/Zohbo";
 import BlueEconomy from "./Pages/CaseStudy/BlueEconomy";
+import CarbonAfrique from "./Pages/CaseStudy/CarbonAfrique";
 // import Career from './Pages/Career/Career';
 // import PMAAS from './Pages/Services/PMAAS';
 
@@ -133,6 +134,12 @@ function App() {
             path="/blue-economy"
             element={
               <RouteWithLayout Layout={Layout} Component={BlueEconomy} />
+            }
+          />
+          <Route
+            path="/carbon-afrique"
+            element={
+              <RouteWithLayout Layout={Layout} Component={CarbonAfrique} />
             }
           />
           {/* <Route

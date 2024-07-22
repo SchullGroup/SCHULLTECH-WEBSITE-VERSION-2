@@ -1,4 +1,5 @@
 import BanksLaImg from "../assets/banks-la-img.png";
+import CarbonAfriqueImg from "../assets/carbon-afrique-img.png";
 import SchullLMSImg from "../assets/schull-lms-img.png";
 import PrepsityImg from "../assets/prepsity-img.png";
 import GeansEdgeImg from "../assets/geansedge-img.png";
@@ -13,6 +14,14 @@ export const webApps = [
       "Udemy for Africa - Tailored for educators, creators, coaches, and learners.",
     link: "/prepsity",
     color: "#FEF0EF",
+  },
+  {
+    img: CarbonAfriqueImg,
+    name: "Carbon Afrique",
+    paragraph:
+      "Africa’s Premiere Carbon Credit Marketplace (Buy and Sell Carbon Credits)",
+    link: "/carbon-afrique",
+    color: "#BCF5E1",
   },
   {
     img: GeansEdgeImg,
