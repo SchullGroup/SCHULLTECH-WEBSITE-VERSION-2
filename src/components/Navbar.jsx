@@ -70,7 +70,25 @@ function Navbar() {
               </NavLink>
             </li>
 
-            <div>
+            <li className="p-4">
+              <NavLink
+                className={({ isActive }) => (isActive ? "text-[#242323]" : "")}
+                to={`/about`}
+              >
+                About Us
+              </NavLink>
+            </li>
+
+            <li className="p-4">
+              <NavLink
+                className={({ isActive }) => (isActive ? "text-[#242323]" : "")}
+                to={`/services`}
+              >
+                Our Services
+              </NavLink>
+            </li>
+
+            {/* <div>
               <button className="uppercase md:normal-case peer inline-flex items-center">
                 Our Services
                 <img className="ml-1" src={Arrow} alt="schulltech" />
@@ -98,16 +116,7 @@ function Navbar() {
                   );
                 })}
               </div>
-            </div>
-
-            <li className="p-4">
-              <NavLink
-                className={({ isActive }) => (isActive ? "text-[#242323]" : "")}
-                to={`/about`}
-              >
-                About Us
-              </NavLink>
-            </li>
+            </div> */}
 
             {/* <li className="p-4">
               <NavLink
@@ -120,7 +129,7 @@ function Navbar() {
 
             <div>
               <button className="uppercase md:normal-case peer inline-flex items-center">
-                Case Study
+                Our Projects
                 <img className="ml-1" src={Arrow} alt="schulltech" />
               </button>
 
@@ -189,7 +198,29 @@ function Navbar() {
                 </NavLink>
               </li>
 
-              <div className="p-4">
+              <li className="p-4" onClick={toggleNav}>
+                <NavLink
+                  className={({ isActive }) =>
+                    isActive ? "text-[#242323]" : ""
+                  }
+                  to={`/about`}
+                >
+                  About Us
+                </NavLink>
+              </li>
+
+              <li className="p-4" onClick={toggleNav}>
+                <NavLink
+                  className={({ isActive }) =>
+                    isActive ? "text-[#242323]" : ""
+                  }
+                  to={`/services`}
+                >
+                  Our Services
+                </NavLink>
+              </li>
+
+              {/* <div className="p-4">
                 <button className="uppercase lg:normal-case peer inline-flex items-center">
                   Our Services
                   <img className="ml-1" src={Arrow} alt="schulltech" />
@@ -220,18 +251,7 @@ function Navbar() {
                     );
                   })}
                 </div>
-              </div>
-
-              <li className="p-4" onClick={toggleNav}>
-                <NavLink
-                  className={({ isActive }) =>
-                    isActive ? "text-[#242323]" : ""
-                  }
-                  to={`/about`}
-                >
-                  About Us
-                </NavLink>
-              </li>
+              </div> */}
 
               {/* <li className="p-4" onClick={toggleNav}>
                 <NavLink
@@ -246,7 +266,7 @@ function Navbar() {
 
               <div className="p-4">
                 <button className="uppercase lg:normal-case peer inline-flex items-center">
-                  Case Study
+                  Our Projects
                   <img className="ml-1" src={Arrow} alt="schulltech" />
                 </button>
 
