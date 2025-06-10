@@ -6,8 +6,8 @@ export default function Projects() {
   return (
     <div className="w-full px-4 py-20">
       <div className="max-w-[1280px] mx-auto">
-        <div className="w-[719px] mx-auto text-center mb-[81px]">
-          <p className="lg:text-[42px] font-semibold text-black lg:leading-[64px]">
+        <div className="lg:w-[719px] mx-auto text-center mb-[81px]">
+          <p className="lg:text-[42px] text-[24px] font-semibold text-black lg:leading-[64px]">
             Our Projects
           </p>
           <p className="text-[#373737] mt-[10px]">
@@ -17,7 +17,7 @@ export default function Projects() {
             requirements while maximizing care quality.
           </p>
         </div>
-        <div className="grid grid-cols-2 gap-9">
+        <div className="grid lg:grid-cols-2 grid-cols-1 gap-9">
           {projectData.map((project) => (
             <Project
               key={project.id}
