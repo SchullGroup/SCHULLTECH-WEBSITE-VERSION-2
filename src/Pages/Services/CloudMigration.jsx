@@ -14,7 +14,7 @@ function CloudMigration() {
             </div>
             <div className="flex flex-col justify-center  md:ml-16 sm:ml-2 pt-8  md:pt-0">
               <h1 className="text-[#03228F] lg:text-3xl text-2xl font-bold">
-                Cloud Migration
+                Intelligent Cloud Solutions
               </h1>
               <p className="text-[#747171]  pt-3 lg:pt-5 ">
                 We help organizations bring applications to market faster
@@ -29,8 +29,8 @@ function CloudMigration() {
                 infrastructure.
               </p>
               <Link
-                to={'/cloud-migration'}
-                className="text-sm font-medium  text-[#2D47A2] md:pt-4 pt-3 font-semibold"
+                to={'/cloud-solutions'}
+                className="text-sm text-[#2D47A2] md:pt-4 pt-3 font-semibold"
               >
                 Learn More
                 <img
