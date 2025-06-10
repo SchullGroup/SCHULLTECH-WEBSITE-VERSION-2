@@ -9,6 +9,7 @@ import blue from "../../assets/blue-economy-app.png";
 import biko from "../../assets/biko-homepage.png";
 import kuhnu from "../../assets/khunu-video.png";
 import zohbo from "../../assets/zohbo-app.png";
+import approvehr from "../../assets/approve-landing.png";
 
 export const projectData = [
   {
@@ -98,5 +99,13 @@ export const projectData = [
     link: "/zohbo",
     img: zohbo,
     bgcolor: "#55D6BE",
+  },
+  {
+    id: 11,
+    name: "Approve HR",
+    text: "Smart HR for modern teams",
+    link: "/approvehr",
+    img: approvehr,
+    bgcolor: "#b5ba72",
   },
 ];
