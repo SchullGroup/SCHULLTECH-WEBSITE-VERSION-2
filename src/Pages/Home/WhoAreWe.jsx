@@ -1,6 +1,6 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
-import Image from '../../assets/who-we-are-img.png';
+import React from "react";
+import { Link } from "react-router-dom";
+import Image from "../../assets/who-we-are-img.png";
 
 function WhoAreWe() {
   return (
@@ -8,15 +8,16 @@ function WhoAreWe() {
       <section className="w-full py-32 px-4 bg-[#03228F] text-white ">
         <div className="max-w-[1280px] mx-auto flex flex-row-reverse flex-wrap justify-center xl:justify-between gap-x-[57px]">
           <div className="max-w-[515px] flex flex-col justify-center">
-            <h2 className="font-bold lg:text-3xl text-2xl">Who Are We</h2>
+            <h2 className="font-bold lg:text-3xl text-2xl">Who We Are</h2>
             <p className="pt-8 md:w-[85%]">
-              We pride ourselves in being the digital business transformation
-              partner of choice, utilizing human-centered design and
-              customer-focused approach to bring about the disruptive power of
-              technology that will help our partners improve their operational
-              effectiveness through digital transformation.
+              At Schull Technologies, we are your trusted partner in digital
+              business transformation. We combine human-centered design with a
+              customer-first mindset to deliver innovative technology solutions
+              that drive operational excellence and lasting impact. Our goal is
+              to empower organizations with agile, scalable systems that fuel
+              growth and adaptability in a rapidly evolving digital landscape.
             </p>
-            <Link to={'/about'}>
+            <Link to={"/about"}>
               <button className="text-[#2D47A2] bg-white w-[274px] rounded-md text-sm  my-8 font-semibold  md:mx-0 py-3 ">
                 Learn More
               </button>

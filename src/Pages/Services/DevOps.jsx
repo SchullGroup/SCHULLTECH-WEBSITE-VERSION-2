@@ -27,7 +27,7 @@ function DevOps() {
               </p>
               <Link
                 to={'/devOps-automation'}
-                className="text-sm font-medium  text-[#2D47A2] md:pt-4 pt-3 font-semibold"
+                className="text-sm text-[#2D47A2] md:pt-4 pt-3 font-semibold"
               >
                 Learn More
                 <img

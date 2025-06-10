@@ -1,7 +1,8 @@
-import React from 'react';
-import rectangle72 from '../../assets/Rectangle72.png';
-import Rectangle58 from '../../assets/Rectangle58.svg';
-import BookConsultation from '../../components/BookConsultation';
+import React from "react";
+import rectangle72 from "../../assets/Rectangle72.png";
+import Rectangle58 from "../../assets/Rectangle58.svg";
+import BookConsultation from "../../components/BookConsultation";
+import ERP from "../Home/ERP";
 
 function CloudComputing() {
   return (
@@ -11,10 +12,10 @@ function CloudComputing() {
           className="hidden sm:block"
           style={{
             backgroundImage: `url(${rectangle72})`,
-            height: '450px',
-            backgroundSize: 'cover',
-            backgroundRepeat: 'no-repeat',
-            width: '100%',
+            height: "450px",
+            backgroundSize: "cover",
+            backgroundRepeat: "no-repeat",
+            width: "100%",
           }}
         ></div>
 
@@ -57,6 +58,7 @@ function CloudComputing() {
             </div>
           </p>
         </div>
+        <ERP />
         <div>
           <BookConsultation />
         </div>
