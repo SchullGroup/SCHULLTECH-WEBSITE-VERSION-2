@@ -5,6 +5,7 @@ import OurProducts from "./OurProducts";
 import OurServices from "./OurServices";
 import WhoAreWe from "./WhoAreWe";
 import ERP from "./ERP";
+import Clients from "./Clients";
 
 function Home() {
   return (
@@ -12,7 +13,8 @@ function Home() {
       <div className="overflow-x-hidden">
         <Hero />
         <OurServices />
-        <ERP />
+        <Clients />
+        {/* <ERP /> */}
         <OurProducts />
         <WhoAreWe />
         <NeedHelp />
