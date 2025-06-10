@@ -21,7 +21,7 @@ function OurProducts() {
         <div className="max-w-[1280px] mx-auto">
           <div className="flex flex-col items-center">
             <h2 className="text-[#373737] font-bold lg:text-3xl text-2xl">
-              Our Case Studies
+              Our Projects
             </h2>
             <p className="text-[#373737] pt-4 text-center lg:w-[65%]">
               Our team finds operational holes in businesses and provides highly
@@ -68,7 +68,7 @@ const ProductCard = ({ item }) => {
   const { link, img, name, paragraph, color } = item;
   return (
     <div className="flex flex-col">
-      <img src={img} alt={name} className="object-cover h-[25rem]" />
+      <img src={img} alt={name} className="object-cover object-top h-[25rem]" />
       <div style={{ backgroundColor: `${color}` }} className="pt-8 pb-12 px-6">
         <div className="mb-[16px] flex justify-between items-start">
           <h3 className="text-[1.5rem] md:text-[2rem] font-semibold">{name}</h3>
@@ -82,7 +82,7 @@ const ProductCard = ({ item }) => {
             to={link}
             className="block w-fit px-6 py-2.5 rounded-lg text-xs md:text-sm font-semibold bg-white"
           >
-            View Case Study
+            View Project
           </Link>
         ) : (
           <a

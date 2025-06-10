@@ -1,17 +1,20 @@
-import React from 'react';
-import HeroImage from '../../assets/hero-bg.png';
-import AWS from '../../assets/AWS.png';
-import Azure from '../../assets/Azure.png';
-import GCP from '../../assets/GCP.png';
-import Salesforce from '../../assets/Salesforce.png';
-import Oracle from '../../assets/Oracle.png';
-import HPE from '../../assets/HPE.png';
+import React from "react";
+import HeroImage from "../../assets/hero-new.png";
+import AWS from "../../assets/aws1.png";
+import Azure from "../../assets/azure1.png";
+import GCP from "../../assets/GCP1.png";
+import Salesforce from "../../assets/Salesforce1.png";
+import Oracle from "../../assets/Oracle1.png";
+import HPE from "../../assets/HPE1.png";
 
 function Hero() {
   return (
-    <section className="pb-8 w-full">
-      <div  style={{backgroundImage: `url(${HeroImage})`}} className="h-[697px] pb-[25px] lg:pb-[113px]  bg-cover bg-x-center flex flex-col items-center justify-end">
-        <div className="w-[330px] md:w-fit">
+    <section className="lg:pb-8 w-full">
+      <div
+        style={{ backgroundImage: `url(${HeroImage})` }}
+        className=" h-[697px] pb-[25px] lg:pb-[113px]  bg-cover bg-no-repeat bg-bottom flex flex-col items-center justify-end relative"
+      >
+        <div className="w-[330px] md:w-fit relative z-10">
           <h1 className="text-white text-center max-w-[720px] lg:text-6xl md:text-5xl sm:text-4xl text-3xl font-bold">
             We are your Digital Transformation Partner
           </h1>
@@ -21,19 +24,37 @@ function Hero() {
             modernization.
           </p>
         </div>
+        <div className="absolute w-full h-full bottom-0 top-0 righ0 left-0 bg-gradient-to-b from-[#FFFFFF00] to-[#132a7095]"></div>
       </div>
+      <div className="lg:pb-[90px] lg:pt-16 hidden lg:block">
+        <p className="text-center lg:text-[38px] text-[24px] text-[#373737] font-semibold mb-[20px]">
+          Industry Partners
+        </p>
 
-      <div className="hidden max-w-[1000px]  mx-auto lg:flex justify-between pt-16">
-        <img className="w-[115px] h-[66px] self-center" src={AWS} alt="" />
-        <img className="w-[65px] h-[20px] self-center" src={Azure} alt="" />
-        <img className="w-[142px] h-[85px] self-center" src={GCP} alt="" />
-        <img
-          className="w-[121px] h-[85px] self-center"
-          src={Salesforce}
-          alt=""
-        />
-        <img className="w-[109px] h-[39px] self-center" src={Oracle} alt="" />
-        <img className="w-[95px] h-[47px] self-center" src={HPE} alt="" />
+        <div className="max-w-[1000px] flex mx-auto gap-[32px] justify-between">
+          <div className="h-[85px] self-center">
+            <img className="w-full h-full object-contain" src={AWS} alt="" />
+          </div>
+          <div className="h-[85px] self-center">
+            <img className="w-full h-full object-contain" src={Azure} alt="" />
+          </div>
+          <div className="h-[85px] self-center">
+            <img className="w-full h-full object-contain" src={GCP} alt="" />
+          </div>
+          <div className="h-[85px] self-center">
+            <img
+              className="w-full h-full object-contain"
+              src={Salesforce}
+              alt=""
+            />
+          </div>
+          <div className="h-[85px] self-center">
+            <img className="w-full h-full object-contain" src={Oracle} alt="" />
+          </div>
+          <div className="h-[85px] self-center">
+            <img className="w-full h-full object-contain" src={HPE} alt="" />
+          </div>
+        </div>
       </div>
     </section>
   );

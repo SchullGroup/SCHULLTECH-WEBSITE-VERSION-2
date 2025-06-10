@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from "react";
 import { AiOutlineClose, AiOutlineBars } from "react-icons/ai";
 import { NavLink } from "react-router-dom";
 import Arrow from "../assets/Vector.svg";
-import Logo from "../assets/SchulltechLogo.png";
+import Logo from "../assets/logo3x.png";
 
 function Navbar() {
   const [open, setOpen] = useState(false);
@@ -55,9 +55,15 @@ function Navbar() {
   return (
     <>
       <section className="text-[#747171] w-full bg-[#f9f9f9] sticky top-0 z-30">
-        <div className="flex justify-between items-center h-28 mx-auto px-4 max-w-[1280px]">
+        <div className="flex justify-between items-center h-28 mx-auto lg:px-[80px] px-4">
           <NavLink to={"/"}>
-            <img src={Logo} alt="logo" />
+            <div className="w-[163px] h-[48px]">
+              <img
+                src={Logo}
+                className="w-full h-full object-contain"
+                alt="logo"
+              />
+            </div>
           </NavLink>
 
           <ul className="hidden lg:flex items-center gap-x-5">
@@ -127,7 +133,16 @@ function Navbar() {
               </NavLink>
             </li> */}
 
-            <div>
+            <li className="p-4">
+              <NavLink
+                className={({ isActive }) => (isActive ? "text-[#242323]" : "")}
+                to={`/projects`}
+              >
+                Our Projects
+              </NavLink>
+            </li>
+
+            {/* <div>
               <button className="uppercase md:normal-case peer inline-flex items-center">
                 Our Projects
                 <img className="ml-1" src={Arrow} alt="schulltech" />
@@ -155,7 +170,7 @@ function Navbar() {
                   );
                 })}
               </div>
-            </div>
+            </div> */}
 
             <li className="p-4">
               <a href="https://schull.io" target="_blank">
@@ -184,7 +199,7 @@ function Navbar() {
             }
           >
             <a>
-              <img className="mt-7 pl-3" src={Logo} alt="" />
+              <img className="mt-7 pl-3 w-[163px]" src={Logo} alt="" />
             </a>
             <ul className="uppercase p-4">
               <li className="" onClick={toggleNav}>
@@ -252,7 +267,16 @@ function Navbar() {
                   })}
                 </div>
               </div> */}
-
+              <li className="p-4" onClick={toggleNav}>
+                <NavLink
+                  className={({ isActive }) =>
+                    isActive ? "text-[#242323]" : ""
+                  }
+                  to={`/projects`}
+                >
+                  Our Projects
+                </NavLink>
+              </li>
               {/* <li className="p-4" onClick={toggleNav}>
                 <NavLink
                   className={({ isActive }) =>
@@ -264,7 +288,7 @@ function Navbar() {
                 </NavLink>
               </li> */}
 
-              <div className="p-4">
+              {/* <div className="p-4">
                 <button className="uppercase lg:normal-case peer inline-flex items-center">
                   Our Projects
                   <img className="ml-1" src={Arrow} alt="schulltech" />
@@ -295,7 +319,7 @@ function Navbar() {
                     );
                   })}
                 </div>
-              </div>
+              </div> */}
 
               <li className="p-4" onClick={toggleNav}>
                 <a href="https://schull.io" target="_blank">
