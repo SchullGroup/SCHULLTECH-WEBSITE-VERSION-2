@@ -19,20 +19,19 @@ function BookConsultation() {
                 knowledgeable professionals for accurate, friendly, and candid
                 technology solutions.
               </p>
-              <Link to={'/'}>
+              <Link to={'/contact'}>
                 <button className="text-[#172451] bg-white w-[140px] font-semibold rounded-md text-sm  my-6  md:mx-0 py-3 ">
                   Book Now
                 </button>
               </Link>
             </div>
             <div className="hidden lg:block lg:ml-20 ">
-              <img src={BookImage} alt="schulltech" /> 
+              <img src={BookImage} alt="schulltech" />
             </div>
           </div>
         </div>
 
-        <img className='mx-auto md:hidden' src={BookImage}  />
-
+        <img className="mx-auto md:hidden" src={BookImage} />
       </section>
     </>
   );

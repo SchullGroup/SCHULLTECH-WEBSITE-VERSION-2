@@ -7,7 +7,8 @@ function DevOps() {
   return (
     <>
       <section className="py-8">
-        <div className='hidden sm:block'
+        <div
+          className="hidden sm:block"
           style={{
             backgroundImage: `url(${rectangle74})`,
             height: '450px',
@@ -17,37 +18,56 @@ function DevOps() {
           }}
         ></div>
 
-        <div className='sm:hidden mx-auto'>
-          <img className='mx-auto' src={Rectangle60} alt="schulltech" />
+        <div className="sm:hidden mx-auto">
+          <img className="mx-auto" src={Rectangle60} alt="schulltech" />
         </div>
-
 
         <div className="w-full max-w-[1280px] mx-auto py-16 px-4">
           <h2 className="md:text-center text-[#03228F] font-bold lg:text-3xl text-2xl md:pt-8">
             DevOps & Automation
           </h2>
           <p className="text-[#373737] pt-4">
-            Furthermore, if you require additional bandwidth, a cloud-based
-            service may provide it immediately rather than requiring a complex
-            (and costly) upgrade to your IT infrastructure. Businesses may avoid
-            the upfront expenses and complexity of establishing and maintaining
-            their own IT infrastructure by paying just for what they need, when
-            they need it, thanks to cloud computing. Cloud computing services
-            today include everything from basic storage, networking, and
-            processing power to natural language processing and artificial
-            intelligence, as well as common office applications. Software
-            vendors are increasingly delivering their applications as services
-            through the internet rather than as separate goods as they aim to
-            transition to a subscription model, and cloud computing is becoming
-            the default option for many apps.
+            It is impossible to overstate the importance of DevOps in software
+            development. DevOps helps to plan the architecture for deployment of
+            any product, making it accessible to the target audience. It's an
+            ongoing process that continuously deploys new features and updates
+            to keep the system aligned with a business roadmap.
             <br />
             <br />
-            Cloud computing can be divided into several components, each
-            concentrating on a distinct aspect of the technological stack and a
-            particular use case. Infrastructure as a Service (IaaS), Platform as
-            a Service (PaaS), Software as a Service (SaaS).
+            DevOps is a practice that every product should follow. It brings
+            both developers and operations together to form a smaller and active
+            product development cycle. The SchullTech team is specialized in
+            setting up such architecture. It is capable of setting up automated
+            test acceptance and a proper CI/ CD process. We can help you create
+            a proper deployment architecture, be it cloud or on prem. Setup
+            automated continuous delivery and deployment cycle.
+          </p>
+
+          <div className="text-[#373737] pt-5">
+            <p>
+              At SchullTech, our data scientists are highly experienced and can
+              set up various tools like:
+            </p>
+
+            <ul className="list-disc pt-4 px-7 md:px-10">
+              <li>Single sign-on</li>
+              <li>LDAP authenticationl</li>
+              <li>Jenkins</li>
+              <li>Docker </li>
+              <li>Kubernetes </li>
+              <li>Gradle</li>
+              <li>Gradle</li>
+              <li>AWS</li>
+            </ul>
+          </div>
+
+          <p className="text-[#373737] pt-5">
+            Deployment is one of the parameters of a successful product. We can
+            help you create the proper deployment architecture, be it cloud or
+            on prem. Setup automated continuous delivery and deployment cycle.
           </p>
         </div>
+
         <div>
           <BookConsultation />
         </div>

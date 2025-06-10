@@ -2,7 +2,7 @@ body {
   background: #f9f9f9;
 }
 
-rec-arrow-right:hover,
+.rec-arrow-right:hover,
 .rec-arrow-right:focus {
   background-color: #03228f !important;
   color: white !important;

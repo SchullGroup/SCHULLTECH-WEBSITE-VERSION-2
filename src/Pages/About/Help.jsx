@@ -1,14 +1,14 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
-import Group17 from '../../assets/Group17.png';
-import Group26 from '../../assets/Group26.png';
-import Group22 from '../../assets/Group22.png';
-import ContactUs from '../../components/ContactMobile';
+import React from "react";
+import { Link } from "react-router-dom";
+import Group17 from "../../assets/Group17.png";
+import Group26 from "../../assets/Group26.png";
+import Group22 from "../../assets/Group22.png";
+import ContactUs from "../../components/ContactMobile";
 
 function Help() {
   return (
     <>
-      <section className='hidden md:block'>
+      <section className="hidden md:block">
         <div className="w-full p-4 md:p-0 mx-auto flex justify-center items-center my-16">
           <div className="bg-white rounded-xl shadow-xl border border-white py-16 md:py-32 w-[559px] ">
             <div className="pl-8 md:pl-6 lg:pl-16">
@@ -23,15 +23,20 @@ function Help() {
                   <img src={Group17} alt="logo" />
                   <div className="pl-2 opacity-70">
                     <p>Email Address</p>
-                    <p className="font-semibold">admin@schulltech.com</p>
+                    <p className="font-semibold">
+                      <a href="mailto:admin@schulltech.com">
+                        admin@schulltech.com
+                      </a>
+                    </p>
                   </div>
                 </div>
                 <div className="flex flex-row items-center text-sm md:text-[15px] pt-8">
                   <img src={Group26} alt="logo" />
                   <div className="pl-2 opacity-70">
                     <p>Phone Number</p>
-                    <p className="font-semibold">+234 (814) 500 0081</p>
-                    <p className="font-semibold">+234 (810) 185 4429</p>
+                    <p className="font-semibold">
+                      <a href="tel:+2348145000081">+234 (814) 500 0081</a>
+                    </p>
                   </div>
                 </div>
                 <div className="flex flex-row items-center text-sm md:text-[15px] pt-8">
@@ -39,7 +44,7 @@ function Help() {
                   <div className="pl-2 opacity-70">
                     <p>USA Address</p>
                     <p className="font-semibold w-[70%]">
-                      1738 Elton Road, Suite 130, Silver Spring, MD 20903, USA
+                      1738, Elton Road, Suite 130, Silver Spring MD 20903, USA
                     </p>
                   </div>
                 </div>
@@ -48,7 +53,8 @@ function Help() {
                   <div className="pl-2 opacity-70">
                     <p>Nigeria Address</p>
                     <p className="font-semibold w-[70%]">
-                      2nd Floor, 42 Montgomery Road, Yaba, Lagos, Nigeria.
+                      6th Floor, Mulliner Towers - 39 Alfred Rewane Road, Ikoyi,
+                      Lagos.
                     </p>
                   </div>
                 </div>
@@ -57,9 +63,9 @@ function Help() {
           </div>
           <div
             style={{
-              background: 'rgba(205, 211, 233, 0.2)',
+              background: "rgba(205, 211, 233, 0.2)",
               //   width: 'auto',
-              height: '403px',
+              height: "403px",
             }}
             className="flex flex-col justify-center items-center"
           >
@@ -73,7 +79,7 @@ function Help() {
                   improve your organization for maximum efficiency? Collaborate
                   with us now.
                 </p>
-                <Link to={'/contact'}>
+                <Link to={"/contact"}>
                   <button className="text-white bg-[#03228F] w-[140px] rounded-md text-sm  my-8  md:mx-0 py-3 ">
                     Contact Us
                   </button>
@@ -84,7 +90,7 @@ function Help() {
         </div>
       </section>
 
-      <ContactUs/>
+      <ContactUs />
     </>
   );
 }

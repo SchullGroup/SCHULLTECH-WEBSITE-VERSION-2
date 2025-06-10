@@ -14,10 +14,10 @@ function SoftwareDev() {
             height: '450px',
             backgroundSize: 'cover',
             backgroundRepeat: 'no-repeat',
-            // width: '100%',
           }}
         ></div>
 
+        {/* MOBILE IMAGE */}
         <div className="sm:hidden mx-auto">
           <img className="mx-auto" src={Rectangle57} alt="schulltech" />
         </div>
@@ -27,43 +27,65 @@ function SoftwareDev() {
             Software Development & Integration Engineeering
           </h2>
           <p className="text-[#373737] pt-4">
-            We assist organizations in determining, developing, and deploying
-            the appropriate software, as well as developing market-facing
-            applications for web and mobile using our proven agile approach to
-            help organizations quickly respond to customer wants and needs while
-            creating more relevant and stronger experiences.
+            Software development is more than just a buzzword. It’s the
+            transformation of the monotony of manual labor into effortless
+            automated processes. Software makes computing tasks painless and
+            hassle-free. Major human errors become a relic of the past while
+            daily tasks become smooth, fast and accurate. At Schull
+            Technologies, we help our clients to select, develop and deploy the
+            appropriate software/products. We quickly respond to customers’
+            wants and needs by developing web and mobile market-facing
+            applications. Our proven agile approach helps organizations quickly
+            respond to their demands.
             <br />
             <br />
-            System integration can be challenging for organizations, and these
-            difficulties might reduce their overall return on investment after
-            installing new software. The function of system integration
-            engineers is critical in today's Internet-connected world: more and
-            more systems are being built to connect, both within the system
-            under construction and to systems that have already been deployed.
-            Lack of trust and willingness to share data with other companies,
-            unwillingness to outsource various operations to a third party, lack
-            of clear communication and responsibilities, partner disagreement on
-            where functionality should reside, high cost of integration,
-            difficulty finding good talent, data silos, and common API standards
-            are some of these challenges. These obstacles "prevent or delay down
-            business system integration within and among firms," according to
-            the report. Building long-term system connections that can support
-            business requirements requires clear communication and easier
-            information flow.
-            <br />
-            <br />
-            System integration efforts, on the other hand, can be extremely
-            rewarding. Different types of integration offer the capacity to
-            enable real-time data sharing for out-of-date, older systems. This
-            can help with things like publisher-subscriber data distribution
-            models, consolidated databases, event-driven architectures, reducing
-            manual user data entry (which can also help with errors), refreshing
-            or modernizing the application's front-end, and offloading querying
-            and reporting from expensive operational systems to less expensive
-            commodity systems (which can save costs, enable scalability, and
-            free up processing power on the main operational system).
+            System integration can be challenging for organizations; after
+            installing new software, these difficulties may decrease their
+            overall return on investment. Integration engineers are undoubtedly
+            crucial in today's Internet-connected world. As more systems are
+            built to connect, most organizations will encounter the following
+            challenges.
           </p>
+
+          <ul className="text-[#373737] pt-4 list-disc px-7 md:px-10">
+            <li>
+              Lack of trust and willingness to share data with other companies
+            </li>
+            <li>
+              Unwillingness to outsource various operations to a third party
+            </li>
+            <li>Lack of clear communication and responsibilities</li>
+            <li>Partner disagreement on functionality</li>
+            <li>High cost of integration</li>
+            <li>Difficulty finding good talent</li>
+            <li>Data silos, and common API standards</li>
+          </ul>
+
+          <p className="text-[#373737] pt-6">
+            These obstacles prevent or delay business system integration within
+            and among firms. Cultivating effective communication is necessary
+            when constructing long-term system connections that can support
+            business requirements. Alternately, system integration efforts can
+            be extremely rewarding. Diversifying integration types enables
+            real-time data sharing for older, dated systems. This is
+            particularly helpful for publisher-subscriber data distribution
+            models, consolidated databases, and event-driven architectures .
+            Implementing integration engineering services can:
+          </p>
+
+          <ul className="text-[#373737] pt-4 list-disc px-7 md:px-10">
+            <li>Mitigate errors </li>
+            <li>Be cost-effective</li>
+            <li>Enable scalability</li>
+            <li>Reduce manual user data entry</li>
+            <li>Free up processing power on the main operational system.</li>
+            <li>
+              Offload queries and reports (from costly operational systems to
+              less expensive commodity systems).
+            </li>
+          </ul>
         </div>
+
         <div>
           <BookConsultation />
         </div>
