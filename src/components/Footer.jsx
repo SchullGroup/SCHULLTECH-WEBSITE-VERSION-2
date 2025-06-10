@@ -39,7 +39,10 @@ function Footer() {
                   <NavLink to={"/about"}>About Us</NavLink>
                 </li>
                 <li className="py-2 text-sm">
-                  <NavLink to={"/services"}>Our Services</NavLink>
+                  <NavLink to={"/services"}>Services</NavLink>
+                </li>
+                <li className="py-2 text-sm">
+                  <NavLink to={"/projects"}>Projects</NavLink>
                 </li>
                 {/* <li className="py-2 text-sm">
                 <NavLink to={'/career'}>Career</NavLink>
