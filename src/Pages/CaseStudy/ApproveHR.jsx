@@ -6,7 +6,7 @@ import approvehr from "../../assets/approve-landing.png";
 import ChallengeImg from "../../assets/the-challenge-img-schullio.png";
 import LinkOutIcon from "../../assets/link-out.svg";
 import ContactUs from "../../components/ContactMobile";
-// import approvehr from "../../assets/approvehr.png";
+import approvehr1 from "../../assets/approvehr.png";
 // import MacbookScreen from "../../assets/schull-io-macbook-screen.png";
 // import WebLaunchIcon from "../../assets/Vector1.svg";
 
@@ -108,7 +108,7 @@ function ApproveHR() {
               <img
                 src={ChallengeImg}
                 alt=""
-                className="my-[38px] lg:my-0 lg:w-[496px]"
+                className="my-[38px] lg:my-0 lg:w-[496px] rounded-xl"
               />
 
               <div className="max-w-[671px]">
@@ -133,7 +133,11 @@ function ApproveHR() {
 
         <div className="bg-[#293791] py-16">
           <div className="max-w-[669px] px-4 mx-auto">
-            <img src={approvehr} className="w-full h-full object-contain" alt="approvehr" />
+            <img
+              src={approvehr}
+              className="w-full h-full object-contain"
+              alt="approvehr"
+            />
           </div>
         </div>
         <div className="">
@@ -146,8 +150,8 @@ function ApproveHR() {
             Launch Website <img src={LinkOutIcon} alt="open in new tab" />
           </a>
         </div>
-        <section className="lg:flex items-center max-w-[1280px] mx-auto">
-          <div className="max-w-[1280px] px-4 mx-auto py-24 text-[#373737]">
+        <section className="lg:flex gap-10 items-center max-w-[1280px] mx-auto">
+          <div className="lg:w-1/2 px-4 mx-auto py-24 text-[#373737]">
             <h1 className="lg:text-3xl  text-[24px] font-semibold">
               Targeted Audience
             </h1>
@@ -169,11 +173,9 @@ function ApproveHR() {
               ))}
             </ul>
           </div>
-          <img
-            src={Device2}
-            alt=""
-            className="hidden lg:block max-h-[367px]"
-          />
+          <div className="hidden lg:block max-h-[367px] w-1/2 shadow-lg rounded-lg overflow-hidden">
+            <img src={approvehr1} alt="" className="w-full h-full" />
+          </div>
         </section>
 
         <ContactUs />

@@ -10,15 +10,16 @@ import biko from "../../assets/biko-homepage.png";
 import kuhnu from "../../assets/khunu-video.png";
 import zohbo from "../../assets/zohbo-app.png";
 import approvehr from "../../assets/approve-landing.png";
+import freight from "../../assets/freight.png";
 
 export const projectData = [
   {
     id: 0,
-    name: "Prepsity",
-    text: "Udemy for Africa",
-    link: "/prepsity",
-    img: prepsity,
-    bgcolor: "#B84236",
+    name: "Blue Economy",
+    text: "Government Investment Portal",
+    link: "/blue-economy",
+    img: blue,
+    bgcolor: "#89023E",
   },
   {
     id: 1,
@@ -30,19 +31,19 @@ export const projectData = [
   },
   {
     id: 2,
+    name: "FreightOval",
+    text: "",
+    link: "/freightoval",
+    img: freight,
+    bgcolor: "#006c67",
+  },
+  {
+    id: 3,
     name: "Banks. LA",
     text: "Management software",
     link: "/banksla",
     img: banks,
     bgcolor: "#F6CB87",
-  },
-  {
-    id: 3,
-    name: "Schull.io",
-    text: "A Learning Management software",
-    link: "/schull-io",
-    img: schull,
-    bgcolor: "#4BC9B3",
   },
   {
     id: 4,
@@ -70,11 +71,11 @@ export const projectData = [
   },
   {
     id: 7,
-    name: "Blue Economy",
-    text: "Government Investment Portal",
-    link: "/blue-economy",
-    img: blue,
-    bgcolor: "#84A9C0",
+    name: "Prepsity",
+    text: "Udemy for Africa",
+    link: "/prepsity",
+    img: prepsity,
+    bgcolor: "#B84236",
   },
   {
     id: 8,
@@ -82,7 +83,7 @@ export const projectData = [
     text: "Maternal care for vulnerable women",
     link: "/biko",
     img: biko,
-    bgcolor: "#89023E",
+    bgcolor: "#84A9C0",
   },
   {
     id: 9,
@@ -107,5 +108,13 @@ export const projectData = [
     link: "/approvehr",
     img: approvehr,
     bgcolor: "#b5ba72",
+  },
+  {
+    id: 12,
+    name: "Schull.io",
+    text: "A Learning Management software",
+    link: "/schull-io",
+    img: schull,
+    bgcolor: "#4BC9B3",
   },
 ];
