@@ -27,6 +27,8 @@ import BlueEconomy from "./Pages/CaseStudy/BlueEconomy";
 import CarbonAfrique from "./Pages/CaseStudy/CarbonAfrique";
 import Projects from "./Pages/Projects/Index";
 import PageWrapper from "./components/PageWrapper";
+import ApproveHR from "./Pages/CaseStudy/ApproveHR";
+import FrieghtOval from "./Pages/CaseStudy/FrieghtOval";
 // import Career from './Pages/Career/Career';
 // import PMAAS from './Pages/Services/PMAAS';
 
@@ -141,6 +143,14 @@ function AppRoutes() {
           element={
             <RouteWithLayout Layout={Layout} Component={CarbonAfrique} />
           }
+        />
+        <Route
+          path="/approvehr"
+          element={<RouteWithLayout Layout={Layout} Component={ApproveHR} />}
+        />
+        <Route
+          path="/freightoval"
+          element={<RouteWithLayout Layout={Layout} Component={FrieghtOval} />}
         />
         {/* <Route
             path="/career"

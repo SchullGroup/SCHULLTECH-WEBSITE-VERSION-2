@@ -46,11 +46,18 @@ export const serviceItem = [
 
 export const services = [
   {
-    id: 1,
+    id: 5,
     icon: cloud,
     title: "Intelligent Cloud Solutions",
     paragraph:
       "We enable fast, secure, and automated cloud adoption to improve agility, reduce risk, and accelerate time to market.",
+  },
+  {
+    id: 1,
+    icon: digital,
+    title: "Artificial Intelligence",
+    paragraph:
+      "We develop AI-driven applications that leverage state-of-the-art technologies and innovative approaches to deliver groundbreaking AI capabilities that revolutionize businesses across various industries.",
   },
   {
     id: 2,
@@ -62,7 +69,7 @@ export const services = [
   {
     id: 3,
     icon: data,
-    title: "Data Intellignece",
+    title: "Data Intelligence",
     paragraph:
       "We turn data into actionable insights to optimize operations and support smarter business decisions.",
   },
@@ -79,12 +86,5 @@ export const services = [
     title: "IT & Business Consulting",
     paragraph:
       "Expert guidance to align your technology with business goals—driving innovation and digital transformation",
-  },
-  {
-    id: 5,
-    icon: digital,
-    title: "Digital Infrastructure",
-    paragraph:
-      "We build secure, scalable IT environments—from networks to data platforms—tailored for performance and growth.",
   },
 ];
