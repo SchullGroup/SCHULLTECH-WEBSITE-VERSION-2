@@ -192,11 +192,11 @@ function Navbar() {
 
           <div
             ref={menuRef}
-            className={
+            className={` ease-out duration-500 ${
               open
-                ? "fixed left-0 top-0 w-[75%] h-full border-r border-r-gray-200 bg-[#f9f9f9] ease-out duration-500"
-                : "fixed left-[-100%]"
-            }
+                ? "fixed left-0 top-0 w-[75%] h-full border-r border-r-gray-200 bg-[#f9f9f9] drop-shadow-2xl"
+                : "fixed left-[-100%] top-0 w-[75%] h-full border-r border-r-gray-200 bg-[#f9f9f9] drop-shadow-2xl"
+            }`}
           >
             <a>
               <img className="mt-7 pl-3 w-[163px]" src={Logo} alt="" />
