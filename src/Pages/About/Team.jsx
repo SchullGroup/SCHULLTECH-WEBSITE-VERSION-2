@@ -1,30 +1,76 @@
-import React from 'react';
-import Kenny from '../../images/kenny.jpeg';
-import Iyimide from '../../images/iyimide.jpeg';
-import Tochi from '../../images/tochi.jpeg';
-import Kene from '../../images/kene.jpeg';
+import Kenny from "../../images/kenny.jpeg";
+import Barakat from "../../images/Barakat.png";
+import Miracle from "../../images/Miracle.png";
+import Kene from "../../images/kene.jpeg";
+import mike from "../../images/michael-og.png";
+import seye from "../../images/Seye.png";
+import sampson from "../../images/Sampson.png";
+import Olamide from "../../images/Olamide.png";
+import uyanna from "../../images/uyanna.png";
+import ebun from "../../images/Ebun.png";
+import funmi from "../../images/funmi.png";
 
 function Team() {
   const teamInfo = [
     {
       img: Kenny,
-      name: 'Kenny Oseni',
-      position: 'Executive Director',
+      name: "Kenny Oseni",
+      position: "Executive Director",
+      color: "",
     },
     {
-      img: Iyimide,
-      name: 'Shola-Shittu',
-      position: 'Lead Strategist',
+      img: mike,
+      name: "Michael Ukpong",
+      position: "Lead Front - End Developer",
+      color: "#D5BBB1",
     },
     {
-      img: Tochi,
-      name: 'Tochi Nwachukwu',
-      position: 'Technology Lead',
+      img: seye,
+      name: "Oluseye Onigbinde",
+      position: "Lead Project Manager",
+      color: "#CABDDB",
     },
     {
-      img: Kene,
-      name: 'Kene Nwachukwu',
-      position: 'Product Design Lead',
+      img: sampson,
+      name: "Sampson Ilenikhena",
+      position: "Lead Backend Developer",
+      color: "#B2DBFA",
+    },
+    {
+      img: Olamide,
+      name: "Olamide Samuel",
+      position: "Product Designer",
+      color: "#F4A97B",
+    },
+    {
+      img: uyanna,
+      name: "Michael Uyanna",
+      position: "Front - End Developer",
+      color: "#CABDDB",
+    },
+    {
+      img: ebun,
+      name: "Ebunoluwa Akinola",
+      position: "Business Operations Manager",
+      color: "#B2DBFA",
+    },
+    {
+      img: funmi,
+      name: "Oluwafunmilayo Ajao",
+      position: "Administrative Assistant",
+      color: "#D5BBB1",
+    },
+    {
+      img: Miracle,
+      name: "Miracle Ebalukhota",
+      position: "Business Development Officer",
+      color: "#D5BBB1",
+    },
+    {
+      img: Barakat,
+      name: "Barakat Oyebamiji",
+      position: "Backend Developer",
+      color: "#CABDDB",
     },
   ];
 
@@ -57,28 +103,29 @@ function Team() {
         <div className="max-w-[1280px] mx-auto ">
           <div className="grid md:grid-cols-4 gap-8 pt-4">
             {teamInfo.map((info, index) => {
-              const { img, name, position } = info;
+              const { img, name, position, color } = info;
               return (
-                <>
-                  <div
-                    key={index}
-                    className="bg-[#E7E7ED] mb-8 rounded-lg shadow-md md:max-w-sm"
-                  >
-                    <div className="flex flex-col justify-center text-center items-center">
-                      <img className="rounded-t-lg p-4 " src={img} alt="" />
-
-                      <div className="p-5 text-center">
-                        <h5 className="mb-2 text-2xl font-bold text-[#373737]">
-                          {name}
-                        </h5>
-
-                        <p className="mb-3 font-normal text-[#595959]">
-                          {position}
-                        </p>
+                <div
+                  key={index}
+                  style={{ background: `${color}` }}
+                  className="lg:w-[235px] lg:h-[305px] h-[450px] relative overflow-hidden"
+                >
+                  <img
+                    src={img}
+                    alt={name}
+                    className="w-full h-full object-cover object-top"
+                  />
+                  <div className="grid place-items-center absolute pt-[65px] bottom-0 right-1/2 w-full translate-x-1/2 bg-gradient-to-b from-[#61616100] via-[#2727276f] to-[#272727]">
+                    <div className=" w-full text-center grid place-items-center backdrop-blur-sm pb-[17px] pt-2">
+                      <p className="font-bold text-lg leading-6 text-white mb-1">
+                        {name}
+                      </p>
+                      <div className="bg-[#0EA3BA] text-white rounded py-[5px] px-3 text-center text-xs w-fit font-medium">
+                        <p className="">{position}</p>
                       </div>
                     </div>
                   </div>
-                </>
+                </div>
               );
             })}
           </div>
