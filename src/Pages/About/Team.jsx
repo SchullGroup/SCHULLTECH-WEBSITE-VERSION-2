@@ -1,7 +1,6 @@
 import Kenny from "../../images/kenny.jpeg";
 import Barakat from "../../images/Barakat.png";
 import Miracle from "../../images/Miracle.png";
-import Kene from "../../images/kene.jpeg";
 import mike from "../../images/michael-og.png";
 import seye from "../../images/Seye.png";
 import sampson from "../../images/Sampson.png";
@@ -9,6 +8,7 @@ import Olamide from "../../images/Olamide.png";
 import uyanna from "../../images/uyanna.png";
 import ebun from "../../images/Ebun.png";
 import funmi from "../../images/funmi.png";
+import defaultDp from "../../images/default.png";
 
 function Team() {
   const teamInfo = [
@@ -19,33 +19,9 @@ function Team() {
       color: "",
     },
     {
-      img: mike,
-      name: "Michael Ukpong",
-      position: "Lead Front - End Developer",
-      color: "#D5BBB1",
-    },
-    {
-      img: seye,
-      name: "Oluseye Onigbinde",
-      position: "Lead Project Manager",
-      color: "#CABDDB",
-    },
-    {
-      img: sampson,
-      name: "Sampson Ilenikhena",
-      position: "Lead Backend Developer",
-      color: "#B2DBFA",
-    },
-    {
-      img: Olamide,
-      name: "Olamide Samuel",
-      position: "Product Designer",
-      color: "#F4A97B",
-    },
-    {
-      img: uyanna,
-      name: "Michael Uyanna",
-      position: "Front - End Developer",
+      img: defaultDp,
+      name: "Jide Ogunjobi",
+      position: "Chief Technology Officer",
       color: "#CABDDB",
     },
     {
@@ -55,10 +31,58 @@ function Team() {
       color: "#B2DBFA",
     },
     {
-      img: funmi,
-      name: "Oluwafunmilayo Ajao",
-      position: "Administrative Assistant",
+      img: seye,
+      name: "Oluseye Onigbinde",
+      position: "Lead Project Manager",
+      color: "#CABDDB",
+    },
+    {
+      img: defaultDp,
+      name: "Joseph Braide",
+      position: "Software Development Lead",
+      color: "#CABDCB",
+    },
+    {
+      img: mike,
+      name: "Michael Ukpong",
+      position: "Frontend Engineer",
       color: "#D5BBB1",
+    },
+    {
+      img: uyanna,
+      name: "Michael Uyanna",
+      position: "Frontend Engineer",
+      color: "#CABDDB",
+    },
+    {
+      img: sampson,
+      name: "Sampson Ilenikhena",
+      position: "Lead Backend Engineer",
+      color: "#B2DBFA",
+    },
+    {
+      img: Barakat,
+      name: "Barakat Oyebamiji",
+      position: "Backend Engineer",
+      color: "#CABDDB",
+    },
+    {
+      img: defaultDp,
+      name: "Abdullah Jamiu",
+      position: "Backend Engineer",
+      color: "#CABDDB",
+    },
+    {
+      img: Olamide,
+      name: "Olamide Samuel",
+      position: "Product Designer Lead",
+      color: "#F4A97B",
+    },
+    {
+      img: defaultDp,
+      name: "Joy Elias",
+      position: "Product Designer",
+      color: "#CABDDB",
     },
     {
       img: Miracle,
@@ -67,10 +91,10 @@ function Team() {
       color: "#D5BBB1",
     },
     {
-      img: Barakat,
-      name: "Barakat Oyebamiji",
-      position: "Backend Developer",
-      color: "#CABDDB",
+      img: funmi,
+      name: "Oluwafunmilayo Ajao",
+      position: "Administrative Assistant",
+      color: "#D5BBB1",
     },
   ];
 
