@@ -1,6 +1,5 @@
 import Kenny from "../../images/kenny.jpeg";
 import Barakat from "../../images/Barakat.png";
-import Miracle from "../../images/Miracle.png";
 import mike from "../../images/michael-og.png";
 import seye from "../../images/Seye.png";
 import sampson from "../../images/Sampson.png";
@@ -11,7 +10,7 @@ import funmi from "../../images/funmi.png";
 import defaultDp from "../../images/default.png";
 
 function Team() {
-  const teamInfo = [
+    const teamInfo = [
     {
       img: Kenny,
       name: "Kenny Oseni",
