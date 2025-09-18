@@ -109,13 +109,13 @@ function Team() {
             <p className="pt-6 text-gray-600 ">
               At Schulltech, our strength lies in our people. We believe that investing in our team is the key to delivering exceptional results for our clients. We foster a culture built on collaboration, integrity, and a relentless commitment to quality. Every team member is dedicated to understanding our clients' needs and helping them achieve their full potential.
             </p>
-            <p className="pt-2 text-gray-600">
+{/*             <p className="pt-2 text-gray-600">
               We are confident in our capacity to bridge the gap between our
               clients’ present state and their potential.
             </p>
             <p className="pt-2 text-gray-600">
               A Sneak Peek at some of our people…
-            </p>
+            </p> */}
           </div>
         </div>
 
