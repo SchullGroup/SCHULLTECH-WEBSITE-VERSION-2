@@ -1,5 +1,6 @@
 import Kenny from "../../images/kenny.jpeg";
 import Barakat from "../../images/Barakat.png";
+import Miracle from "../../images/Miracle.png";
 import mike from "../../images/michael-og.png";
 import seye from "../../images/Seye.png";
 import sampson from "../../images/Sampson.png";
