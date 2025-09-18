@@ -17,12 +17,12 @@ function Team() {
       position: "Executive Director",
       color: "",
     },
-    {
-      img: defaultDp,
-      name: "Jide Ogunjobi",
-      position: "Chief Technology Officer",
-      color: "#CABDDB",
-    },
+    // {
+    //   img: defaultDp,
+    //   name: "Jide Ogunjobi",
+    //   position: "Chief Technology Officer",
+    //   color: "#CABDDB",
+    // },
     {
       img: ebun,
       name: "Ebunoluwa Akinola",
@@ -35,12 +35,12 @@ function Team() {
       position: "Lead Project Manager",
       color: "#CABDDB",
     },
-    {
-      img: defaultDp,
-      name: "Joseph Braide",
-      position: "Software Development Lead",
-      color: "#CABDCB",
-    },
+    // {
+    //   img: defaultDp,
+    //   name: "Joseph Braide",
+    //   position: "Software Development Lead",
+    //   color: "#CABDCB",
+    // },
     {
       img: mike,
       name: "Michael Ukpong",
@@ -65,24 +65,24 @@ function Team() {
       position: "Backend Engineer",
       color: "#CABDDB",
     },
-    {
-      img: defaultDp,
-      name: "Abdullah Jamiu",
-      position: "Backend Engineer",
-      color: "#CABDDB",
-    },
+    // {
+    //   img: defaultDp,
+    //   name: "Abdullah Jamiu",
+    //   position: "Backend Engineer",
+    //   color: "#CABDDB",
+    // },
     {
       img: Olamide,
       name: "Olamide Samuel",
       position: "Product Designer Lead",
       color: "#F4A97B",
     },
-    {
-      img: defaultDp,
-      name: "Joy Elias",
-      position: "Product Designer",
-      color: "#CABDDB",
-    },
+    // {
+    //   img: defaultDp,
+    //   name: "Joy Elias",
+    //   position: "Product Designer",
+    //   color: "#CABDDB",
+    // },
     {
       img: Miracle,
       name: "Miracle Ebalukhota",
