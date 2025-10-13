@@ -54,6 +54,7 @@ function Navbar() {
 
   return (
     <>
+      {/* <div className="h-[40px] w-full z-20 bg-red-500 fixed"></div> */}
       <section className="text-[#747171] w-full bg-[#f9f9f9] sticky top-0 z-30">
         <div className="flex justify-between items-center h-28 mx-auto lg:px-[80px] px-4">
           <NavLink to={"/"}>
