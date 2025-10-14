@@ -1,8 +1,9 @@
 import React, { useState, useEffect, useRef } from "react";
 import { AiOutlineClose, AiOutlineBars } from "react-icons/ai";
 import { NavLink } from "react-router-dom";
-import Arrow from "../assets/Vector.svg";
+// import Arrow from "../assets/Vector.svg";
 import Logo from "../assets/logo3x.png";
+import { motion } from "framer-motion";
 
 function Navbar() {
   const [open, setOpen] = useState(false);
@@ -54,8 +55,32 @@ function Navbar() {
 
   return (
     <>
-      {/* <div className="h-[40px] w-full z-20 bg-red-500 fixed"></div> */}
-      <section className="text-[#747171] w-full bg-[#f9f9f9] sticky top-0 z-30">
+      <div className="h-[40px] w-full bg-red-600 fixed top-0 z-[999] flex items-center overflow-hidden">
+        <motion.div
+          className="whitespace-nowrap text-white text-sm font-medium"
+          animate={{ x: ["10%", "-110%"] }}
+          transition={{
+            repeat: Infinity,
+            duration: 50,
+            ease: "linear",
+          }}
+        >
+          Seyi Tinubu @ 40 — 10,000 Free Digital Skills Training in Cloud
+          Engineering, Data Analysis & Product Management. Empowering futures,
+          creating opportunities!
+        </motion.div>
+
+        <a
+          href="https://forms.gle/wXzXTeK6NAm4FmdF6"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="absolute right-4 bg-white text-red-600 font-semibold text-sm px-4 py-1 rounded hover:bg-gray-100"
+        >
+          Apply
+        </a>
+      </div>
+
+      <section className="text-[#747171] w-full bg-[#f9f9f9] sticky top-[40px] z-30">
         <div className="flex justify-between items-center h-28 mx-auto lg:px-[80px] px-4">
           <NavLink to={"/"}>
             <div className="w-[163px] h-[48px]">
