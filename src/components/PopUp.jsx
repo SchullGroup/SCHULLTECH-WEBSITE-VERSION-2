@@ -37,10 +37,10 @@ export default function PopUp() {
           >
             {/* Close Button */}
             <button
-              className="absolute top-5 z-[999] right-5 text-red-500"
+              className="absolute top-5 z-[999] right-5 lg:text-red-500 text-white lg:text-[40px] text-[20px]"
               onClick={() => setIsVisible(false)}
             >
-              <AiOutlineClose size={40} />
+              <AiOutlineClose />
             </button>
 
             {/* Modal Content */}
@@ -50,19 +50,23 @@ export default function PopUp() {
                 backgroundSize: "contain",
                 backgroundPosition: "right",
               }}
-              className="flex items-center h-full"
+              className="flex lg:flex-row flex-col-reverse items-center h-full"
             >
               {/* Left section */}
-              <div className="w-[35%] grid place-items-center text-white p-[50px] bg-[#132B70] h-full">
+              <div className="lg:w-[35%] grid place-items-center text-white lg:p-[50px] p-[30px] bg-[#132B70] h-full">
                 <div>
                   <div className="bg-red-600 w-fit px-5 text-white">
-                    <p className="text-[64px] font-medium">Free</p>
+                    <p className="lg:text-[64px] text-[24px] font-medium">
+                      Free
+                    </p>
                   </div>
-                  <p className="font-medium text-[100px]">10,000</p>
-                  <p className="uppercase text-[20px] w-[334px]">
+                  <p className="font-medium lg:text-[80px] text-[40px]">
+                    10,000
+                  </p>
+                  <p className="uppercase text-[25px] lg:w-[334px] font-dm">
                     in-demand digital skills initiative
                   </p>
-                  <ul className="list-disc text-[20px] w-[380px] translate-x-9">
+                  <ul className="list-disc mt-2 lg:w-[380px] lg:translate-x-9 translate-x-5 font-inter">
                     <li>Cloud Engineering</li>
                     <li>Data Analysis</li>
                     <li>Product Management</li>
@@ -75,27 +79,33 @@ export default function PopUp() {
               </div>
 
               {/* Right section */}
-              <div className="flex-1 relative">
-                <div className="w-[70%] h-[875px] p-[30px] bg-[#E31F27] -translate-x-10 -rotate-3 translate-y-[200px]">
-                  <p className="text-[100px] text-white leading-tight">
-                    Seyi Tinubu @ 40
+              <div className="flex-1 relative w-full">
+                <div className="lg:w-[66%] relative w-full lg:h-[800px] p-[30px] bg-[#E31F27] lg:-translate-x-10 lg:-rotate-3 lg:translate-y-[200px]">
+                  <p className="lg:text-[90px] font-medium text-[45px] text-white lg:leading-[80px] font-bricolage">
+                    Seyi Tinubu
+                    <span className="font-extrabold block">@ 40</span>
                   </p>
                   <a
                     href="https://forms.gle/wXzXTeK6NAm4FmdF6"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    <button className="px-6 py-3 bg-[#212B36] rounded-lg text-white font-medium flex items-center gap-2 mt-10">
+                    <button className="px-6 py-3 -rotate-1 bg-[#212B36] rounded-lg text-white font-medium flex items-center gap-2 lg:mt-10 mt-5">
                       Apply Now <FaArrowRight size={20} />
                     </button>
                   </a>
 
-                  <div className="w-[264px] mt-10">
+                  <div className="lg:w-[264px] w-[164px] mt-5 rotate-3">
                     <img className="w-full" src={powered} alt="Powered by" />
                   </div>
+                  <img
+                    className="absolute bottom-0 right-0 w-[200px] object-contain"
+                    src={Seyi}
+                    alt="Seyi Tinubu"
+                  />
                 </div>
 
-                <div className="w-[400px] absolute bottom-0 right-0 -rotate-3 bg-white h-[550px]">
+                <div className="hidden lg:block w-[400px] h-[500px] absolute bottom-0 right-10 -rotate-3 bg-white">
                   <img
                     className="w-full h-full object-contain"
                     src={Seyi}
