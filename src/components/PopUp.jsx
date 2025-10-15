@@ -13,7 +13,7 @@ export default function PopUp() {
     // Show popup after 5 seconds
     const timer = setTimeout(() => {
       setIsVisible(true);
-    }, 5000);
+    }, 500);
 
     return () => clearTimeout(timer);
   }, []);
