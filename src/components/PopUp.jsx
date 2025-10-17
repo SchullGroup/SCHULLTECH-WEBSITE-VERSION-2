@@ -82,6 +82,10 @@ export default function PopUp() {
                     <span className="text-red-600 text-sm lg:text-base">*</span>{" "}
                     Job placement opportunities available
                   </p>
+                  <p className="">
+                    <span className="text-red-600 text-sm lg:text-base">*</span>{" "}
+                    Virtual Training
+                  </p>
                 </div>
               </div>
 
