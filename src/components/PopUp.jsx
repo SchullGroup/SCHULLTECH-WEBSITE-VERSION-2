@@ -34,14 +34,14 @@ export default function PopUp() {
           >
             {/* Close Button */}
             <button
-              className="absolute top-5 z-[999] right-5 lg:text-red-500 text-white lg:text-[40px] text-[20px]"
+              className="absolute top-5 z-[999] right-5 text-red-500 lg:text-[40px] text-[20px]"
               onClick={() => setIsVisible(false)}
             >
               <AiOutlineClose />
             </button>
 
             {/* Modal Content */}
-            <div className="w-[300px] h-[440px] mx-auto">
+            <div className="lg:w-[300px] w-[250px] h-[440px] mx-auto">
               <img
                 className="w-full h-full object-contain"
                 src={closed}
