@@ -65,12 +65,13 @@ function Navbar() {
             ease: "linear",
           }}
         >
-          ST@40: Seyi Tinubu To Train 10,000 Youth Digital Innovation Skills and
-          Registration closes: Friday, October 31st, 2025 - Virtual Training
+          Interested in building in-demand digital skills, staying current with
+          the latest technology trends, and positioning yourself for greater
+          employability? - Sign up for our exclusive mailing list!
         </motion.div>
 
         <a
-          href="https://forms.gle/wXzXTeK6NAm4FmdF6"
+          href="https://forms.gle/WfdzjRX4ZMW4BFjy5"
           target="_blank"
           rel="noopener noreferrer"
           className="absolute right-4 bg-white text-red-600 font-semibold text-sm px-4 py-1 rounded hover:bg-gray-100"
