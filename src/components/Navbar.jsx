@@ -76,7 +76,7 @@ function Navbar() {
           rel="noopener noreferrer"
           className="absolute right-4 bg-white text-red-600 font-semibold text-sm px-4 py-1 rounded hover:bg-gray-100"
         >
-          Apply
+          Join Waitlist
         </a>
       </div>
 
