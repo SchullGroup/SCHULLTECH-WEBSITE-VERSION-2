@@ -300,7 +300,7 @@ function Navbar() {
                   }
                   to={`/projects`}
                 >
-                  Our Projects
+                  Portfolio
                 </NavLink>
               </li>
               {/* <li className="p-4" onClick={toggleNav}>
