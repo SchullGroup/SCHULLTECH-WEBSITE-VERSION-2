@@ -164,7 +164,7 @@ function Navbar() {
                 className={({ isActive }) => (isActive ? "text-[#242323]" : "")}
                 to={`/projects`}
               >
-                Our Projects
+                Portfolio
               </NavLink>
             </li>
 
