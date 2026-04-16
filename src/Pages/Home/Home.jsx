@@ -19,7 +19,7 @@ function Home() {
         <OurProducts />
         <WhoAreWe />
         <NeedHelp />
-        {/* <PopUp /> */}
+        <PopUp />
       </div>
     </>
   );
