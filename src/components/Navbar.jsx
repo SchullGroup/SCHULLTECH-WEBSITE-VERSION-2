@@ -58,25 +58,24 @@ function Navbar() {
       <div className="h-[40px] w-full bg-red-600 fixed top-0 z-[999] flex items-center overflow-hidden">
         <motion.div
           className="whitespace-nowrap text-white text-sm font-medium"
-          animate={{ x: ["10%", "-110%"] }}
+          animate={{ x: ["100%", "-110%"] }}
           transition={{
             repeat: Infinity,
-            duration: 50,
+            duration: 20,
             ease: "linear",
           }}
         >
-          Interested in building in-demand digital skills, staying current with
-          the latest technology trends, and positioning yourself for greater
-          employability? - Sign up for our exclusive mailing list!
+          Get tech insights, career tips & digital skills updates from Schull
+          Technologies.
         </motion.div>
 
         <a
-          href="https://forms.gle/WfdzjRX4ZMW4BFjy5"
+          href=""
           target="_blank"
           rel="noopener noreferrer"
           className="absolute right-4 bg-white text-red-600 font-semibold text-sm px-4 py-1 rounded hover:bg-gray-100"
         >
-          Join Waitlist
+          Join Our Newsletter
         </a>
       </div>
 

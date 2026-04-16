@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import closed from "../assets/closed.png";
+import banner from "../assets/newbanner.jpeg";
 import { AiOutlineClose } from "react-icons/ai";
+import { MdArrowRightAlt } from "react-icons/md";
 
 export default function PopUp() {
   const [isVisible, setIsVisible] = useState(false);
@@ -26,7 +27,7 @@ export default function PopUp() {
           transition={{ duration: 0.5 }}
         >
           <motion.div
-            className="bg-white relative rounded-lg max-w-fit px-10 h-fit w-full shadow-lg overflow-hidden"
+            className="bg-white relative rounded-lg max-w-fit p-10 h-fit w-full shadow-lg overflow-hidden"
             initial={{ scale: 0.9, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             exit={{ scale: 0.9, opacity: 0 }}
@@ -44,9 +45,19 @@ export default function PopUp() {
             <div className="lg:w-[300px] w-[250px] h-[440px] mx-auto">
               <img
                 className="w-full h-full object-contain"
-                src={closed}
+                src={banner}
                 alt=""
               />
+            </div>
+            <div className="flex items-center justify-center gap-2">
+              <p>Register here</p> <MdArrowRightAlt />{" "}
+              <a
+                href="https://docs.google.com/forms/d/e/1FAIpQLSfuh-HUzvY3q6OMIAof5X40YFw74M1KPOZCpHqngtqXLQg0xQ/viewform?usp=dialog"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Click Here
+              </a>
             </div>
           </motion.div>
         </motion.div>
