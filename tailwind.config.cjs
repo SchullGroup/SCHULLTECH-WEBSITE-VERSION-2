@@ -8,6 +8,8 @@ module.exports = {
       },
       fontFamily: {
         inter: ["Inter", "sans-serif"],
+        bricolage: ["Bricolage Grotesque", "sans-serif"],
+        dm: ["DM Mono", "monospace"],
       },
     },
   },

@@ -17,12 +17,12 @@ function Team() {
       position: "Executive Director",
       color: "",
     },
-    {
-      img: defaultDp,
-      name: "Jide Ogunjobi",
-      position: "Chief Technology Officer",
-      color: "#CABDDB",
-    },
+    // {
+    //   img: defaultDp,
+    //   name: "Jide Ogunjobi",
+    //   position: "Chief Technology Officer",
+    //   color: "#CABDDB",
+    // },
     {
       img: ebun,
       name: "Ebunoluwa Akinola",
@@ -35,12 +35,12 @@ function Team() {
       position: "Lead Project Manager",
       color: "#CABDDB",
     },
-    {
-      img: defaultDp,
-      name: "Joseph Braide",
-      position: "Software Development Lead",
-      color: "#CABDCB",
-    },
+    // {
+    //   img: defaultDp,
+    //   name: "Joseph Braide",
+    //   position: "Software Development Lead",
+    //   color: "#CABDCB",
+    // },
     {
       img: mike,
       name: "Michael Ukpong",
@@ -65,24 +65,24 @@ function Team() {
       position: "Backend Engineer",
       color: "#CABDDB",
     },
-    {
-      img: defaultDp,
-      name: "Abdullah Jamiu",
-      position: "Backend Engineer",
-      color: "#CABDDB",
-    },
+    // {
+    //   img: defaultDp,
+    //   name: "Abdullah Jamiu",
+    //   position: "Backend Engineer",
+    //   color: "#CABDDB",
+    // },
     {
       img: Olamide,
       name: "Olamide Samuel",
       position: "Product Designer Lead",
       color: "#F4A97B",
     },
-    {
-      img: defaultDp,
-      name: "Joy Elias",
-      position: "Product Designer",
-      color: "#CABDDB",
-    },
+    // {
+    //   img: defaultDp,
+    //   name: "Joy Elias",
+    //   position: "Product Designer",
+    //   color: "#CABDDB",
+    // },
     {
       img: Miracle,
       name: "Miracle Ebalukhota",
@@ -106,20 +106,15 @@ function Team() {
               Our Team Members
             </h2>
             <p className="pt-6 text-gray-600 ">
-              At Schulltech, we believe that a solid team is made of
-              well-rounded individuals. We can only provide top-notch services
-              for you without initial self investment. This is why we cultivate
-              a collaborative and stimulating work culture of diligence,
-              respect, integrity and quality. Every member of our team is
-              committed to doing what is right for the client.
+              At Schulltech, our strength lies in our people. We believe that investing in our team is the key to delivering exceptional results for our clients. We foster a culture built on collaboration, integrity, and a relentless commitment to quality. Every team member is dedicated to understanding our clients' needs and helping them achieve their full potential.
             </p>
-            <p className="pt-2 text-gray-600">
+{/*             <p className="pt-2 text-gray-600">
               We are confident in our capacity to bridge the gap between our
               clients’ present state and their potential.
             </p>
             <p className="pt-2 text-gray-600">
               A Sneak Peek at some of our people…
-            </p>
+            </p> */}
           </div>
         </div>
 

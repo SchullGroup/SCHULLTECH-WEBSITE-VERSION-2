@@ -1,8 +1,9 @@
 import React, { useState, useEffect, useRef } from "react";
 import { AiOutlineClose, AiOutlineBars } from "react-icons/ai";
 import { NavLink } from "react-router-dom";
-import Arrow from "../assets/Vector.svg";
+// import Arrow from "../assets/Vector.svg";
 import Logo from "../assets/logo3x.png";
+import { motion } from "framer-motion";
 
 function Navbar() {
   const [open, setOpen] = useState(false);
@@ -54,7 +55,31 @@ function Navbar() {
 
   return (
     <>
-      <section className="text-[#747171] w-full bg-[#f9f9f9] sticky top-0 z-30">
+      <div className="h-[40px] w-full bg-red-600 fixed top-0 z-[999] flex items-center overflow-hidden">
+        <motion.div
+          className="whitespace-nowrap text-white text-sm font-medium"
+          animate={{ x: ["100%", "-110%"] }}
+          transition={{
+            repeat: Infinity,
+            duration: 20,
+            ease: "linear",
+          }}
+        >
+          Get tech insights, career tips & digital skills updates from Schull
+          Technologies.
+        </motion.div>
+
+        <a
+          href=""
+          target="_blank"
+          rel="noopener noreferrer"
+          className="absolute right-4 bg-white text-red-600 font-semibold text-sm px-4 py-1 rounded hover:bg-gray-100"
+        >
+          Join Our Newsletter
+        </a>
+      </div>
+
+      <section className="text-[#747171] w-full bg-[#f9f9f9] sticky top-[40px] z-30">
         <div className="flex justify-between items-center h-28 mx-auto lg:px-[80px] px-4">
           <NavLink to={"/"}>
             <div className="w-[163px] h-[48px]">
@@ -138,7 +163,7 @@ function Navbar() {
                 className={({ isActive }) => (isActive ? "text-[#242323]" : "")}
                 to={`/projects`}
               >
-                Our Projects
+                Portfolio
               </NavLink>
             </li>
 
@@ -274,7 +299,7 @@ function Navbar() {
                   }
                   to={`/projects`}
                 >
-                  Our Projects
+                  Portfolio
                 </NavLink>
               </li>
               {/* <li className="p-4" onClick={toggleNav}>
