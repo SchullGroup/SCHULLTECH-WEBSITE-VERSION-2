@@ -70,7 +70,7 @@ function Navbar() {
         </motion.div>
 
         <a
-          href=""
+          href="https://docs.google.com/forms/d/e/1FAIpQLSdhjasOfIcQUSFM8HXzHtLSFu1Rf6cN7X3eMqywXGySQmfrpA/viewform"
           target="_blank"
           rel="noopener noreferrer"
           className="absolute right-4 bg-white text-red-600 font-semibold text-sm px-4 py-1 rounded hover:bg-gray-100"
