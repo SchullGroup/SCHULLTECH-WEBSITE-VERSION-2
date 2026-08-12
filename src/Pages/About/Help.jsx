@@ -35,7 +35,7 @@ function Help() {
                   <div className="pl-2 opacity-70">
                     <p>Phone Number</p>
                     <p className="font-semibold">
-                      <a href="tel:+2348145000081">+234 (814) 500 0081</a>
+                      <a href="tel:+23490135009192">+23490135009192</a>
                     </p>
                   </div>
                 </div>
