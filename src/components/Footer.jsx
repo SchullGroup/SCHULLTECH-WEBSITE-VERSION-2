@@ -81,7 +81,7 @@ function Footer() {
                   <br /> Ikoyi, Lagos.
                 </li>
                 <li className="py-2 text-sm">
-                  <a href="tel:+2348145000081">+234 (814) 500 0081</a>
+                  <a href="tel:+23490135009192">+23490135009192</a>
                 </li>
                 <li className="py-2 text-sm">
                   <a href="mailto:admin@schulltech.com">admin@schulltech.com</a>
