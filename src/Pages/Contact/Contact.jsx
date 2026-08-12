@@ -1,25 +1,25 @@
-import React, { useState } from 'react';
-import Group17 from '../../assets/Group17.png';
-import Group26 from '../../assets/Group26.png';
-import Group22 from '../../assets/Group22.png';
-import ContactImage from '../../assets/Rectangle47.svg';
-import ContactImageMobile from '../../assets/rec.png';
-import axios from 'axios';
+import React, { useState } from "react";
+import Group17 from "../../assets/Group17.png";
+import Group26 from "../../assets/Group26.png";
+import Group22 from "../../assets/Group22.png";
+import ContactImage from "../../assets/Rectangle47.svg";
+import ContactImageMobile from "../../assets/rec.png";
+import axios from "axios";
 
 const Contact = () => {
   const [person, setPerson] = useState({
-    firstName: '',
-    lastName: '',
-    email: '',
-    phone: '',
-    message: '',
+    firstName: "",
+    lastName: "",
+    email: "",
+    phone: "",
+    message: "",
   });
   const [errorMessage, setErrorMessage] = useState(null);
   const [successMessage, setSuccessMessage] = useState(null);
   const [sendMessageStatus, setSendMessageStatus] = useState(false);
 
   const mailingAPI =
-    'https://r150n7ncna.execute-api.us-east-1.amazonaws.com/prod/mailing';
+    "https://r150n7ncna.execute-api.us-east-1.amazonaws.com/prod/mailing";
 
   const handleChange = (e) => {
     const name = e.target.name;
@@ -29,11 +29,11 @@ const Contact = () => {
 
   const mailingData = {
     config: {
-      fromEmailAddress: 'schull.io@schull.io',
-      toEmailAddress: 'admin@schulltech.com',
+      fromEmailAddress: "schull.io@schull.io",
+      toEmailAddress: "admin@schulltech.com",
     },
     body: {
-      subject: 'SchullTech Contact Form',
+      subject: "SchullTech Contact Form",
       message: `
       <p><b>Name:</b> ${person.firstName} ${person.lastName}</p>       
       <p><b>Email:</b> ${person.email}</p>       
@@ -47,13 +47,13 @@ const Contact = () => {
     setErrorMessage(null);
     e.preventDefault();
     if (
-      person.firstName === '' ||
-      person.lastName === '' ||
-      person.phone === '' ||
-      person.email === '' ||
-      person.message === ''
+      person.firstName === "" ||
+      person.lastName === "" ||
+      person.phone === "" ||
+      person.email === "" ||
+      person.message === ""
     ) {
-      setErrorMessage('Please fill all fields');
+      setErrorMessage("Please fill all fields");
       return;
     }
     setSendMessageStatus(true);
@@ -65,25 +65,25 @@ const Contact = () => {
         setSendMessageStatus(false);
 
         setPerson({
-          firstName: '',
-          lastName: '',
-          email: '',
-          phone: '',
-          message: '',
+          firstName: "",
+          lastName: "",
+          email: "",
+          phone: "",
+          message: "",
         });
       })
       .catch((error) => {
         setSendMessageStatus(false);
         console.error(error);
         if (error) {
-          setErrorMessage('Sorry...something went wrong, please try again');
+          setErrorMessage("Sorry...something went wrong, please try again");
         } else if (
           error.response.status === 401 ||
           error.response.status === 403
         ) {
           setErrorMessage(error.response.data.message);
         } else {
-          setErrorMessage('Sorry...something went wrong, please try again');
+          setErrorMessage("Sorry...something went wrong, please try again");
         }
       });
 
@@ -117,7 +117,7 @@ const Contact = () => {
           </div>
 
           <div className="flex flex-col-reverse md:grid md:grid-cols-3">
-            <div className="ml-4 pt-16" style={{ color: 'rgba(0, 0, 0, 0.7)' }}>
+            <div className="ml-4 pt-16" style={{ color: "rgba(0, 0, 0, 0.7)" }}>
               <div className="flex flex-row items-center text-sm md:text-[15px] py-2">
                 <img src={Group17} alt="logo" />
                 <div className="pl-2">
@@ -129,7 +129,7 @@ const Contact = () => {
                 <img src={Group26} alt="logo" />
                 <div className="pl-2">
                   <p className="text-[#03228F] font-semibold">Phone Number</p>
-                  <p>+234 (814) 500 0081</p>
+                  <p>+23490135009192</p>
                 </div>
               </div>
               <div className="flex flex-row items-center text-sm md:text-[15px] pt-8">
