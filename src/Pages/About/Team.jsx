@@ -9,6 +9,8 @@ import uyanna from "../../images/uyanna.png";
 import ebun from "../../images/Ebun.png";
 import funmi from "../../images/funmi.png";
 import defaultDp from "../../images/default.png";
+import RevealText from "../../components/anim/RevealText";
+import Reveal from "../../components/anim/Reveal";
 
 function Team() {
   const teamInfo = [
@@ -103,12 +105,12 @@ function Team() {
       <section className="w-full px-4 py-8">
         <div className="max-w-[800px] mx-auto pb-8">
           <div className="flex flex-col justify-center  mx-auto pt-8 text-center">
-            <h2 className="font-bold lg:text-4xl text-2xl text-[##373737]">
+            <RevealText className="font-bold lg:text-4xl text-2xl text-[#373737]">
               Our Team Members
-            </h2>
-            <p className="pt-6 text-gray-600 ">
+            </RevealText>
+            <Reveal as="p" delay={0.15} className="pt-6 text-gray-600 ">
               At Schulltech, our strength lies in our people. We believe that investing in our team is the key to delivering exceptional results for our clients. We foster a culture built on collaboration, integrity, and a relentless commitment to quality. Every team member is dedicated to understanding our clients' needs and helping them achieve their full potential.
-            </p>
+            </Reveal>
 {/*             <p className="pt-2 text-gray-600">
               We are confident in our capacity to bridge the gap between our
               clients’ present state and their potential.
@@ -120,19 +122,19 @@ function Team() {
         </div>
 
         <div className="max-w-[1280px] mx-auto ">
-          <div className="grid md:grid-cols-4 gap-8 pt-4">
+          <Reveal stagger={0.08} className="grid md:grid-cols-4 gap-8 pt-4">
             {teamInfo.map((info, index) => {
               const { img, name, position, color } = info;
               return (
                 <div
                   key={index}
                   style={{ background: `${color}` }}
-                  className="lg:w-[235px] lg:h-[305px] h-[450px] relative overflow-hidden"
+                  className="group lg:w-[235px] lg:h-[305px] h-[450px] relative overflow-hidden"
                 >
                   <img
                     src={img}
                     alt={name}
-                    className="w-full h-full object-cover object-top"
+                    className="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
                   />
                   <div className="grid place-items-center absolute pt-[65px] bottom-0 right-1/2 w-full translate-x-1/2 bg-gradient-to-b from-[#61616100] via-[#2727276f] to-[#272727]">
                     <div className=" w-full text-center grid place-items-center backdrop-blur-sm pb-[17px] pt-2">
@@ -147,7 +149,7 @@ function Team() {
                 </div>
               );
             })}
-          </div>
+          </Reveal>
         </div>
       </section>
     </>

@@ -4,13 +4,16 @@ import Group17 from "../../assets/Group17.png";
 import Group26 from "../../assets/Group26.png";
 import Group22 from "../../assets/Group22.png";
 import ContactUs from "../../components/ContactMobile";
+import RevealText from "../../components/anim/RevealText";
+import Reveal from "../../components/anim/Reveal";
+import MagneticButton from "../../components/anim/MagneticButton";
 
 function Help() {
   return (
     <>
       <section className="hidden md:block">
         <div className="w-full p-4 md:p-0 mx-auto flex justify-center items-center my-16">
-          <div className="bg-white rounded-xl shadow-xl border border-white py-16 md:py-32 w-[559px] ">
+          <Reveal className="bg-white rounded-xl shadow-xl border border-white py-16 md:py-32 w-[559px] ">
             <div className="pl-8 md:pl-6 lg:pl-16">
               <h3 className="text-[#2D47A2] text-lg lg:text-2xl font-semibold md:pt-8">
                 HOW CAN WE HELP YOU OUT?
@@ -60,7 +63,7 @@ function Help() {
                 </div>
               </div>
             </div>
-          </div>
+          </Reveal>
           <div
             style={{
               background: "rgba(205, 211, 233, 0.2)",
@@ -71,19 +74,21 @@ function Help() {
           >
             <div className="mx-auto">
               <div className="flex flex-col justify-center  mx-auto items-center text-center py-16">
-                <h2 className="font-bold lg:text-3xl text-2xl text-[#03228F] pt-8">
+                <RevealText className="font-bold lg:text-3xl text-2xl text-[#03228F] pt-8">
                   Need Help? Contact Us
-                </h2>
+                </RevealText>
                 <p className="pt-8 md:w-[70%] text-[#01071DB2]">
                   Interested in using a digital transformation strategy to
                   improve your organization for maximum efficiency? Collaborate
                   with us now.
                 </p>
-                <Link to={"/contact"}>
-                  <button className="text-white bg-[#03228F] w-[140px] rounded-md text-sm  my-8  md:mx-0 py-3 ">
-                    Contact Us
-                  </button>
-                </Link>
+                <MagneticButton>
+                  <Link to={"/contact"}>
+                    <button className="text-white bg-[#03228F] w-[140px] rounded-md text-sm  my-8  md:mx-0 py-3 ">
+                      Contact Us
+                    </button>
+                  </Link>
+                </MagneticButton>
               </div>
             </div>
           </div>

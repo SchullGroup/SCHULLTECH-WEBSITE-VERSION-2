@@ -6,6 +6,9 @@ import { webApps } from "../../constants/webApps";
 import { Link } from "react-router-dom";
 import { mobileApps } from "../../constants/mobileApps";
 import { websites } from "../../constants/websites";
+import RevealText from "../../components/anim/RevealText";
+import Reveal from "../../components/anim/Reveal";
+import RevealImage from "../../components/anim/RevealImage";
 
 function OurProducts() {
   const productsFilters = [
@@ -20,15 +23,15 @@ function OurProducts() {
       <section className="w-full px-4">
         <div className="max-w-[1280px] mx-auto">
           <div className="flex flex-col items-center">
-            <h2 className="text-[#373737] font-bold lg:text-3xl text-2xl">
+            <RevealText className="text-[#373737] font-bold lg:text-3xl text-2xl">
               Our Projects
-            </h2>
-            <p className="text-[#373737] pt-4 text-center lg:w-[65%]">
+            </RevealText>
+            <Reveal as="p" delay={0.15} className="text-[#373737] pt-4 text-center lg:w-[65%]">
               Our team finds operational holes in businesses and provides highly
               regarded digital solutions. Our approach involves evaluating every
               business and offering customized solutions that address their
               requirements while maximizing care quality.
-            </p>
+            </Reveal>
           </div>
         </div>
       </section>
@@ -68,7 +71,11 @@ const ProductCard = ({ item }) => {
   const { link, img, name, paragraph, color } = item;
   return (
     <div className="flex flex-col">
-      <img src={img} alt={name} className="object-cover object-top h-[25rem]" />
+      <RevealImage
+        src={img}
+        alt={name}
+        imgClassName="object-cover object-top h-[25rem] w-full"
+      />
       <div style={{ backgroundColor: `${color}` }} className="pt-8 pb-12 px-6">
         <div className="mb-[16px] flex justify-between items-start">
           <h3 className="text-[1.5rem] md:text-[2rem] font-semibold">{name}</h3>

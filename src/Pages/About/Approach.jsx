@@ -3,6 +3,8 @@ import Group151 from '../../assets/Group151.svg';
 import Group152 from '../../assets/Group152.svg';
 import Group153 from '../../assets/Group153.svg';
 import Group154 from '../../assets/Group154.svg';
+import RevealText from "../../components/anim/RevealText";
+import Reveal from "../../components/anim/Reveal";
 
 function Approach() {
   return (
@@ -15,17 +17,21 @@ function Approach() {
       >
         <div className="max-w-[800px] mx-auto pb-8">
           <div className="flex flex-col justify-center  mx-auto pt-8 text-center">
-            <h2 className="font-bold lg:text-4xl text-2xl text-[#03228F]">
+            <RevealText className="font-bold lg:text-4xl text-2xl text-[#03228F]">
               Our Approach
-            </h2>
-            <p className="pt-6 text-gray-600 md:w-[70%] mx-auto">
+            </RevealText>
+            <Reveal as="p" delay={0.15} className="pt-6 text-gray-600 md:w-[70%] mx-auto">
               Schulltech prides itself on being a foundation for technical
               innovation and dedication in every project we execute.
-            </p>
+            </Reveal>
           </div>
         </div>
 
-        <div className="max-w-[1280px] mx-auto flex justify-around items-center flex-wrap py-8">
+        <Reveal
+          stagger={0.15}
+          y={80}
+          className="max-w-[1280px] mx-auto flex justify-around items-center flex-wrap py-8"
+        >
           <img className="mb-16 lg:mt-[20px]" src={Group151} alt="schulltech" />
           <img
             className="mb-16 lg:mt-[-30px]"
@@ -42,7 +48,7 @@ function Approach() {
             src={Group154}
             alt="schulltech"
           />
-        </div>
+        </Reveal>
       </section>
     </>
   );

@@ -3,7 +3,65 @@ import { AiOutlineClose, AiOutlineBars } from "react-icons/ai";
 import { NavLink } from "react-router-dom";
 // import Arrow from "../assets/Vector.svg";
 import Logo from "../assets/logo3x.png";
-import { motion } from "framer-motion";
+
+const ease = "ease-[cubic-bezier(0.76,0,0.24,1)]";
+
+// Label that rolls up on hover to reveal a second copy underneath
+function RollText({ children, hoverClass = "text-accent" }) {
+  return (
+    <span className="relative block overflow-hidden">
+      <span className={`block transition-transform duration-500 ${ease} group-hover:-translate-y-full`}>
+        {children}
+      </span>
+      <span
+        aria-hidden="true"
+        className={`absolute inset-0 block translate-y-full transition-transform duration-500 ${ease} group-hover:translate-y-0 ${hoverClass}`}
+      >
+        {children}
+      </span>
+    </span>
+  );
+}
+
+function Underline({ active }) {
+  return (
+    <span
+      className={`absolute -bottom-1 left-0 h-[2px] w-full origin-left bg-accent transition-transform duration-500 ${ease} ${
+        active ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100"
+      }`}
+    />
+  );
+}
+
+function DesktopNavItem({ to, label }) {
+  return (
+    <li className="p-4">
+      <NavLink
+        to={to}
+        className={({ isActive }) =>
+          `group relative block ${isActive ? "text-[#242323]" : ""}`
+        }
+      >
+        {({ isActive }) => (
+          <>
+            <RollText>{label}</RollText>
+            <Underline active={isActive} />
+          </>
+        )}
+      </NavLink>
+    </li>
+  );
+}
+
+// Mobile menu items slide in one after another when the menu opens
+function mobileItemProps(open, index) {
+  return {
+    className: `transition-all duration-500 ${ease} ${
+      open ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-6"
+    }`,
+    style: { transitionDelay: open ? `${200 + index * 70}ms` : "0ms" },
+  };
+}
 
 function Navbar() {
   const [open, setOpen] = useState(false);
@@ -55,27 +113,30 @@ function Navbar() {
 
   return (
     <>
-      <div className="h-[40px] w-full bg-red-600 fixed top-0 z-[999] flex items-center overflow-hidden">
-        <motion.div
-          className="whitespace-nowrap text-white text-sm font-medium"
-          animate={{ x: ["100%", "-110%"] }}
-          transition={{
-            repeat: Infinity,
-            duration: 20,
-            ease: "linear",
-          }}
-        >
-          Get tech insights, career tips & digital skills updates from Schull
-          Technologies.
-        </motion.div>
-
+      <div className="h-[40px] w-full bg-accent text-white fixed top-0 z-[999] flex items-center justify-center px-4">
         <a
           href="https://docs.google.com/forms/d/e/1FAIpQLSdhjasOfIcQUSFM8HXzHtLSFu1Rf6cN7X3eMqywXGySQmfrpA/viewform"
           target="_blank"
           rel="noopener noreferrer"
-          className="absolute right-4 bg-white text-red-600 font-semibold text-sm px-4 py-1 rounded hover:bg-gray-100"
+          className="group flex items-center gap-3 min-w-0 text-xs md:text-sm"
         >
-          Join Our Newsletter
+          <span className="hidden sm:inline-flex items-center gap-1.5 shrink-0 rounded-full border border-white/25 px-2.5 py-0.5 font-dm text-[11px] uppercase tracking-wider text-white/80">
+            <span className="h-1.5 w-1.5 rounded-full bg-red-500" />
+            Newsletter
+          </span>
+          <span className="truncate text-white/80">
+            <span className="hidden md:inline">
+              Get tech insights, career tips & digital skills updates from
+              Schull Technologies.
+            </span>
+            <span className="md:hidden">Tech insights & career tips from Schull</span>
+          </span>
+          <span className="inline-flex items-center gap-1 shrink-0 font-semibold">
+            Join now
+            <span className="transition-transform duration-300 group-hover:translate-x-1">
+              &rarr;
+            </span>
+          </span>
         </a>
       </div>
 
@@ -92,32 +153,11 @@ function Navbar() {
           </NavLink>
 
           <ul className="hidden lg:flex items-center gap-x-5">
-            <li className="p-4">
-              <NavLink
-                className={({ isActive }) => (isActive ? "text-[#242323]" : "")}
-                to={`/`}
-              >
-                Home
-              </NavLink>
-            </li>
+            <DesktopNavItem to="/" label="Home" />
 
-            <li className="p-4">
-              <NavLink
-                className={({ isActive }) => (isActive ? "text-[#242323]" : "")}
-                to={`/about`}
-              >
-                About Us
-              </NavLink>
-            </li>
+            <DesktopNavItem to="/about" label="About Us" />
 
-            <li className="p-4">
-              <NavLink
-                className={({ isActive }) => (isActive ? "text-[#242323]" : "")}
-                to={`/services`}
-              >
-                Our Services
-              </NavLink>
-            </li>
+            <DesktopNavItem to="/services" label="Our Services" />
 
             {/* <div>
               <button className="uppercase md:normal-case peer inline-flex items-center">
@@ -158,14 +198,7 @@ function Navbar() {
               </NavLink>
             </li> */}
 
-            <li className="p-4">
-              <NavLink
-                className={({ isActive }) => (isActive ? "text-[#242323]" : "")}
-                to={`/projects`}
-              >
-                Portfolio
-              </NavLink>
-            </li>
+            <DesktopNavItem to="/projects" label="Portfolio" />
 
             {/* <div>
               <button className="uppercase md:normal-case peer inline-flex items-center">
@@ -198,15 +231,24 @@ function Navbar() {
             </div> */}
 
             <li className="p-4">
-              <a href="https://schull.io" target="_blank">
-                Training
+              <a
+                href="https://schull.io"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group relative block"
+              >
+                <RollText>Training</RollText>
+                <Underline />
               </a>
             </li>
 
             <li>
-              <button className="bg-[#03228F] text-white w-[140px] h-[48px] ml-8 rounded-lg">
-                <NavLink to={`/contact`}>Let's talk</NavLink>
-              </button>
+              <NavLink
+                to={`/contact`}
+                className="group grid place-items-center bg-[#03228F] hover:bg-[#021a6d] transition-colors text-white w-[140px] h-[48px] ml-8 rounded-lg"
+              >
+                <RollText hoverClass="text-white">Let's talk</RollText>
+              </NavLink>
             </li>
           </ul>
 
@@ -227,10 +269,10 @@ function Navbar() {
               <img className="mt-7 pl-3 w-[163px]" src={Logo} alt="" />
             </a>
             <ul className="uppercase p-4">
-              <li className="" onClick={toggleNav}>
+              <li {...mobileItemProps(open, 0)} onClick={toggleNav}>
                 <NavLink
                   className={({ isActive }) =>
-                    isActive ? "text-[#242323] p-4" : "p-4"
+                    `block p-4 ${isActive ? "text-[#242323]" : ""}`
                   }
                   to={`/`}
                 >
@@ -238,10 +280,10 @@ function Navbar() {
                 </NavLink>
               </li>
 
-              <li className="p-4" onClick={toggleNav}>
+              <li {...mobileItemProps(open, 1)} onClick={toggleNav}>
                 <NavLink
                   className={({ isActive }) =>
-                    isActive ? "text-[#242323]" : ""
+                    `block p-4 ${isActive ? "text-[#242323]" : ""}`
                   }
                   to={`/about`}
                 >
@@ -249,10 +291,10 @@ function Navbar() {
                 </NavLink>
               </li>
 
-              <li className="p-4" onClick={toggleNav}>
+              <li {...mobileItemProps(open, 2)} onClick={toggleNav}>
                 <NavLink
                   className={({ isActive }) =>
-                    isActive ? "text-[#242323]" : ""
+                    `block p-4 ${isActive ? "text-[#242323]" : ""}`
                   }
                   to={`/services`}
                 >
@@ -292,10 +334,10 @@ function Navbar() {
                   })}
                 </div>
               </div> */}
-              <li className="p-4" onClick={toggleNav}>
+              <li {...mobileItemProps(open, 3)} onClick={toggleNav}>
                 <NavLink
                   className={({ isActive }) =>
-                    isActive ? "text-[#242323]" : ""
+                    `block p-4 ${isActive ? "text-[#242323]" : ""}`
                   }
                   to={`/projects`}
                 >
@@ -346,16 +388,24 @@ function Navbar() {
                 </div>
               </div> */}
 
-              <li className="p-4" onClick={toggleNav}>
-                <a href="https://schull.io" target="_blank">
+              <li {...mobileItemProps(open, 4)} onClick={toggleNav}>
+                <a
+                  className="block p-4"
+                  href="https://schull.io"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   Training
                 </a>
               </li>
 
-              <li className="pt-4" onClick={toggleNav}>
-                <button className="bg-[#03228F] text-white px-5 py-2 rounded-lg ml-2 uppercase">
-                  <NavLink to={`/contact`}>Let's talk</NavLink>
-                </button>
+              <li {...mobileItemProps(open, 5)} onClick={toggleNav}>
+                <NavLink
+                  to={`/contact`}
+                  className="inline-block mt-4 ml-2 bg-[#03228F] text-white px-5 py-2 rounded-lg uppercase"
+                >
+                  Let's talk
+                </NavLink>
               </li>
             </ul>
           </div>
