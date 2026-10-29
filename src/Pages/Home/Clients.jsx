@@ -12,7 +12,8 @@ import grant from "../../assets/grant.png";
 import Kwerty from "../../assets/Kwerty.png";
 import regent from "../../assets/regent.png";
 import sabre from "../../assets/sabre.png";
-import { motion } from "framer-motion";
+import Marquee from "../../components/anim/Marquee";
+import RevealText from "../../components/anim/RevealText";
 
 export default function Clients() {
   const clients = [
@@ -32,31 +33,24 @@ export default function Clients() {
     sabre,
   ];
 
-  const logos = [...clients, ...clients];
-
   return (
     <div className="py-[97px] bg-white">
-      <p className="text-center lg:text-[38px] text-[24px] text-[#373737] font-semibold mb-12">
+      <RevealText
+        as="p"
+        className="text-center lg:text-[38px] text-[24px] text-[#373737] font-semibold mb-12"
+      >
         Some of Our Clients
-      </p>
+      </RevealText>
 
       <div className="relative overflow-hidden w-full max-w-7xl mx-auto">
         <div className="absolute left-0 top-0 h-full w-16 z-10 bg-gradient-to-r from-white to-transparent pointer-events-none" />
         <div className="absolute right-0 top-0 h-full w-16 z-10 bg-gradient-to-l from-white to-transparent pointer-events-none" />
 
-        <motion.div
-          className="flex gap-10 w-max"
-          animate={{ x: ["0%", "-50%"] }}
-          transition={{
-            repeat: Infinity,
-            duration: 30,
-            ease: "linear",
-          }}
-        >
-          {logos.map((logo, index) => (
+        <Marquee duration={30}>
+          {clients.map((logo, index) => (
             <div
               key={index}
-              className="lg:h-[110px] h-[70px] lg:w-[150px] w-[50px] flex items-center justify-center"
+              className="lg:h-[110px] h-[70px] lg:w-[150px] w-[50px] mr-10 flex items-center justify-center"
             >
               <img
                 src={logo}
@@ -65,7 +59,7 @@ export default function Clients() {
               />
             </div>
           ))}
-        </motion.div>
+        </Marquee>
       </div>
     </div>
   );
