@@ -2,6 +2,8 @@ import { Link } from "react-router-dom";
 import ServiceCarousel from "../../components/ServiceCarousel";
 import MobileServiceCarousel from "../../components/MobileServiceCarousel";
 import { services } from "../../ourServiceData";
+import RevealText from "../../components/anim/RevealText";
+import Reveal from "../../components/anim/Reveal";
 
 function OurServices() {
   return (
@@ -9,17 +11,20 @@ function OurServices() {
       <section className="w-full pt-[90px] pb-[160px] px-4 bg-[#E3E6F1]">
         <div className="max-w-[1280px] mx-auto">
           <div className="mb-[81px] flex flex-col items-center">
-            <h2 className="text-[#373737] font-bold lg:text-3xl text-2xl">
+            <RevealText className="text-[#373737] font-bold lg:text-3xl text-2xl">
               Our Services
-            </h2>
-            <p className="text-[#373737] pt-4 text-center md:w-[50%]">
+            </RevealText>
+            <Reveal as="p" delay={0.15} className="text-[#373737] pt-4 text-center md:w-[50%]">
               At Schull Technologies, we deliver proven, enterprise-grade
               solutions through our intelligent design-build framework. Our
               services combine innovation, security, and agility to help
               businesses thrive in a digitally driven world.
-            </p>
+            </Reveal>
           </div>
-          <div className="w-fit mx-auto grid grid-cols-1 lg:grid-cols-3 md:grid-cols-2 gap-[66px]">
+          <Reveal
+            stagger={0.1}
+            className="w-fit mx-auto grid grid-cols-1 lg:grid-cols-3 md:grid-cols-2 gap-[66px]"
+          >
             {services.map((service) => (
               <div key={service.id} className="lg:text-left text-center">
                 <div className="w-[61px] h-[61px] rounded-[25px] grid place-items-center mb-[50px] mx-auto lg:mx-0">
@@ -37,7 +42,7 @@ function OurServices() {
                 </div>
               </div>
             ))}
-          </div>
+          </Reveal>
           {/* <div className="w-fit mx-auto grid grid-cols-1 md:grid-cols-2 gap-[43px]">
             {serviceItem.map(({ id, link, bgImage, title, paragraph }) => (
               <div key={id} className="max-w-[479px]">

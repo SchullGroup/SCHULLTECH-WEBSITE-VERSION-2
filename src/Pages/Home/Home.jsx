@@ -6,7 +6,6 @@ import OurServices from "./OurServices";
 import WhoAreWe from "./WhoAreWe";
 import ERP from "./ERP";
 import Clients from "./Clients";
-import PopUp from "../../components/PopUp";
 
 function Home() {
   return (
@@ -19,7 +18,6 @@ function Home() {
         <OurProducts />
         <WhoAreWe />
         <NeedHelp />
-        <PopUp />
       </div>
     </>
   );
