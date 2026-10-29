@@ -1,7 +1,7 @@
 import "tw-elements";
 import "./App.css";
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
-import { AnimatePresence } from "framer-motion";
+import { AnimatePresence, MotionConfig } from "framer-motion";
 import Home from "./Pages/Home/Home";
 import About from "./Pages/About/About";
 import Contact from "./Pages/Contact/Contact";
@@ -18,6 +18,7 @@ import Biko from "./Pages/CaseStudy/Biko";
 import BanksLa from "./Pages/CaseStudy/BanksLa";
 import Layout from "./Layout/Layout";
 import ScrollToTop from "./ScrollToTop";
+import SmoothScroll from "./components/SmoothScroll";
 import SnitchIT from "./Pages/CaseStudy/SnitchIT";
 import Khunu from "./Pages/CaseStudy/Khunu";
 import Prepsity from "./Pages/CaseStudy/Prepsity";
@@ -163,11 +164,14 @@ function AppRoutes() {
 
 function App() {
   return (
-    <div className="font-inter overflow-hidden">
-      <BrowserRouter>
-        <ScrollToTop />
-        <AppRoutes />
-      </BrowserRouter>
+    <div className="font-inter overflow-x-clip">
+      <MotionConfig reducedMotion="user">
+        <BrowserRouter>
+          <SmoothScroll />
+          <ScrollToTop />
+          <AppRoutes />
+        </BrowserRouter>
+      </MotionConfig>
     </div>
   );
 }

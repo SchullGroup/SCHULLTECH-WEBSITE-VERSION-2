@@ -6,6 +6,8 @@ import GCP from "../../assets/GCP1.png";
 import Salesforce from "../../assets/Salesforce1.png";
 import Oracle from "../../assets/Oracle1.png";
 import HPE from "../../assets/HPE1.png";
+import RevealText from "../../components/anim/RevealText";
+import Reveal from "../../components/anim/Reveal";
 
 function Hero() {
   return (
@@ -15,14 +17,20 @@ function Hero() {
         className=" h-[697px] pb-[25px] lg:pb-[113px]  bg-cover bg-no-repeat bg-bottom flex flex-col items-center justify-end relative"
       >
         <div className="w-[330px] md:w-fit relative z-10">
-          <h1 className="text-white text-center max-w-[720px] lg:text-6xl md:text-5xl sm:text-4xl text-3xl font-bold">
+          <RevealText
+            as="h1"
+            delay={0.5}
+            className="text-white text-center max-w-[720px] lg:text-6xl md:text-5xl sm:text-4xl text-3xl font-bold"
+          >
             We are your Digital Transformation Partner
-          </h1>
-          <p className="text-white text-center max-w-[700px] lg:text-xl pt-3 lg:pt-5 ">
-            We combine digital expertise with an in-depth knowledge of industry
-            operations to enable meaningful transformation and business process
-            modernization.
-          </p>
+          </RevealText>
+          <Reveal delay={0.8} y={30}>
+            <p className="text-white text-center max-w-[700px] lg:text-xl pt-3 lg:pt-5 ">
+              We combine digital expertise with an in-depth knowledge of
+              industry operations to enable meaningful transformation and
+              business process modernization.
+            </p>
+          </Reveal>
         </div>
         <div className="absolute w-full h-full bottom-0 top-0 righ0 left-0 bg-gradient-to-b from-[#FFFFFF00] to-[#132a7095]"></div>
       </div>
@@ -31,7 +39,11 @@ function Hero() {
           Industry Partners
         </p>
 
-        <div className="max-w-[1000px] flex mx-auto gap-[32px] justify-between">
+        <Reveal
+          stagger={0.08}
+          y={30}
+          className="max-w-[1000px] flex mx-auto gap-[32px] justify-between"
+        >
           <div className="h-[85px] self-center">
             <img className="w-full h-full object-contain" src={AWS} alt="" />
           </div>
@@ -54,7 +66,7 @@ function Hero() {
           <div className="h-[85px] self-center">
             <img className="w-full h-full object-contain" src={HPE} alt="" />
           </div>
-        </div>
+        </Reveal>
       </div>
     </section>
   );
