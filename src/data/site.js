@@ -413,6 +413,154 @@ const projects = [
       "Usage analytics for librarians",
     ],
   },
+  /* --- Mobile apps, carried over from the previous site (dev branch) --- */
+  {
+    slug: "biko",
+    name: "Biko",
+    sector: "Health",
+    cat: "mobile apps",
+    img: "/assets/img/w-biko.webp",
+    shots: ["/assets/img/w-biko-2.png", "/assets/img/w-biko-3.png"],
+    link: "https://mybiko.com",
+    blurb:
+      "A safe space that gives visibility to pregnant women who are financially vulnerable.",
+    overview:
+      "Biko is a safe space that gives visibility to pregnant women who are financially vulnerable. With Biko, they will have access to financial support, and adequate information before, during and after birth, which will lead to a direct and measurable improvement in maternal and neonatal health outcomes.",
+    challenge: [
+      "The Scale of maternal mortality in Nigeria has become so alarming that urgent calls systems to fashion out a blueprint that will attenuate this pressing challenge has brought about the Solution Biko brings. “The cases of maternal mortality can be attributed to not being able to reach the hospital. If you add those who reached the hospital and are not attending because of a deposit, they are going to be between 30 to 40 per cent. Nigeria has about 512 maternal mortalities per 100,000 births now, that’s about the worst in the world.”",
+      "Biko is a safe space that gives visibility to pregnant women who are financially vulnerable. With Biko, they will have access to financial support, and adequate information before, during and after birth, which will lead to a direct and measurable improvement in maternal and neonatal health outcomes. Biko’s mission is to connect financially vulnerable expectant mothers to sponsors and donors who are willing to support life-saving health services and improve maternal and neonatal health.",
+    ],
+    audience:
+      "Biko’s connects financially vulnerable expectant mothers to sponsors and donors who are willing to support life-saving health services and improve maternal and neonatal health.",
+    solution:
+      "With the Biko app, you can help thousands of women all over Nigeria who cannot afford hospital bills giving them hope, health and support during the most stressful time of their lives.",
+  },
+  {
+    slug: "zohbo",
+    name: "Zohbo",
+    sector: "FinTech",
+    cat: "mobile apps",
+    img: "/assets/img/w-zohbo.png",
+    shots: ["/assets/img/w-zohbo-2.png", "/assets/img/w-zohbo-3.png"],
+    blurb: "An all-in-one mobile banking app built for US immigrants.",
+    overview:
+      "Zohbo is a digital and business bank for US immigrants. Migrating to the US for school, work, or business? Zohbo gives you a USD account that will seamlessly support your banking needs on arrival at the US.",
+    challenge:
+      "US immigrants, particularly those arriving for school, work, or business ventures, face a complex and often frustrating banking experience upon arrival. Traditional banks require extensive documentation, have limited international support, and can impose high fees on new accounts. This lack of accessible and easy-to-use banking solutions can create significant financial hurdles for immigrants settling into a new life in the US.",
+    audience:
+      "Zohbo is for students, workers, entrepreneurs who are immigrants in the US, may be unfamiliar with the US banking system and its regulations and might require services like international money transfers.",
+    solution:
+      "Zohbo acts as a one-stop solution for US immigrants' banking needs, offering a user-friendly platform, simplified account opening, potentially lower fees, and features that cater to their specific circumstances.",
+  },
+  {
+    slug: "snitchit",
+    name: "SnitchIT",
+    sector: "Social Responsibility",
+    cat: "mobile apps",
+    img: "/assets/img/w-snitchit.png",
+    shots: ["/assets/img/w-snitchit-2.png", "/assets/img/w-snitchit-3.png"],
+    blurb:
+      "A community-based social responsibility app that empowers people to report and respond to emergencies, traffic, events and businesses nearby.",
+    overview:
+      "SnitchIT is a revolutionary community-based social responsibility app designed to empower individuals to report and respond to emergencies, traffic situations, events, and businesses in their vicinity. This innovative platform harnesses the collective power of its users to create a safer, more informed, and connected community. It leverages on technology to deliver real-time alerts and notifications to nearby users based on reported incidents, fostering a collective response and awareness. Through its innovative approach to social responsibility, the app empowers individuals to play an active role in creating a safer and more responsive community.",
+    challenge:
+      "There is an imperative need for a unified and efficient system to address emergencies, disseminate critical information about traffic situations, local events, and businesses, there arises a necessity for a community-based social responsibility app like SnitchIT. This platform is designed to bridge the gap between individuals and their immediate surroundings, empowering them to report and respond swiftly to emergencies, share real-time traffic updates, contribute to local event awareness, and support businesses within their vicinity. The need for a cohesive and accessible tool that harnesses the collective awareness and engagement of a community is evident, aiming to create a safer, well-informed, and interconnected environment for all.",
+    features: [
+      "Real time reports of traffic, accidents, fire incidents, robbery in your community.",
+      "Send SOS alert to your loved ones incase of an emergency and nearby users of the app.",
+      "Access to maps, events and business nearby.",
+      "Share your journey with family and friends.",
+    ],
+    audience:
+      "Residents and individuals residing in specific neighbourhoods or localities interested in contributing to the safety and awareness of their immediate surroundings. And sharing with others the delights of their community.",
+    solution: [
+      "Immediate Emergency Reporting",
+      "Real-time Traffic Updates",
+      "Community Event Reporting",
+      "Promotion of open access principles",
+      "Support for Local Initiatives",
+    ],
+  },
+  /* --- Websites, carried over from the previous site (dev branch) --- */
+  {
+    slug: "blue-economy",
+    name: "Blue Economy",
+    sector: "Government",
+    cat: "websites",
+    img: "/assets/img/w-blue-economy.png",
+    shots: ["/assets/img/w-blue-economy-2.png", "/assets/img/w-blue-economy-3.png"],
+    link: "https://fmmbe.gov.ng/",
+    blurb:
+      "The official website of the Ministry of Marine and Blue Economy, Nigeria.",
+    overview:
+      "Blue Economy Investment portal is a digital platform created for citizens & individuals to gain an overview of the diverse investment opportunities available in Nigeria's marine and blue economy. From fisheries and aquaculture to maritime infrastructure, explore sectors ripe for investment.",
+    challenge:
+      "Many citizens and potential investors lack awareness of the diverse investment opportunities within Nigeria's Blue Economy. Existing sectors like fisheries, aquaculture, and maritime transport are not well understood from an investment perspective. There is also a problem of scattered and fragmented information across various sources makes it difficult for individuals to research and compare investment options in the Blue Economy.",
+    audience:
+      "This portal is for Nigerians interested in learning more about and potentially investing in the Blue Economy. This could encompass individuals with some savings or looking for alternative investment opportunities beyond traditional options, and experienced investors seeking new ventures or those with a specific interest in the marine and ocean resource sector.",
+    solution:
+      "The portal offers detailed information on each sector within the Blue Economy, explaining its investment potential, growth prospects, and relevant data. This empowers users to make informed investment. There is also access to clear information on regulations, investment processes, and potential risks associated with different Blue Economy investment options. This reduces uncertainty and encourages investment participation.",
+  },
+  /* Website builds without a case study: the card opens the live site (`url`). */
+  {
+    slug: "uscexperts",
+    name: "USC Experts",
+    sector: "Education",
+    cat: "websites",
+    img: "/assets/img/w-uscexperts.webp",
+    url: "https://uscexperts.com",
+    blurb:
+      "US College Experts provides personalized support and guidance to students and their families throughout the college application process.",
+  },
+  {
+    slug: "global-harvest-church",
+    name: "Global Harvest Church",
+    sector: "Church",
+    cat: "websites",
+    img: "/assets/img/w-global-harvest.webp",
+    url: "https://gharvest.us",
+    blurb: "The official website of Global Harvest Church, Maryland, U.S.A.",
+  },
+  {
+    slug: "nead-it-solutions",
+    name: "Nead IT Solutions",
+    sector: "Career Services",
+    cat: "websites",
+    img: "/assets/img/w-nead-it.webp",
+    url: "https://neaditsolutions.com",
+    blurb:
+      "The official website of Nead IT Solutions, providing support to people to achieve their career goals.",
+  },
+  {
+    slug: "doxan-tech",
+    name: "Doxan Tech",
+    sector: "Technology",
+    cat: "websites",
+    img: "/assets/img/w-doxan-tech.webp",
+    url: "https://doxantech.com",
+    blurb: "The official website of Doxan Technologies.",
+  },
+  {
+    slug: "hadexx-solutions",
+    name: "Hadexx Solutions",
+    sector: "Technology",
+    cat: "websites",
+    img: "/assets/img/w-hadexx.webp",
+    url: "https://hadexxsolutions.com",
+    blurb:
+      "The official website of Hadexx Solutions, an innovative solutions provider.",
+  },
+];
+
+/* Project categories: the portfolio filters and the case-study tags.
+   A project's `cat` lists the keys that apply, e.g. "web apps websites". */
+/* Projects with a written case study get their own page; the rest link out. */
+const caseStudies = projects.filter((p) => p.overview);
+
+const categories = [
+  ["web apps", "Web Apps"],
+  ["mobile apps", "Mobile Apps"],
+  ["websites", "Websites"],
 ];
 
 /* ------------------------------ Supporting -------------------------------- */
@@ -664,6 +812,8 @@ export {
   nav,
   services,
   projects,
+  caseStudies,
+  categories,
   partners,
   clients,
   team,

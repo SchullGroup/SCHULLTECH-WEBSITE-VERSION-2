@@ -8,7 +8,7 @@ import Contact from './Pages/Contact';
 import ServicePage from './Pages/ServicePage';
 import CaseStudy from './Pages/CaseStudy';
 import NotFound from './Pages/NotFound';
-import { projects, services } from './data/site';
+import { caseStudies, services } from './data/site';
 
 /* URLs from the previous site that moved or no longer have their own page.
    Kept so existing links and search results still land somewhere useful. */
@@ -17,10 +17,6 @@ const REDIRECTS = {
   project: '/portfolio',
   'cloud-solutions': '/cloud-computing',
   kuhnu: '/khunu',
-  biko: '/portfolio',
-  snitchit: '/portfolio',
-  zohbo: '/portfolio',
-  'blue-economy': '/portfolio',
   approvehr: '/portfolio',
   freightoval: '/portfolio',
 };
@@ -38,7 +34,7 @@ export default function App() {
           {services.map((s) => (
             <Route key={s.slug} path={s.slug} element={<ServicePage s={s} />} />
           ))}
-          {projects.map((p) => (
+          {caseStudies.map((p) => (
             <Route key={p.slug} path={p.slug} element={<CaseStudy p={p} />} />
           ))}
           {Object.entries(REDIRECTS).map(([from, to]) => (

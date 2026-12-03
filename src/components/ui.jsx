@@ -197,16 +197,23 @@ export const TeamGrid = ({ team, eager = false }) => (
   </div>
 );
 
+/* Project card. Opens the case study, or — for a project without one —
+   the live site in a new tab. */
 export const CaseCard = ({ p, eager = false, hidden = false }) => (
-  <Link className={`case${hidden ? ' is-hidden' : ''}`} to={`/${p.slug}`} data-cat={p.cat} data-reveal="">
+  <SmartLink
+    className={`case${hidden ? ' is-hidden' : ''}`}
+    href={p.overview ? `/${p.slug}` : p.url}
+    data-cat={p.cat}
+    data-reveal=""
+  >
     <div className="case__img">
       <Img src={p.img} alt={p.name} eager={eager} />
       <span className="case__tag">{p.sector}</span>
-      <span className="case__view">View details <Arrow /></span>
+      <span className="case__view">{p.overview ? 'View details' : 'Visit website'} <Arrow /></span>
     </div>
     <h3 className="case__t">{p.name}</h3>
     <p className="case__d">{p.blurb}</p>
-  </Link>
+  </SmartLink>
 );
 
 /* Section heading: label + title on the left, lead + optional link on the right. */

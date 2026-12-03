@@ -6,12 +6,7 @@ import {
   Btn, CaseCard, Head, LogoSection, Metrics, PageHead,
 } from '../components/ui';
 
-const FILTERS = [
-  ['all', 'All work'],
-  ['web apps', 'Web Apps'],
-  ['mobile apps', 'Mobile Apps'],
-  ['websites', 'Websites'],
-];
+const FILTERS = [['all', 'All work'], ...d.categories];
 
 const matches = (p, f) => f === 'all' || p.cat.includes(f);
 

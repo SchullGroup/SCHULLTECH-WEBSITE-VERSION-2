@@ -5,11 +5,15 @@ import {
   ALink, Banner, Btn, CaseCard, Head, Img, Label, PageHead, size,
 } from '../components/ui';
 
-/* One template for all seven case studies. */
+/* Text fields may be a single paragraph or several (an array). */
+const paras = (t) => (Array.isArray(t) ? t : [t]).map((x) => <p key={x}>{x}</p>);
+
+/* One template for every case study. Optional fields: `link` (live site),
+   `features` (a list), and `solution` as either a list or a paragraph. */
 export default function CaseStudy({ p }) {
   useMeta(`${p.name} — Case Study`, p.blurb);
-  const others = d.projects.filter((o) => o.slug !== p.slug).slice(0, 3);
-  const cats = [...new Set(p.cat.split(' '))].filter(Boolean);
+  const others = d.caseStudies.filter((o) => o.slug !== p.slug).slice(0, 3);
+  const cats = d.categories.filter(([key]) => p.cat.includes(key)).map(([, label]) => label);
 
   return (
     <>
@@ -37,13 +41,21 @@ export default function CaseStudy({ p }) {
           <div className="split split--prose">
             <div className="prose" data-reveal="">
               <Label>Project overview</Label>
-              <p>{p.overview}</p>
+              {paras(p.overview)}
               <h3>The challenge</h3>
-              <p>{p.challenge}</p>
+              {paras(p.challenge)}
+              {p.features && (
+                <>
+                  <h3>Core features</h3>
+                  <ul>{p.features.map((f) => <li key={f}><span>{f}</span></li>)}</ul>
+                </>
+              )}
               <h3>Targeted audience</h3>
-              <p>{p.audience}</p>
+              {paras(p.audience)}
               <h3>The solution</h3>
-              <ul>{p.solution.map((s) => <li key={s}><span>{s}</span></li>)}</ul>
+              {Array.isArray(p.solution)
+                ? <ul>{p.solution.map((s) => <li key={s}><span>{s}</span></li>)}</ul>
+                : paras(p.solution)}
             </div>
             <aside>
               <div className="aside" data-reveal="">
@@ -55,6 +67,7 @@ export default function CaseStudy({ p }) {
                   <div><dt>Delivery</dt><dd>Agile, two-week increments</dd></div>
                 </dl>
                 <Btn href="/contact">Book a consultation</Btn>
+                {p.link && <Btn href={p.link} mod="btn--line">Visit website</Btn>}
               </div>
             </aside>
           </div>

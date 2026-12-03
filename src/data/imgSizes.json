@@ -151,6 +151,10 @@
     "w": 472,
     "h": 610
   },
+  "/assets/img/t-tochi.jpeg": {
+    "h": 800,
+    "w": 800
+  },
   "/assets/img/t-uyanna.png": {
     "w": 440,
     "h": 611
@@ -166,6 +170,30 @@
   "/assets/img/w-banksla.png": {
     "w": 453,
     "h": 408
+  },
+  "/assets/img/w-biko-2.png": {
+    "w": 928,
+    "h": 554
+  },
+  "/assets/img/w-biko-3.png": {
+    "w": 367,
+    "h": 240
+  },
+  "/assets/img/w-biko.webp": {
+    "w": 1400,
+    "h": 1221
+  },
+  "/assets/img/w-blue-economy-2.png": {
+    "w": 1072,
+    "h": 859
+  },
+  "/assets/img/w-blue-economy-3.png": {
+    "w": 1810,
+    "h": 1303
+  },
+  "/assets/img/w-blue-economy.png": {
+    "w": 1350,
+    "h": 822
   },
   "/assets/img/w-carbon-afrique-2.png": {
     "w": 1380,
@@ -191,6 +219,10 @@
     "w": 2585,
     "h": 1288
   },
+  "/assets/img/w-doxan-tech.webp": {
+    "w": 900,
+    "h": 757
+  },
   "/assets/img/w-geans-edge-2.png": {
     "w": 1140,
     "h": 695
@@ -203,6 +235,14 @@
     "w": 1287,
     "h": 859
   },
+  "/assets/img/w-global-harvest.webp": {
+    "w": 900,
+    "h": 815
+  },
+  "/assets/img/w-hadexx.webp": {
+    "w": 900,
+    "h": 811
+  },
   "/assets/img/w-khunu-2.png": {
     "w": 855,
     "h": 516
@@ -214,6 +254,10 @@
   "/assets/img/w-khunu.png": {
     "w": 1812,
     "h": 1632
+  },
+  "/assets/img/w-nead-it.webp": {
+    "w": 900,
+    "h": 813
   },
   "/assets/img/w-prepsity-2.png": {
     "w": 1347,
@@ -238,6 +282,34 @@
   "/assets/img/w-schull-io.png": {
     "w": 1812,
     "h": 1632
+  },
+  "/assets/img/w-snitchit-2.png": {
+    "w": 230,
+    "h": 466
+  },
+  "/assets/img/w-snitchit-3.png": {
+    "w": 231,
+    "h": 466
+  },
+  "/assets/img/w-snitchit.png": {
+    "w": 972,
+    "h": 721
+  },
+  "/assets/img/w-uscexperts.webp": {
+    "w": 900,
+    "h": 828
+  },
+  "/assets/img/w-zohbo-2.png": {
+    "w": 1808,
+    "h": 1350
+  },
+  "/assets/img/w-zohbo-3.png": {
+    "w": 1084,
+    "h": 1175
+  },
+  "/assets/img/w-zohbo.png": {
+    "w": 1892,
+    "h": 1262
   },
   "/assets/img/who-we-are.png": {
     "w": 523,
