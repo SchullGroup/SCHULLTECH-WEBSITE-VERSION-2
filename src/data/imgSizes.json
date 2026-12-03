@@ -1,0 +1,246 @@
+{
+  "/assets/img/book.png": {
+    "w": 640,
+    "h": 355
+  },
+  "/assets/img/c-accelerex.png": {
+    "w": 540,
+    "h": 123
+  },
+  "/assets/img/c-coat.png": {
+    "w": 310,
+    "h": 310
+  },
+  "/assets/img/c-crfn.png": {
+    "w": 236,
+    "h": 272
+  },
+  "/assets/img/c-grant.png": {
+    "w": 617,
+    "h": 116
+  },
+  "/assets/img/c-itex.png": {
+    "w": 334,
+    "h": 83
+  },
+  "/assets/img/c-klover.png": {
+    "w": 474,
+    "h": 156
+  },
+  "/assets/img/c-kwerty.png": {
+    "w": 439,
+    "h": 102
+  },
+  "/assets/img/c-marine.png": {
+    "w": 302,
+    "h": 302
+  },
+  "/assets/img/c-navy.png": {
+    "w": 319,
+    "h": 188
+  },
+  "/assets/img/c-nnpc.png": {
+    "w": 561,
+    "h": 331
+  },
+  "/assets/img/c-quest.png": {
+    "w": 319,
+    "h": 130
+  },
+  "/assets/img/c-regent.png": {
+    "w": 409,
+    "h": 125
+  },
+  "/assets/img/c-sabre.png": {
+    "w": 446,
+    "h": 123
+  },
+  "/assets/img/c-vomoz.png": {
+    "w": 248,
+    "h": 249
+  },
+  "/assets/img/cta-poster.jpg": {
+    "h": 1408,
+    "w": 1600
+  },
+  "/assets/img/help-bg.png": {
+    "w": 1280,
+    "h": 293
+  },
+  "/assets/img/hero-poster.jpg": {
+    "h": 1202,
+    "w": 1366
+  },
+  "/assets/img/hero.png": {
+    "w": 1280,
+    "h": 696
+  },
+  "/assets/img/intro-poster.jpg": {
+    "h": 360,
+    "w": 640
+  },
+  "/assets/img/logo.png": {
+    "w": 692,
+    "h": 122
+  },
+  "/assets/img/p-aws.png": {
+    "w": 270,
+    "h": 78
+  },
+  "/assets/img/p-gcp.png": {
+    "w": 368,
+    "h": 93
+  },
+  "/assets/img/p-hpe.png": {
+    "w": 250,
+    "h": 108
+  },
+  "/assets/img/p-oracle.png": {
+    "w": 264,
+    "h": 37
+  },
+  "/assets/img/p-salesforce.png": {
+    "w": 363,
+    "h": 255
+  },
+  "/assets/img/s-cloud.png": {
+    "w": 186,
+    "h": 186
+  },
+  "/assets/img/s-erp.png": {
+    "w": 467,
+    "h": 396
+  },
+  "/assets/img/s-software.png": {
+    "w": 1812,
+    "h": 1632
+  },
+  "/assets/img/t-barakat.png": {
+    "w": 473,
+    "h": 610
+  },
+  "/assets/img/t-ebun.png": {
+    "w": 472,
+    "h": 611
+  },
+  "/assets/img/t-funmi.png": {
+    "w": 472,
+    "h": 611
+  },
+  "/assets/img/t-kenny.jpg": {
+    "h": 1600,
+    "w": 1489
+  },
+  "/assets/img/t-michael.png": {
+    "w": 551,
+    "h": 720
+  },
+  "/assets/img/t-miracle.png": {
+    "w": 472,
+    "h": 610
+  },
+  "/assets/img/t-olamide.png": {
+    "w": 472,
+    "h": 611
+  },
+  "/assets/img/t-sampson.png": {
+    "w": 472,
+    "h": 590
+  },
+  "/assets/img/t-seye.png": {
+    "w": 472,
+    "h": 610
+  },
+  "/assets/img/t-uyanna.png": {
+    "w": 440,
+    "h": 611
+  },
+  "/assets/img/w-banksla-2.png": {
+    "w": 928,
+    "h": 554
+  },
+  "/assets/img/w-banksla-3.png": {
+    "w": 449,
+    "h": 775
+  },
+  "/assets/img/w-banksla.png": {
+    "w": 453,
+    "h": 408
+  },
+  "/assets/img/w-carbon-afrique-2.png": {
+    "w": 1380,
+    "h": 874
+  },
+  "/assets/img/w-carbon-afrique-3.png": {
+    "w": 1782,
+    "h": 952
+  },
+  "/assets/img/w-carbon-afrique.png": {
+    "w": 1782,
+    "h": 952
+  },
+  "/assets/img/w-cloud-paddie-2.png": {
+    "w": 1200,
+    "h": 796
+  },
+  "/assets/img/w-cloud-paddie-3.png": {
+    "w": 4484,
+    "h": 2240
+  },
+  "/assets/img/w-cloud-paddie.png": {
+    "w": 2585,
+    "h": 1288
+  },
+  "/assets/img/w-geans-edge-2.png": {
+    "w": 1140,
+    "h": 695
+  },
+  "/assets/img/w-geans-edge-3.png": {
+    "w": 1287,
+    "h": 859
+  },
+  "/assets/img/w-geans-edge.png": {
+    "w": 1287,
+    "h": 859
+  },
+  "/assets/img/w-khunu-2.png": {
+    "w": 855,
+    "h": 516
+  },
+  "/assets/img/w-khunu-3.png": {
+    "w": 960,
+    "h": 742
+  },
+  "/assets/img/w-khunu.png": {
+    "w": 1812,
+    "h": 1632
+  },
+  "/assets/img/w-prepsity-2.png": {
+    "w": 1347,
+    "h": 820
+  },
+  "/assets/img/w-prepsity-3.png": {
+    "w": 992,
+    "h": 558
+  },
+  "/assets/img/w-prepsity.png": {
+    "w": 1230,
+    "h": 1260
+  },
+  "/assets/img/w-schull-io-2.png": {
+    "w": 685,
+    "h": 368
+  },
+  "/assets/img/w-schull-io-3.png": {
+    "w": 773,
+    "h": 557
+  },
+  "/assets/img/w-schull-io.png": {
+    "w": 1812,
+    "h": 1632
+  },
+  "/assets/img/who-we-are.png": {
+    "w": 523,
+    "h": 457
+  }
+}

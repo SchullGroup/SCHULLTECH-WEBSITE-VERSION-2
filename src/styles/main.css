@@ -1,0 +1,464 @@
+/* ==========================================================================
+   SchullTech — Design System
+   Monochrome + brand navy. Flat colour only, no gradients anywhere.
+   Structure follows the Elvon case study; palette and assets are SchullTech's.
+   ========================================================================== */
+
+:root{
+  /* --- Surfaces: flat, no gradients --- */
+  --white:#FFFFFF;
+  --surface:#F5F5F6;          /* light panel */
+  --surface-2:#EDEDEF;        /* light panel, one step down */
+
+  /* --- Ink --- */
+  --ink:#0E0E10;              /* headings, primary text */
+  --ink-2:#575757;            /* body copy */
+  --ink-3:#8E8E93;            /* secondary */
+  --ink-4:#C2C2C2;            /* muted labels, disabled */
+
+  /* --- Brand (SchullTech navy) --- */
+  --navy:#03228F;
+  --navy-600:#042BB3;
+  --navy-700:#021A6E;
+  --navy-900:#01103F;
+  --blue-bright:#2F6BFF;   /* marks on dark — navy disappears against ink */
+  --btn:#0D2289;           /* primary button, rgb(13 34 137) */
+  --btn-hover:#D5413C;     /* primary button hover, rgb(213 65 60) */
+
+  /* --- Rules / hairlines --- */
+  --rule:rgba(14,14,16,.12);
+  --rule-soft:rgba(14,14,16,.07);
+  --rule-dark:rgba(255,255,255,.16);
+  --rule-dark-soft:rgba(255,255,255,.09);
+
+  /* --- Glass ---
+     Only used where content actually passes behind: the stuck nav, the
+     sticky filter bar, pills over imagery, the drawer. On a plain white
+     panel a blur has nothing to work with, so it is not used there. */
+  --glass:rgba(255,255,255,.62);
+  --glass-strong:rgba(255,255,255,.82);
+  --glass-dark:rgba(20,20,22,.58);
+  --glass-line:rgba(255,255,255,.55);
+  --glass-blur:blur(20px) saturate(180%);
+  --nav-h:70px;
+
+  /* --- Radii --- */
+  --r-xs:4px;
+  --r-sm:8px;
+  --r-md:12px;
+  --r-lg:16px;
+  --r-xl:24px;
+  --r-pill:999px;
+
+  /* --- Spacing scale (use these, not ad-hoc values) --- */
+  --s1:4px;  --s2:8px;   --s3:12px;  --s4:16px;  --s5:20px;
+  --s6:24px; --s7:32px;  --s8:40px;  --s9:48px;  --s10:64px;
+  --s11:80px; --s12:104px; --s13:130px;
+
+  /* --- Layout --- */
+  --max:1392px;
+  --gutter:clamp(20px,4vw,48px);
+  --section:clamp(72px,9vw,130px);
+  --section-sm:clamp(48px,6vw,80px);
+
+  /* --- Type --- */
+  --font:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --mono:var(--font);
+
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0;padding:0}
+
+html{
+  -webkit-text-size-adjust:100%;
+  scroll-behavior:smooth;
+  scroll-padding-top:120px;
+}
+
+body{
+  font-family:var(--font);
+  background:var(--white);
+  color:var(--ink);
+  font-size:16px;
+  line-height:1.5;
+  font-weight:400;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  overflow-x:hidden;
+}
+
+img,svg,video,canvas,picture{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+ul,ol{list-style:none}
+input,textarea,select{font:inherit;color:inherit}
+::selection{background:var(--navy);color:#fff}
+
+/* ============================== Typography =============================== */
+
+h1,h2,h3,h4,h5{font-family:var(--font);font-weight:500;line-height:1.05;letter-spacing:-.03em}
+
+/* Display scale — tracking and leading eased for Inter, which is narrower than the Poppins it replaced */
+.d1{font-size:clamp(2.1875rem,4.88vw,3.625rem);line-height:1.04;letter-spacing:-.035em;font-weight:400}
+.d2{font-size:clamp(1.8125rem,3.68vw,2.8125rem);line-height:1.08;letter-spacing:-.03em;font-weight:500}
+.d3{font-size:clamp(1.375rem,2.24vw,1.8125rem);line-height:1.1;letter-spacing:-.025em;font-weight:500}
+.d4{font-size:clamp(1rem,1.34vw,1.125rem);line-height:1.1;letter-spacing:-.024em;font-weight:500}
+.d5{font-size:0.875rem;line-height:1.4;letter-spacing:-.012em;font-weight:600}
+
+/* Line-height follows the reference: 16px body sits at 1.4, small text at 1.2,
+   24px intro copy at 1.1. Looser than this and the blocks lose their shape. */
+.lead{
+  font-size:clamp(0.875rem,1.06vw,1rem);
+  line-height:1.4;
+  color:var(--ink-2);
+  letter-spacing:-.005em;
+  max-width:60ch;
+}
+.lead-lg{
+  font-size:clamp(1rem,1.34vw,1.25rem);
+  line-height:1.1;
+  letter-spacing:-.022em;
+  color:var(--ink-2);
+  max-width:48ch;
+}
+.body{font-size:0.875rem;line-height:1.4;color:var(--ink-2)}
+.small{font-size:0.8125rem;line-height:1.2;color:var(--ink-3)}
+.muted{color:var(--ink-3)}
+.on-dark .muted,.dark .muted{color:rgba(255,255,255,.55)}
+
+/* Mono label — the Elvon signature */
+.label{
+  font-family:var(--mono);
+  font-size:0.75rem;
+  font-weight:400;
+  text-transform:uppercase;
+  letter-spacing:.01em;
+  color:var(--ink-3);
+  display:inline-flex;
+  align-items:center;
+  gap:var(--s2);
+  line-height:1.2;
+}
+.label::before{
+  content:"";
+  width:7px;height:7px;
+  border-radius:2px;
+  background:var(--btn);
+  flex:0 0 7px;
+}
+.label--plain::before{display:none}
+.label--num{color:var(--ink-4)}
+.label--num::before{display:none}
+.dark .label{color:rgba(255,255,255,.6)}
+.dark .label::before{background:#fff}
+
+/* The marked word — a brand-blue block behind headline words. */
+.mark{
+  display:inline-block;
+  background:var(--navy);
+  color:#fff;
+  padding:.06em .26em .16em;
+  border-radius:18px;
+  letter-spacing:-.03em;
+}
+.mark--outline{
+  background:transparent;
+  color:var(--ink);
+  box-shadow:inset 0 0 0 1.5px var(--rule);
+}
+.dark .mark--outline{color:#fff;box-shadow:inset 0 0 0 1.5px var(--rule-dark)}
+.mark--ink{background:var(--ink);color:#fff}
+/* On the blue bands a blue block would vanish, so marks invert:
+   a white block with brand-blue type. */
+.dark .mark,
+.cta .mark{background:#fff;color:var(--btn)}
+
+/* ---- Fused marks -------------------------------------------------------
+   Marks on neighbouring lines merge into one continuous shape with a
+   concave fillet where they meet, as in the reference. Two identical
+   layers: a blurred/thresholded backdrop carrying only the blocks, and the
+   real text on top. Both reflow together, so it stays responsive. */
+.fuse{position:relative;isolation:isolate}
+.fuse__bg{
+  position:absolute;inset:0;z-index:0;
+  filter:url(#fuse);
+  color:transparent;
+  pointer-events:none;
+  user-select:none;-webkit-user-select:none;
+}
+.fuse__bg .mark{background:var(--ink);color:transparent}
+.fuse__fg{position:relative;z-index:1}
+.fuse__fg .mark{background:transparent;color:#fff}
+.svg-defs{position:absolute;width:0;height:0;overflow:hidden}
+
+/* ================================ Layout ================================= */
+
+.wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:var(--gutter)}
+.section{padding-block:var(--section);position:relative}
+.section--sm{padding-block:var(--section-sm)}
+.section--top0{padding-top:0}
+.section--bot0{padding-bottom:0}
+
+/* Dark block — solid navy or ink, no gradient */
+.dark{background:var(--btn);color:#fff}   /* feature bands use the brand blue */
+.dark .lead,.dark .body,.dark .small{color:rgba(255,255,255,.62)}
+.dark .d1,.dark .d2,.dark .d3,.dark .d4{color:#fff}
+
+/* Section header: label + title left, supporting text right */
+.head{
+  display:grid;
+  grid-template-columns:minmax(0,1.05fr) minmax(0,.85fr);
+  gap:var(--s8) var(--s10);
+  align-items:end;
+  padding-bottom:var(--s10);
+}
+.head__l{display:grid;gap:var(--s6);align-content:start;justify-items:start}
+.head__r{display:grid;gap:var(--s6);align-content:end;justify-items:start}
+.head--stack{grid-template-columns:1fr}
+.head--center{grid-template-columns:1fr;justify-items:center;text-align:center}
+.head--center .head__l{justify-items:center}
+.head--center .lead{margin-inline:auto}
+
+/* Hairline rules — structural, used liberally like the reference */
+.rule{height:1px;background:var(--rule);border:0;width:100%}
+.dark .rule{background:var(--rule-dark)}
+
+/* Bordered grid: cells separated by shared hairlines, never double */
+.cells{
+  display:grid;
+  border-top:1px solid var(--rule);
+  border-left:1px solid var(--rule);
+}
+.cells > *{
+  border-right:1px solid var(--rule);
+  border-bottom:1px solid var(--rule);
+  padding:var(--s9) var(--s7);
+  min-width:0;
+}
+.cells--2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cells--3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cells--4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.dark .cells{border-color:var(--rule-dark)}
+.dark .cells > *{border-color:var(--rule-dark)}
+
+/* Plain grids */
+.grid{display:grid;gap:var(--g,var(--s6))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+
+.split{display:grid;gap:var(--s10);grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+.split--center{align-items:center}
+.split--wide-l{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr)}
+.split--wide-r{grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr)}
+.split--prose{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr)}
+
+.stack{display:grid;gap:var(--s6);align-content:start;justify-items:start}
+.stack--tight{gap:var(--s4)}
+.stack--loose{gap:var(--s8)}
+
+/* =============================== Buttons ================================= */
+
+.btn{
+  position:relative;
+  display:inline-flex;align-items:center;gap:var(--s3);
+  padding:14px 22px;
+  border-radius:var(--r-pill);
+  font-family:var(--mono);
+  font-size:0.8125rem;font-weight:600;
+  text-transform:uppercase;letter-spacing:.02em;
+  line-height:1;
+  background:var(--btn);color:#fff;
+  border:1px solid var(--btn);
+  overflow:hidden;
+  transition:background .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease);
+  white-space:nowrap;
+}
+.btn span{position:relative;z-index:1}
+.btn svg{position:relative;z-index:1;width:13px;height:13px;flex:0 0 13px;transition:transform .4s var(--ease)}
+.btn:hover{background:var(--btn-hover);border-color:var(--btn-hover)}
+.btn:hover svg{transform:translateX(3px)}
+.btn:active{transform:translateY(1px)}
+
+.btn--navy{background:var(--navy);border-color:var(--navy)}
+.btn--navy:hover{background:var(--ink);border-color:var(--ink)}
+
+.btn--line{background:transparent;color:var(--ink);border-color:var(--rule)}
+.btn--line:hover{background:transparent;color:var(--ink);border-color:var(--btn)}
+
+.dark .btn{background:#fff;color:var(--ink);border-color:#fff}
+.dark .btn:hover{background:var(--btn-hover);color:#fff;border-color:var(--btn-hover)}
+.dark .btn--line{background:transparent;color:#fff;border-color:var(--rule-dark)}
+.dark .btn--line:hover{background:#fff;color:var(--ink);border-color:#fff}
+
+.btn--sm{padding:11px 18px;font-size:0.75rem}
+.btns{display:flex;flex-wrap:wrap;gap:var(--s3);align-items:center}
+
+/* Inline arrow link */
+.alink{
+  display:inline-flex;align-items:center;gap:var(--s2);
+  font-family:var(--mono);font-size:0.75rem;font-weight:500;
+  text-transform:uppercase;letter-spacing:.02em;
+  color:var(--ink);
+  transition:color .25s ease,gap .3s var(--ease);
+}
+.alink svg{width:12px;height:12px;transition:transform .35s var(--ease)}
+.alink:hover{color:var(--navy);gap:var(--s3)}
+.alink:hover svg{transform:translateX(2px)}
+.dark .alink{color:#fff}
+.dark .alink:hover{color:#fff;opacity:.72}
+
+/* ============================== Navigation =============================== */
+
+.nav{
+  position:sticky;top:0;z-index:100;
+  background:var(--white);
+  border-bottom:1px solid var(--rule-soft);
+  transition:background .4s var(--ease),backdrop-filter .4s var(--ease),
+             border-color .4s var(--ease),box-shadow .4s var(--ease);
+}
+/* Frosts once the page moves under it */
+.nav.is-stuck{
+  background:var(--glass);
+  backdrop-filter:var(--glass-blur);
+  -webkit-backdrop-filter:var(--glass-blur);
+  border-bottom-color:var(--rule);
+  box-shadow:0 1px 0 rgba(14,14,16,.04),0 12px 32px -26px rgba(14,14,16,.55);
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .nav.is-stuck{background:rgba(255,255,255,.96)}
+}
+.nav__inner{
+  max-width:var(--max);margin-inline:auto;
+  padding:var(--s5) var(--gutter);
+  display:flex;align-items:center;justify-content:space-between;gap:var(--s6);
+}
+
+.brand{display:inline-flex;align-items:center;gap:var(--s3);flex:0 0 auto}
+.brand img{height:32px;width:auto}
+.brand__txt{
+  font-family:var(--font);font-weight:600;
+  font-size:0.9375rem;letter-spacing:-.045em;color:var(--ink);
+}
+.brand__txt b{font-weight:600;color:var(--navy)}
+
+.nav__links{display:flex;align-items:center;gap:var(--s6)}
+.nav__link{
+  position:relative;
+  padding:6px 0;
+  font-family:var(--font);font-size:0.9375rem;font-weight:500;
+  letter-spacing:-.01em;
+  color:var(--ink-2);
+  transition:color .2s ease;
+  white-space:nowrap;
+}
+/* A rule underneath, not a filled box */
+.nav__link::after{
+  content:"";
+  position:absolute;left:0;right:0;bottom:0;
+  height:1.5px;
+  background:var(--ink);
+  transform:scaleX(0);transform-origin:0 50%;
+  transition:transform .35s var(--ease);
+}
+.nav__link:hover{color:var(--ink)}
+.nav__link:hover::after{transform:scaleX(1)}
+.nav__link.is-active{color:var(--ink)}
+.nav__link.is-active::after{transform:scaleX(1)}
+
+.nav__right{display:flex;align-items:center;gap:var(--s3);flex:0 0 auto}
+
+.burger{
+  display:none;align-items:center;gap:var(--s2);
+  padding:11px 16px;border:1px solid var(--rule);border-radius:var(--r-pill);
+  font-family:var(--mono);font-size:0.75rem;text-transform:uppercase;letter-spacing:.02em;
+}
+.burger i{display:block;width:14px;height:1.5px;background:var(--ink);transition:transform .35s var(--ease),opacity .2s}
+.burger u{display:grid;gap:3px;text-decoration:none}
+body.menu-open .burger i:nth-child(1){transform:translateY(4.5px) rotate(45deg)}
+body.menu-open .burger i:nth-child(2){opacity:0}
+body.menu-open .burger i:nth-child(3){transform:translateY(-4.5px) rotate(-45deg)}
+
+.drawer{
+  position:fixed;inset:0;z-index:99;
+  background:var(--glass-strong);
+  backdrop-filter:var(--glass-blur);
+  -webkit-backdrop-filter:var(--glass-blur);
+  padding:calc(var(--s13) + 20px) var(--gutter) var(--s9);
+  display:flex;flex-direction:column;justify-content:space-between;gap:var(--s9);
+  opacity:0;visibility:hidden;transform:translateY(-8px);
+  transition:opacity .35s var(--ease),transform .4s var(--ease),visibility 0s .35s;
+  overflow:auto;
+}
+body.menu-open .drawer{opacity:1;visibility:visible;transform:none;transition:opacity .35s var(--ease),transform .4s var(--ease)}
+.drawer__links{display:grid;border-top:1px solid var(--rule)}
+.drawer__link{
+  display:flex;align-items:baseline;justify-content:space-between;gap:var(--s5);
+  padding:var(--s5) 0;
+  border-bottom:1px solid var(--rule);
+  font-size:clamp(1.25rem,5.12vw,1.8125rem);font-weight:500;letter-spacing:-.042em;line-height:1;
+}
+.drawer__link em{font-family:var(--mono);font-size:0.75rem;font-style:normal;color:var(--ink-4);letter-spacing:.04em}
+.drawer__link.is-active{color:var(--navy)}
+.drawer__foot{display:grid;gap:var(--s2);font-size:0.875rem;color:var(--ink-2)}
+.drawer__foot a:hover{color:var(--navy)}
+
+/* Scroll progress — solid navy, no gradient */
+.progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:120;pointer-events:none}
+.progress__bar{height:100%;width:100%;background:var(--navy);transform:scaleX(0);transform-origin:0 50%}
+
+/* ============================== Duotone ================================== */
+/* Recolours imagery to the SchullTech navy ramp so photography from many
+   sources reads as one system. Two strengths:
+   .duo        — navy-hued monochrome, full tonal range, faces stay readable.
+   .duo--deep  — navy multiplied into the image for dark display bands. */
+
+.duo{position:relative;background:var(--surface);isolation:isolate;overflow:hidden}
+.duo > img{
+  width:100%;height:100%;object-fit:cover;
+  filter:grayscale(1) contrast(1.04);
+  transition:filter .5s var(--ease);
+}
+/* Monochrome at rest, full colour on hover */
+.duo--live:hover > img,
+a:hover > .duo--live > img,
+.case:hover .duo--live > img{filter:grayscale(0) contrast(1)}
+
+/* Deep: for dark bands that need to carry white text */
+.duo--deep{background:var(--ink)}
+.duo--deep > img{filter:grayscale(1) contrast(1.18);mix-blend-mode:multiply}
+
+/* ================================ Motion ================================= */
+
+[data-reveal]{
+  opacity:0;transform:translateY(16px);
+  transition:opacity .4s var(--ease),transform .45s var(--ease);
+  transition-delay:var(--d,0ms);
+  will-change:opacity,transform;
+}
+[data-reveal].in{opacity:1;transform:none}
+[data-reveal="fade"]{transform:none}
+[data-reveal="clip"]{
+  opacity:1;transform:none;clip-path:inset(0 0 100% 0);
+  transition:clip-path .55s var(--ease);transition-delay:var(--d,0ms);
+}
+[data-reveal="clip"].in{clip-path:inset(0 0 0 0)}
+
+/* Line-by-line headline reveal */
+.lines{display:block}
+.lines .ln{display:block;overflow:hidden}
+.lines .ln > span{
+  display:block;transform:translateY(102%);
+  transition:transform .5s var(--ease);
+  transition-delay:calc(var(--i,0) * 45ms);
+}
+.lines.in .ln > span{transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important}
+  [data-reveal]{opacity:1;transform:none;clip-path:none}
+  .lines .ln > span{transform:none}
+}
